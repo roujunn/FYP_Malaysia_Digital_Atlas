@@ -18,7 +18,12 @@ import { fileURLToPath } from "node:url";
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 dotenv.config({ path: path.join(__dirname, ".env") });
-const atlasRoot = path.resolve(__dirname, "../../../malaysia-digital-atlas");
+// Data lives in MapMalaysiaAtlas/data (bundled copy); fall back to the sibling
+// malaysia-digital-atlas pipeline repo when the bundled copy is absent.
+const bundledDataRoot = path.resolve(__dirname, "..");
+const atlasRoot = fs.existsSync(path.join(bundledDataRoot, "data/exports/entities.csv"))
+  ? bundledDataRoot
+  : path.resolve(__dirname, "../../../malaysia-digital-atlas");
 const entitiesCsvPath = path.join(atlasRoot, "data/exports/entities.csv");
 const johorAdminCsvPath = path.join(
   atlasRoot,

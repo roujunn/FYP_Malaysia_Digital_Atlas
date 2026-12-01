@@ -1,0 +1,105 @@
+﻿state,district,name,entity_type,source,method
+Selangor,Gombak,Batu,Mukim,https://en.wikipedia.org/wiki/Gombak_District,admin_list
+Selangor,Gombak,Rawang,Mukim,https://en.wikipedia.org/wiki/Gombak_District,admin_list
+Selangor,Gombak,Setapak,Mukim,https://en.wikipedia.org/wiki/Gombak_District,admin_list
+Selangor,Gombak,Ulu Klang,Mukim,https://en.wikipedia.org/wiki/Gombak_District,admin_list
+Selangor,Hulu Langat,Ampang,Mukim,https://en.wikipedia.org/wiki/Hulu_Langat_District,text_section
+Selangor,Hulu Langat,Beranang,Mukim,https://en.wikipedia.org/wiki/Hulu_Langat_District,text_section
+Selangor,Hulu Langat,Cheras,Mukim,https://en.wikipedia.org/wiki/Hulu_Langat_District,text_section
+Selangor,Hulu Langat,Hulu Langat,Mukim,https://en.wikipedia.org/wiki/Hulu_Langat_District,text_section
+Selangor,Hulu Langat,Hulu Semenyih,Mukim,https://en.wikipedia.org/wiki/Hulu_Langat_District,text_section
+Selangor,Hulu Langat,Kajang,Mukim,https://en.wikipedia.org/wiki/Hulu_Langat_District,text_section
+Selangor,Hulu Langat,Semenyih,Mukim,https://en.wikipedia.org/wiki/Hulu_Langat_District,text_section
+Selangor,Hulu Selangor,Ampang Pecah,Mukim,https://en.wikipedia.org/wiki/Hulu_Selangor_District,table
+Selangor,Hulu Selangor,Batang Kali,Mukim,https://en.wikipedia.org/wiki/Hulu_Selangor_District,table
+Selangor,Hulu Selangor,Buloh Telur,Mukim,https://en.wikipedia.org/wiki/Hulu_Selangor_District,table
+Selangor,Hulu Selangor,Hulu Bernam,Mukim,https://en.wikipedia.org/wiki/Hulu_Selangor_District,table
+Selangor,Hulu Selangor,Hulu Yam,Mukim,https://en.wikipedia.org/wiki/Hulu_Selangor_District,table
+Selangor,Hulu Selangor,Kalumpang,Mukim,https://en.wikipedia.org/wiki/Hulu_Selangor_District,table
+Selangor,Hulu Selangor,Kerling,Mukim,https://en.wikipedia.org/wiki/Hulu_Selangor_District,table
+Selangor,Hulu Selangor,Kuala Kalumpang,Mukim,https://en.wikipedia.org/wiki/Hulu_Selangor_District,table
+Selangor,Hulu Selangor,Pertak,Mukim,https://en.wikipedia.org/wiki/Hulu_Selangor_District,table
+Selangor,Hulu Selangor,Rasa,Mukim,https://en.wikipedia.org/wiki/Hulu_Selangor_District,table
+Selangor,Hulu Selangor,Serendah,Mukim,https://en.wikipedia.org/wiki/Hulu_Selangor_District,table
+Selangor,Hulu Selangor,Sungai Gumut,Mukim,https://en.wikipedia.org/wiki/Hulu_Selangor_District,table
+Selangor,Hulu Selangor,Sungai Tinggi,Mukim,https://en.wikipedia.org/wiki/Hulu_Selangor_District,table
+Selangor,Klang,KS 1 – Teluk Pulai,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KS 10 – Teluk Gong,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KS 11 – Bandar Armada Putra,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KS 12 - Westport / Port Klang Free Zone,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KS 13 - Kampung Sungai Pinang,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,"KS 2 - Taman Sri Andalas, Kampung Jawa",Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KS 3 - Sungai Udang,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KS 4 - Port Klang,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KS 5 - Pandamaran,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KS 6 - Bandar Bukit Tinggi,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KS 7 - Taman Sentosa,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KS 8 - Johan Setia,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,"KS 9 - Bandar Parklands, Sijangkang Sempadan",Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,"KU 1 - City Centre, Bandar Baru Klang",Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KU 10 - Meru North,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KU 11 – Kampung Bukit Kapar,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KU 12 - Acob,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KU 13 - Kapar,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KU 14 - Sungai Serdang,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KU 15 - Perepat,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KU 16 - Sementa,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KU 17 - Bandar Sultan Suleiman,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KU 18 - Northport,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KU 2 - Bandar Bukit Raja East,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KU 3 - Batu Belah,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KU 4 - Rantau Panjang,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,"KU 5 - Bandar Bukit Raja West, Aman Perdana",Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KU 6 - Taman Klang Utama,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KU 7 - Sungai Kapar Indah,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KU 8 - Meru South,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,KU 9 - Taman Perindustrian Meru,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Klang,Selat Klang - Ketam Island,Mukim,https://en.wikipedia.org/wiki/Klang_District,admin_list
+Selangor,Kuala Langat,Banting,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Batu,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Bukit Changgang,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Chodoi,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Jenjarom,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Kanchong,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Kanchong Darat,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Kelanang Batu Enam,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Morib,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Permatang Pasir,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Sijangkang,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Simpang Morib,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Sungai Manggis,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Sungai Raba,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Tanjong Duabelas,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Tanjong Sepat,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Telok,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Telok Datok,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Telok Panglima Garang,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Tongkah,CityTown,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Bandar,Mukim,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Batu,Mukim,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Jugra,Mukim,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Kelanang,Mukim,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Morib,Mukim,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Tanjong Duabelas,Mukim,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Langat,Telok Panglima Garang,Mukim,https://en.wikipedia.org/wiki/Kuala_Langat_District,admin_list
+Selangor,Kuala Selangor,Api-Api,Mukim,https://en.wikipedia.org/wiki/Kuala_Selangor_District,admin_list
+Selangor,Kuala Selangor,Bestari Jaya,Mukim,https://en.wikipedia.org/wiki/Kuala_Selangor_District,admin_list
+Selangor,Kuala Selangor,Hulu Tinggi,Mukim,https://en.wikipedia.org/wiki/Kuala_Selangor_District,admin_list
+Selangor,Kuala Selangor,Ijok,Mukim,https://en.wikipedia.org/wiki/Kuala_Selangor_District,admin_list
+Selangor,Kuala Selangor,Jeram,Mukim,https://en.wikipedia.org/wiki/Kuala_Selangor_District,admin_list
+Selangor,Kuala Selangor,Kuala Selangor,Mukim,https://en.wikipedia.org/wiki/Kuala_Selangor_District,admin_list
+Selangor,Kuala Selangor,Pasangan,Mukim,https://en.wikipedia.org/wiki/Kuala_Selangor_District,admin_list
+Selangor,Kuala Selangor,Tanjung Karang,Mukim,https://en.wikipedia.org/wiki/Kuala_Selangor_District,admin_list
+Selangor,Kuala Selangor,Ujong Permatang,Mukim,https://en.wikipedia.org/wiki/Kuala_Selangor_District,admin_list
+Selangor,Petaling,Bukit Raja,Mukim,https://en.wikipedia.org/wiki/Petaling_District,text_section
+Selangor,Petaling,Damansara,Mukim,https://en.wikipedia.org/wiki/Petaling_District,text_section
+Selangor,Petaling,Petaling,Mukim,https://en.wikipedia.org/wiki/Petaling_District,text_section
+Selangor,Petaling,Sungai Buloh,Mukim,https://en.wikipedia.org/wiki/Petaling_District,text_section
+Selangor,Sabak Bernam,Bagan Nakhoda Omar,Mukim,https://en.wikipedia.org/wiki/Sabak_Bernam_District,admin_list
+Selangor,Sabak Bernam,Panchang Bedena,Mukim,https://en.wikipedia.org/wiki/Sabak_Bernam_District,admin_list
+Selangor,Sabak Bernam,Pasir Panjang,Mukim,https://en.wikipedia.org/wiki/Sabak_Bernam_District,admin_list
+Selangor,Sabak Bernam,Sabak,Mukim,https://en.wikipedia.org/wiki/Sabak_Bernam_District,admin_list
+Selangor,Sabak Bernam,Sungai Panjang,Mukim,https://en.wikipedia.org/wiki/Sabak_Bernam_District,admin_list
+Selangor,Sepang,Dengkil,Mukim,https://en.wikipedia.org/wiki/Sepang_District,admin_list
+Selangor,Sepang,Labu,Mukim,https://en.wikipedia.org/wiki/Sepang_District,admin_list
+Selangor,Sepang,Sepang,Mukim,https://en.wikipedia.org/wiki/Sepang_District,admin_list

@@ -1,0 +1,802 @@
+entity_id,osm_id,name,rating,user_ratings_total,rating_source,match_status,legacy_entity_id,remap_status
+accommodation_ff1dc4bce9,316257109,Hotel Sri Morib,4.1,1300,Google Places,matched,accommodation_a9ccff7abc,remapped_by_osm_id
+accommodation_647fd13030,316257134,Impian Morib,4.1,1300,Google Places,matched,accommodation_9289b4efe4,remapped_by_osm_id
+accommodation_7440a0c064,316257140,Banglo Suara Ombak,,,Google Places,matched,accommodation_778b8b3e1f,remapped_by_osm_id
+accommodation_da9cfb06b3,560716701,Sama-Sama Express KLIA Terminal 1,4.3,4278,Google Places,matched,accommodation_34eee26968,remapped_by_osm_id
+accommodation_2871f2da80,1277982331,De Dragon Hotel,2,4,Google Places,matched,accommodation_65011aa5cf,remapped_by_osm_id
+accommodation_7f3a42fd53,1326997232,Jawadene B&B,4.5,448,Google Places,matched,accommodation_3267c9de98,remapped_by_osm_id
+accommodation_cf06736574,1435125780,Empire Hotel,3.7,2598,Google Places,matched,accommodation_9beaa1a3bf,remapped_by_osm_id
+accommodation_00b86c8b6f,1524694394,PJ De Inn,3.7,379,Google Places,matched,accommodation_e306410ef9,remapped_by_osm_id
+accommodation_dd759dffd9,1534141175,Hotel Sri Sutra,3.7,146,Google Places,matched,accommodation_c93cdbd11e,remapped_by_osm_id
+accommodation_b2715ac592,1548385513,Crystal Crown Hotel Petaling Jaya,3.9,2826,Google Places,matched,accommodation_14dd5f76db,remapped_by_osm_id
+accommodation_b164fd0e93,1559454999,Hotel Singgahsana,3.8,186,Google Places,matched,accommodation_55fde9fe87,remapped_by_osm_id
+accommodation_4c91d93aec,1584228137,Malawati Ria Hotel,3.6,213,Google Places,matched,accommodation_f932b37c20,remapped_by_osm_id
+accommodation_e0ba10bd58,1586528831,Accomodation Kuala Selangor Nature Park,3.6,109,Google Places,matched,accommodation_091c068b4c,remapped_by_osm_id
+accommodation_0f0467fc67,1607341409,Hotel Uptown,3.8,394,Google Places,matched,accommodation_f53f350c14,remapped_by_osm_id
+accommodation_4ab9a58644,1631406216,My Home Hotel,3.7,414,Google Places,matched,accommodation_2c4c5e487f,remapped_by_osm_id
+accommodation_25880ef179,1633424575,Bestview Hotel,4.4,342,Google Places,matched,accommodation_bb49740a1d,remapped_by_osm_id
+accommodation_1dd4d7e5a3,4715487355,Goodhope Hotel,4.1,289,Google Places,matched,accommodation_1d46c2a596,remapped_by_osm_id
+accommodation_81f26c26d5,1691556414,OYO Hotel Q,3.6,59,Google Places,matched,accommodation_e2a3478488,remapped_by_osm_id
+accommodation_f98df55fef,1730050780,Sri Damansara Hotel,4.3,1552,Google Places,matched,accommodation_f76a9a53f7,remapped_by_osm_id
+accommodation_68be53c5d3,1753356320,Flamingo Hotel By The Lake,3.6,1942,Google Places,matched,accommodation_c5c1ba12d6,remapped_by_osm_id
+accommodation_118cb6b32f,1806898389,Prescott Hotel,4,800,Google Places,matched,accommodation_84ce14a62f,remapped_by_osm_id
+accommodation_270ab3aeb9,1818593285,Wandara Apartment,4.7,7,Google Places,matched,accommodation_c05da99c71,remapped_by_osm_id
+accommodation_1db17cd79e,1819670406,O'wen Hotel,3.8,5,Google Places,matched,accommodation_dd5d799206,remapped_by_osm_id
+accommodation_55abdeb528,1936235342,Saujana Kuala Lumpur,4.2,3151,Google Places,matched,accommodation_d4bd497fef,remapped_by_osm_id
+accommodation_b382c661fe,4423855610,Sun Inns,3.7,545,Google Places,matched,accommodation_47944a9026,remapped_by_osm_id
+accommodation_2f70473645,2081890655,Hotel,4.4,6088,Google Places,matched,accommodation_2bc3b1b5f3,remapped_by_osm_id
+accommodation_02a71fe281,2106855829,Holiday Inn Kuala Lumpur Glenmarie,4.4,50,Google Places,matched,accommodation_d38ae9c5cd,remapped_by_osm_id
+accommodation_b63fc4fd5c,2393752745,Hotel Sepang,4.1,10165,Google Places,matched,accommodation_d20b7e37ea,remapped_by_osm_id
+accommodation_ae94719b7c,2965668538,Strawberry Fields Hotel,4.1,213,Google Places,matched,accommodation_c7e50fb4c5,remapped_by_osm_id
+accommodation_63a5ad7113,3039166737,Oasis,3.8,12,Google Places,matched,accommodation_0a83cbc43b,remapped_by_osm_id
+accommodation_f9cfc46565,8811779207,Hotel 99,3.5,231,Google Places,matched,accommodation_128b1f8acf,remapped_by_osm_id
+accommodation_134202935d,3132393525,Soholand Hypercube,,,Google Places,matched,accommodation_b871f74ecc,remapped_by_osm_id
+accommodation_d330a148ec,3198962238,Hotel Sea Lion,3.6,346,Google Places,matched,accommodation_5d3c9d7579,remapped_by_osm_id
+accommodation_dad86d4702,3386016282,Harbour View Hotel,3.7,275,Google Places,matched,accommodation_f1e5403454,remapped_by_osm_id
+accommodation_e74486f651,3427028079,Blok PG,3.8,243,Google Places,matched,accommodation_bea259edc5,remapped_by_osm_id
+accommodation_67bd763705,3706063924,Tropical Hotel At Kota Damansara,3.1,308,Google Places,matched,accommodation_4f83049009,remapped_by_osm_id
+accommodation_57d6e41e86,3774944516,Kolej Mawar,4.5,14,Google Places,matched,accommodation_3b5d2e8680,remapped_by_osm_id
+accommodation_8231300e8f,3774968540,Kolej Melati,4.5,6,Google Places,matched,accommodation_13b195e11c,remapped_by_osm_id
+,3774968541,,5,1,Google Places,matched,accommodation_03c98913f0,osm_id_not_in_afed
+,312175151,,4.1,626,Google Places,matched,accommodation_00ba6ce953,osm_id_not_in_afed
+,3775008624,,4.6,14,Google Places,matched,accommodation_45b15eb7d2,osm_id_not_in_afed
+accommodation_824c51544f,3775011224,Kolej Delima,4.5,2,Google Places,matched,accommodation_b841af4de8,remapped_by_osm_id
+accommodation_66fc47ddee,3889340939,Zande,2.6,91,Google Places,matched,accommodation_5250d9a873,remapped_by_osm_id
+accommodation_cb417b2007,10938676328,Orange Hotel,3.9,535,Google Places,matched,accommodation_c9add4c50b,remapped_by_osm_id
+accommodation_1becfaa634,3961325165,Le Garden Hotel,3.5,235,Google Places,matched,accommodation_30dda83677,remapped_by_osm_id
+accommodation_5a12e481d9,3964597784,Kuaters Institusi Perguruan Selangor,3.9,16,Google Places,matched,accommodation_17e71fc863,remapped_by_osm_id
+accommodation_5859838505,3970662975,Hotel Mutiara Inn,4.2,127,Google Places,matched,accommodation_1b6ba3dc51,remapped_by_osm_id
+accommodation_3cbd32c265,3975860634,Hilton Garden Inn Puchong,4.3,2053,Google Places,matched,accommodation_665375f9db,remapped_by_osm_id
+accommodation_e799d70112,4013833125,TH Hotel Kelana Jaya,3.7,464,Google Places,matched,accommodation_8d07aa47f8,remapped_by_osm_id
+accommodation_7cdf6fd1aa,4039450311,Le'venue Hotel,3.9,383,Google Places,matched,accommodation_666e4d59d5,remapped_by_osm_id
+accommodation_cecaf9b5bd,4129459789,Sri Langit Hotel,3.6,1612,Google Places,matched,accommodation_d7002628a0,remapped_by_osm_id
+accommodation_d420fec1b0,4152358979,Nature Inn Hotel,3.5,75,Google Places,matched,accommodation_ff52767bf6,remapped_by_osm_id
+accommodation_4b1e0e73ca,4203523990,Moon Eleven Hostel (near KLIA & KLIA2),4.3,136,Google Places,matched,accommodation_c3c2ce99d8,remapped_by_osm_id
+accommodation_33d264b94d,4223656296,No 5 Lorong Pokok Sakat,,,Google Places,matched,accommodation_f262ebb975,remapped_by_osm_id
+accommodation_10f7037bb7,4224983389,Timez Business Hotel,3.8,158,Google Places,matched,accommodation_8bc6f92da5,remapped_by_osm_id
+,4236862893,,,,Google Places,matched,accommodation_71a35541e5,osm_id_not_in_afed
+accommodation_da4506279f,4267857693,Yayasan Selangor Hostel,3.5,10,Google Places,matched,accommodation_acb5304ec9,remapped_by_osm_id
+accommodation_d62d1509aa,4269834792,Flamingo,3.6,1942,Google Places,matched,accommodation_58c004d413,remapped_by_osm_id
+accommodation_d71cedb5f5,4340128013,Yellow House KL,3.7,34,Google Places,matched,accommodation_188ad9032f,remapped_by_osm_id
+accommodation_12af16452b,4401234189,Hotel 77,3.3,263,Google Places,matched,accommodation_6d85cdef3a,remapped_by_osm_id
+accommodation_035a70e7f5,4425419935,Empress Hotel,3.5,1584,Google Places,matched,accommodation_48be5f4b2d,remapped_by_osm_id
+accommodation_2b9e165ec7,4430346190,Sama-Sama Express KLIA Terminal 2,4.2,1529,Google Places,matched,accommodation_508c39c3c0,remapped_by_osm_id
+accommodation_03bbbcf758,4444001862,Hotel WL,4,226,Google Places,matched,accommodation_6a0ae64101,remapped_by_osm_id
+accommodation_1a25b58de5,4476502289,Al-Firdaus Homestay,4.7,7,Google Places,matched,accommodation_c0ab6a87a8,remapped_by_osm_id
+accommodation_22e32a5163,4498605389,Lamandaung,4.2,4904,Google Places,matched,accommodation_4b2024542d,remapped_by_osm_id
+accommodation_aedaf53786,4516589390,Green Hotel,3.8,329,Google Places,matched,accommodation_9016c22403,remapped_by_osm_id
+accommodation_3d4493968c,4519626726,Hay Resort N Services,4.4,412,Google Places,matched,accommodation_8bd786a693,remapped_by_osm_id
+accommodation_04e1acd7c8,4519634597,Hotel Sri Bernam,3.6,541,Google Places,matched,accommodation_9ca6176255,remapped_by_osm_id
+accommodation_ee30ff41d7,4519645626,Grand Court Inn,3.7,332,Google Places,matched,accommodation_a313f44274,remapped_by_osm_id
+accommodation_066c45de80,4519645632,Komp1t,3.9,314,Google Places,matched,accommodation_e2f4270142,remapped_by_osm_id
+accommodation_975eb562da,4519645633,Shah Jehan House Stay,5,12,Google Places,matched,accommodation_f87e8c1f75,remapped_by_osm_id
+accommodation_9b9079d589,4530215292,Powerslave,4.2,1011,Google Places,matched,accommodation_8ef173fd40,remapped_by_osm_id
+accommodation_0c8dd16ae4,4554706391,Ocean Hotel Sungai Besar,3.2,113,Google Places,matched,accommodation_20a6e70ed6,remapped_by_osm_id
+accommodation_f761a455e3,4571406089,Padibox Homestay & Cafe,3.9,678,Google Places,matched,accommodation_d4de377cde,remapped_by_osm_id
+accommodation_6e932b8c84,4588408890,Guest House Wong Corner,4.1,60,Google Places,matched,accommodation_ac7a47b5de,remapped_by_osm_id
+accommodation_d2d3e1b63a,4590567734,Zamita Resort,4.6,62,Google Places,matched,accommodation_8645c93c46,remapped_by_osm_id
+accommodation_ccba9230d5,4590568323,Sea Lion Firefly Concept Hotel,3.4,376,Google Places,matched,accommodation_09d303166a,remapped_by_osm_id
+accommodation_366d3af428,4625321673,John Shun,3.2,172,Google Places,matched,accommodation_7b7742555d,remapped_by_osm_id
+accommodation_67ea395f1c,4646706295,JMB Kondominium Kristal Shah Alam,3.8,93,Google Places,matched,accommodation_0b4e880e5a,remapped_by_osm_id
+accommodation_3b1f715706,4678091826,Kawan Homestay,2.6,5,Google Places,matched,accommodation_76355a042a,remapped_by_osm_id
+,4679491290,,3.9,99,Google Places,matched,accommodation_1c094700b3,osm_id_not_in_afed
+accommodation_d8c2929129,4686358489,Peace Charis Home,5,6,Google Places,matched,accommodation_5612d6fb83,remapped_by_osm_id
+accommodation_fd02784877,4710730729,PJ Homestay,,,Google Places,matched,accommodation_f668205d25,remapped_by_osm_id
+accommodation_e21934a193,4714488490,Paradise Hotel,3.7,600,Google Places,matched,accommodation_209c8e05fd,remapped_by_osm_id
+accommodation_d417a6183b,4715910368,YP Boutique Hotel,4.1,426,Google Places,matched,accommodation_4ecbc39e29,remapped_by_osm_id
+accommodation_6bffbebfdd,13399307769,Hotel Sun Inns,3.1,680,Google Places,matched,accommodation_52ff3e7ca1,remapped_by_osm_id
+accommodation_75de884ba1,4717546982,Foong Inn Budget Hotel,3.4,120,Google Places,matched,accommodation_28118511a9,remapped_by_osm_id
+accommodation_6d83595464,4719562010,Hotel Langit-Langi,3.4,317,Google Places,matched,accommodation_d74e8fe2be,remapped_by_osm_id
+accommodation_3d455c6e42,4719562038,D Boutique Hotel,4,422,Google Places,matched,accommodation_c5ba06cd01,remapped_by_osm_id
+accommodation_5971e77209,4725305793,Hotel Sunrise,4.1,334,Google Places,matched,accommodation_9bb0bd8729,remapped_by_osm_id
+accommodation_4d8f4de29c,4725305797,J Hostel,3.7,379,Google Places,matched,accommodation_8d820b07e2,remapped_by_osm_id
+accommodation_8e95df42f0,4734662529,Hotel I-Boutique,3.3,523,Google Places,matched,accommodation_4d23d2832b,remapped_by_osm_id
+accommodation_af67b3bb61,4734662542,Hotel Desaria,3.8,523,Google Places,matched,accommodation_009453a553,remapped_by_osm_id
+accommodation_c8f729ee87,4738097323,T.C Inn,2.9,124,Google Places,matched,accommodation_3f89cba6ee,remapped_by_osm_id
+accommodation_2608fc9cfe,4751682006,Hotel Iris,3.6,395,Google Places,matched,accommodation_b7d59460fa,remapped_by_osm_id
+accommodation_c1494f9397,277203405,Hotel KK,3.4,214,Google Places,matched,accommodation_cb559ff4aa,remapped_by_osm_id
+accommodation_972ba25cff,4751683689,Hotel 91,3.3,111,Google Places,matched,accommodation_35d40d1e99,remapped_by_osm_id
+accommodation_9ebb75fdc6,4752484245,Hotel New City,3.5,251,Google Places,matched,accommodation_9a1c3292c5,remapped_by_osm_id
+accommodation_39b28b7ec4,4753547037,Hotel Kajang,3.9,970,Google Places,matched,accommodation_ac6d18b668,remapped_by_osm_id
+accommodation_131b5e8d3c,4753547068,Hotel Bintang,3.4,49,Google Places,matched,accommodation_7fa05c63a7,remapped_by_osm_id
+accommodation_59e95af1b5,4755587920,Hotel HKF,3.7,114,Google Places,matched,accommodation_867921244a,remapped_by_osm_id
+accommodation_35fdcd31b3,4755587928,Putra Kajang Star Hotel,3.3,115,Google Places,matched,accommodation_9fb160a3aa,remapped_by_osm_id
+accommodation_40d4fbd3e2,4757948722,AZAR Homestay,4.9,15,Google Places,matched,accommodation_99f269c505,remapped_by_osm_id
+accommodation_f29d5cc769,4763076149,Hotel Bajet Batang Kali,4.7,673,Google Places,matched,accommodation_813337764b,remapped_by_osm_id
+accommodation_5c618f5a56,4763076222,One Home Hotel,3.9,222,Google Places,matched,accommodation_10647fea2a,remapped_by_osm_id
+accommodation_dc307ef849,4831252921,Dreamville Hostel,4.3,108,Google Places,matched,accommodation_daa222ae5a,remapped_by_osm_id
+accommodation_6503474bc1,4785295221,Paddy Village Hotel,4.1,115,Google Places,matched,accommodation_a40a3f43ef,remapped_by_osm_id
+accommodation_a45470fc8f,4847464321,OYO Senses Budget Hotel,3.4,156,Google Places,matched,accommodation_21ba7e7415,remapped_by_osm_id
+accommodation_2977a4367e,4865832336,Arina Hotel,3.2,563,Google Places,matched,accommodation_5dc0d6720e,remapped_by_osm_id
+accommodation_686836cefc,4893978323,East Sun Hotel,3.9,377,Google Places,matched,accommodation_2434e02617,remapped_by_osm_id
+accommodation_1fc934442b,4909545078,ZEN Rooms Icon City,,,Google Places,matched,accommodation_b88387329e,remapped_by_osm_id
+accommodation_dd0b8b75b0,4918574720,Go Hotel,4.6,505,Google Places,matched,accommodation_7c02c4b966,remapped_by_osm_id
+accommodation_f40bb53cd9,5031759959,Sekeping Serendah,4.1,548,Google Places,matched,accommodation_b35b871b83,remapped_by_osm_id
+accommodation_33b810777b,5045767122,Hotel Cottage Inn,3.2,139,Google Places,matched,accommodation_f8b7278d2f,remapped_by_osm_id
+accommodation_f971f911b6,5113406708,Histana Hotel,3.8,717,Google Places,matched,accommodation_b0f659d073,remapped_by_osm_id
+accommodation_78493f1ce0,5124509121,Goldcourse,3.6,929,Google Places,matched,accommodation_475edc76b2,remapped_by_osm_id
+accommodation_11691f94f4,5126627530,Hotel Hamilas,3.5,284,Google Places,matched,accommodation_b9426d838d,remapped_by_osm_id
+accommodation_ba0a624fe7,5153007021,Sekin Hotel & Resort,3.3,389,Google Places,matched,accommodation_0f5be78c69,remapped_by_osm_id
+accommodation_12b94e8484,5153047623,Farm Ville,3.9,679,Google Places,matched,accommodation_c6759e4608,remapped_by_osm_id
+accommodation_dbf883a00f,5153195732,D'bendang Homestay,4.3,30,Google Places,matched,accommodation_afb2da951a,remapped_by_osm_id
+accommodation_aee5ac2509,5236465224,DHILLON,4.6,292,Google Places,matched,accommodation_0a06f67274,remapped_by_osm_id
+accommodation_a1937db602,5236468326,Dhillon House,3.7,141,Google Places,matched,accommodation_c4dedebd17,remapped_by_osm_id
+accommodation_07bdec2c9a,5255148623,OYO235ホテルエルレイ,3.7,1015,Google Places,matched,accommodation_385b47dc7e,remapped_by_osm_id
+accommodation_e9c23c4138,5270451762,TM Hotel,2.9,107,Google Places,matched,accommodation_100556a2ca,remapped_by_osm_id
+accommodation_e4bbdca304,5380035123,A+ Boutique Hotel,3.7,430,Google Places,matched,accommodation_904bfb990a,remapped_by_osm_id
+accommodation_bbb35f6967,5556808378,Best Western,3.8,14,Google Places,matched,accommodation_e5d00ad648,remapped_by_osm_id
+accommodation_d5be6c2562,5563475113,Royal Park Hotel @ UNITEN Bangi,4.4,250,Google Places,matched,accommodation_bc490220ca,remapped_by_osm_id
+accommodation_61452800c5,12925397612,Best View Hotel,4.1,10165,Google Places,matched,accommodation_0a11d2849f,remapped_by_osm_id
+accommodation_208fa5b714,5565740669,Delta Inn,2.5,38,Google Places,matched,accommodation_1b269091c7,remapped_by_osm_id
+accommodation_b1767e40e6,5565767470,Taja's Homestay,3.8,5,Google Places,matched,accommodation_f84402accb,remapped_by_osm_id
+accommodation_9906aef2fd,5590596521,TC Hotel,2.9,124,Google Places,matched,accommodation_975b70d977,remapped_by_osm_id
+accommodation_fc052e5f9f,5785369153,Pulau Ketam Fishing Home,3.6,346,Google Places,matched,accommodation_5e51de0510,remapped_by_osm_id
+accommodation_c406389dc4,5886068585,Easyhotel,3.5,241,Google Places,matched,accommodation_72f90965a8,remapped_by_osm_id
+accommodation_da6f9f464f,5891230685,College Cansellor,5,346,Google Places,matched,accommodation_e7dfc67bad,remapped_by_osm_id
+accommodation_034be1be0f,5892219808,Soho Hotel,3.6,442,Google Places,matched,accommodation_52c4980f6a,remapped_by_osm_id
+accommodation_88b165d4ff,6074773586,Positive Living Community Volunteer's Cottage,4,10,Google Places,matched,accommodation_ccf45db52d,remapped_by_osm_id
+accommodation_5b03b2746f,6141354495,Sin Bin Guesthouse,3.7,51,Google Places,matched,accommodation_eee911a922,remapped_by_osm_id
+accommodation_4a9df864a6,6146967962,The One Boutique Hotel,3.8,419,Google Places,matched,accommodation_524d10c757,remapped_by_osm_id
+accommodation_d9fcda7714,6149121285,Hotel YL,3.7,65,Google Places,matched,accommodation_9a47c46c73,remapped_by_osm_id
+accommodation_ac84799e2f,6152702685,Hotel Bungaraya (goodprice),3.6,74,Google Places,matched,accommodation_016ebaf10e,remapped_by_osm_id
+accommodation_cac5120def,6153266187,Grand Kapar,3.2,153,Google Places,matched,accommodation_d75b8d1696,remapped_by_osm_id
+accommodation_dc2776e02d,6171380436,Twenty Trees Boutique Hotel,3.4,44,Google Places,matched,accommodation_a8a8496291,remapped_by_osm_id
+accommodation_8acf614df5,10938676334,City View Hotel,3.7,696,Google Places,matched,accommodation_efed9f4c18,remapped_by_osm_id
+accommodation_caf20f3115,6280402047,De Uptown Hotel,3.9,187,Google Places,matched,accommodation_64a87c00ed,remapped_by_osm_id
+accommodation_4d572cbdd2,6294224681,Hotel 99 Kelana Jaya,3.7,545,Google Places,matched,accommodation_e4381beea7,remapped_by_osm_id
+accommodation_d505e22806,6310807045,PJ Luxe Boutique Hotel,4.5,114,Google Places,matched,accommodation_a70e175f63,remapped_by_osm_id
+accommodation_16a88ebfa0,6334873316,Pegasus Hotel,3.7,1015,Google Places,matched,accommodation_7fdd423e4a,remapped_by_osm_id
+accommodation_cc9848c941,6395017394,Asrama Puteri,5,1,Google Places,matched,accommodation_58a34baa49,remapped_by_osm_id
+accommodation_602399e3b4,6395073590,Kuarters Guru,4.4,12,Google Places,matched,accommodation_dbe98fdc62,remapped_by_osm_id
+accommodation_a7f469b201,6395193121,Rumah Guru,5,15,Google Places,matched,accommodation_259c93b4b4,remapped_by_osm_id
+accommodation_6273642727,6405261986,New City Hotel,3.5,251,Google Places,matched,accommodation_9aa80bc00e,remapped_by_osm_id
+accommodation_cca513a98f,6642021631,The Whitehouz,3.7,95,Google Places,matched,accommodation_ca90db568f,remapped_by_osm_id
+accommodation_7dcc77e205,6684935489,Route 5,4.2,5,Google Places,matched,accommodation_e5bf7e70a8,remapped_by_osm_id
+accommodation_5003766dc1,6712104585,Laman Green The Boutique Hotel,3.4,432,Google Places,matched,accommodation_57e1cbb5db,remapped_by_osm_id
+accommodation_e07d109bac,6780418823,Dinar Hotel,3.2,113,Google Places,matched,accommodation_f957741aa5,remapped_by_osm_id
+accommodation_a01f39bfd3,6964083943,Hotel Bangi Lanai,4,103,Google Places,matched,accommodation_94b745a10a,remapped_by_osm_id
+accommodation_1591a95f99,7083672185,Teratak Zairani Homestay Sabak Bernam,4,10,Google Places,matched,accommodation_3a218ef5e0,remapped_by_osm_id
+accommodation_8990126456,7178632847,Grand Kapar Hotel Kuala Selangor,3.8,217,Google Places,matched,accommodation_b5bdca3617,remapped_by_osm_id
+accommodation_a6accf591a,7205442224,Lavana,3.9,254,Google Places,matched,accommodation_baf9dfcbf9,remapped_by_osm_id
+accommodation_42b201a46a,7284409139,Bright Hotel,2.8,16,Google Places,matched,accommodation_caa916a646,remapped_by_osm_id
+accommodation_bab2878900,10938676317,Hotel 99 Sepang KLIA,3.7,772,Google Places,matched,accommodation_a46de4fc26,remapped_by_osm_id
+accommodation_b91cbe2e51,7452206864,Hotel 916,3.4,229,Google Places,matched,accommodation_4c012d95e7,remapped_by_osm_id
+accommodation_28a448d57e,7491306070,Hotel Puri Pujangga,4.4,6088,Google Places,matched,accommodation_54e82c4409,remapped_by_osm_id
+accommodation_88fdb426ac,7521864006,SH Hotel @ Kota Damansara,3.8,375,Google Places,matched,accommodation_97f57efd2d,remapped_by_osm_id
+accommodation_4df085b944,7661637128,Sunway Clio Hotel,4.5,3561,Google Places,matched,accommodation_5cbf41bf72,remapped_by_osm_id
+accommodation_283782daa9,7666714894,Four Points By Sheraton Puchong,4.2,3149,Google Places,matched,accommodation_1990b58a6e,remapped_by_osm_id
+accommodation_b47a460b05,7681874300,The Kabin,4.2,1275,Google Places,matched,accommodation_0c55378e2d,remapped_by_osm_id
+accommodation_23f9811e91,7701135328,U3 Hotel,4.2,994,Google Places,matched,accommodation_8d294712c5,remapped_by_osm_id
+accommodation_7b29efd61c,7899242910,D'sawah Bendang,3.9,302,Google Places,matched,accommodation_4a06f7789a,remapped_by_osm_id
+accommodation_d0ef7ce95c,7988026273,Hotel Harbour Inn,3.2,25,Google Places,matched,accommodation_1cd6c3d86a,remapped_by_osm_id
+accommodation_1467ea6814,8007128141,New Town Hotel,3,133,Google Places,matched,accommodation_8cea89822a,remapped_by_osm_id
+accommodation_4e69aa7b34,8018526929,Hotel Merrida,3.8,717,Google Places,matched,accommodation_2a69a181ec,remapped_by_osm_id
+accommodation_cfdb262333,8058046987,Hotel Allstar,4.4,412,Google Places,matched,accommodation_6f8615cca6,remapped_by_osm_id
+accommodation_f4b9909074,8121399829,Hotel Smile,4.8,505,Google Places,matched,accommodation_09004054ff,remapped_by_osm_id
+accommodation_831be060d4,8392687764,SOHO Hotel,3.6,442,Google Places,matched,accommodation_65ec5ad21a,remapped_by_osm_id
+accommodation_0548deb5e2,9264874900,Beryll Inn Cyberjaya,3.7,211,Google Places,matched,accommodation_7427120d44,remapped_by_osm_id
+accommodation_7e1570b654,9382940966,"38, Jalan Meranti Putih 4/Ku10, Taman Desa Permai, 41050 Klang, Selangor",3.7,9,Google Places,matched,accommodation_0d43418396,remapped_by_osm_id
+accommodation_36c47263c1,9382944084,Amy & Zai House,,,Google Places,matched,accommodation_398bb64d97,remapped_by_osm_id
+accommodation_847ab9836f,9564951267,E.city Hotel,3.7,1009,Google Places,matched,accommodation_31fd268318,remapped_by_osm_id
+accommodation_e127c0ca9b,9587525685,Avante Hotel,4.3,2086,Google Places,matched,accommodation_8d0d7503ec,remapped_by_osm_id
+accommodation_ed5c0a3345,9894992449,BV Homestay Hyde Tower Nearby I-City And Jakel,5,1,Google Places,matched,accommodation_280a15ae83,remapped_by_osm_id
+,,,3.6,132,Google Places,matched,facility_806d88d570,legacy_id_unresolved
+accommodation_2184cf7390,9982988192,Klang Histana,3.8,717,Google Places,matched,accommodation_9a9509afd5,remapped_by_osm_id
+accommodation_5774860205,9983024318,Le Méridien,4.4,3155,Google Places,matched,accommodation_aa79e73579,remapped_by_osm_id
+accommodation_12ad8f4fa5,10302076100,Smooth Room Stay,4.8,38,Google Places,matched,accommodation_df936cbe91,remapped_by_osm_id
+accommodation_ee22824138,10302076101,Teratak Room Stay,5,1,Google Places,matched,accommodation_a379443034,remapped_by_osm_id
+accommodation_5a8ff6bed5,10536154088,Hotel Sri Sultra,3.7,146,Google Places,matched,accommodation_5cebe7ef87,remapped_by_osm_id
+accommodation_4573a7274c,10583804105,"Eman Cottage, KIP Central",4.3,104,Google Places,matched,accommodation_8433ef99c9,remapped_by_osm_id
+accommodation_f56999209f,10727153701,Hotel Alam Jaya,2.8,19,Google Places,matched,accommodation_0ce8558b4b,remapped_by_osm_id
+accommodation_2ddc58cb8c,10750971837,1502A By Mushroom Projects,4,18,Google Places,matched,accommodation_1ef4d735aa,remapped_by_osm_id
+accommodation_1d5413d2ec,10802195376,VI Boutique,4,803,Google Places,matched,accommodation_063d548009,remapped_by_osm_id
+accommodation_d182fa92b9,10866763569,KS Boutique Hotel,3.6,109,Google Places,matched,accommodation_f4d38141f7,remapped_by_osm_id
+accommodation_45bb454e31,10933989972,Victory Inn,3.9,136,Google Places,matched,accommodation_4a12555fef,remapped_by_osm_id
+accommodation_9afad61351,10933989983,Green Home Hotel OYO,4.7,97,Google Places,matched,accommodation_344e5c23e7,remapped_by_osm_id
+accommodation_04e43530bc,10934007727,T-Mok Hotel,3.1,20,Google Places,matched,accommodation_b23cd77bd1,remapped_by_osm_id
+accommodation_43a042f0da,10934112376,S Rose Hotel,3.6,365,Google Places,matched,accommodation_b04c1b93be,remapped_by_osm_id
+accommodation_9820dc6609,10934112379,The Good Travelers Hostel (sepang),4.3,281,Google Places,matched,accommodation_2136565fbb,remapped_by_osm_id
+accommodation_bcbcdab812,10938676327,S8 Boutique Hotel,3.9,481,Google Places,matched,accommodation_ad6bd26540,remapped_by_osm_id
+accommodation_a19d973ffe,10938676340,Hotel Uz Capsule,4.2,285,Google Places,matched,accommodation_8fd16c29fb,remapped_by_osm_id
+accommodation_5964c2c9f3,10939760515,Hotel 138 @ Subang Bestari,3.6,485,Google Places,matched,accommodation_bb0229a8c4,remapped_by_osm_id
+accommodation_d7e4f1bbb3,10939797262,Eman Cottage,4.3,104,Google Places,matched,accommodation_e7b039481d,remapped_by_osm_id
+accommodation_9cf2dd8fa3,10939804301,Holiday Inn Sepang,4.5,586,Google Places,matched,accommodation_e7e58d17f3,remapped_by_osm_id
+accommodation_18bedff25e,10943210160,Hotel 138 @ Subang,3.6,485,Google Places,matched,accommodation_c3955a2654,remapped_by_osm_id
+accommodation_42725c60a5,10966555559,M Design Hotel,4,492,Google Places,matched,accommodation_ab7a843c16,remapped_by_osm_id
+accommodation_a6d036ac1a,10967868321,Bangau De Capsule Hotel,4,54,Google Places,matched,accommodation_cf91c3c154,remapped_by_osm_id
+accommodation_19750ba101,10970127564,Hotel Night Queen OYO,3.4,142,Google Places,matched,accommodation_d3b1aca76b,remapped_by_osm_id
+accommodation_e5319a9ba6,10970127565,Jam Hotel,2.1,218,Google Places,matched,accommodation_f11a9d93ca,remapped_by_osm_id
+accommodation_3fcc541935,10970142944,The Crown Hotel,3.7,277,Google Places,matched,accommodation_8f09a66728,remapped_by_osm_id
+accommodation_5808ae12e2,11064490157,Zone Hotels,4.1,126,Google Places,matched,accommodation_44e2f0da8e,remapped_by_osm_id
+accommodation_a80b296d97,11158199812,Hotel Vevo Puchong Malaysia,3.8,186,Google Places,matched,accommodation_f63f5f5374,remapped_by_osm_id
+accommodation_69d8095628,11167150657,Dazyera Exclusive Cabin D'paddy,4.9,7,Google Places,matched,accommodation_75259ce603,remapped_by_osm_id
+accommodation_0357238e41,11395311731,OYO 89874 Gs Golden Star,3.3,328,Google Places,matched,accommodation_878bb1fd86,remapped_by_osm_id
+accommodation_f33d167c03,11477331529,Padi Sentral,4.2,530,Google Places,matched,accommodation_0ac5453b05,remapped_by_osm_id
+accommodation_4b4081d2e4,11591319192,Sovotel,4.7,282,Google Places,matched,accommodation_aef6e5f136,remapped_by_osm_id
+accommodation_0ac3857faa,11691206693,Riverine,4.1,263,Google Places,matched,accommodation_31c7243285,remapped_by_osm_id
+accommodation_928529b5cb,11820478395,Oyo Hotel,3.2,243,Google Places,matched,accommodation_02a3a45b6c,remapped_by_osm_id
+accommodation_e2c5296443,11828576899,Mercure Hotel,4.1,1057,Google Places,matched,accommodation_d86c169cbb,remapped_by_osm_id
+accommodation_fa79086a89,11889257008,Manhattan Business Hotel,3.8,583,Google Places,matched,accommodation_fb3a5ba0ca,remapped_by_osm_id
+accommodation_7ce72ff938,11991273222,Homestay Kajang PT88058,4.8,6,Google Places,matched,accommodation_5c8032b086,remapped_by_osm_id
+accommodation_77fcdcf69a,12022844568,GLG KLIA Transit House,4.6,174,Google Places,matched,accommodation_14154892d5,remapped_by_osm_id
+accommodation_cd4e1c05fa,12031264469,Bespoke Hotel Puchong,4.3,1013,Google Places,matched,accommodation_02eda36c8a,remapped_by_osm_id
+accommodation_23bc92dd31,12059088961,BRIX KLIA By Pinetree,4.1,104,Google Places,matched,accommodation_6ec5fb530e,remapped_by_osm_id
+accommodation_c737ccdd0b,12066488467,Capsuletransit,4.2,2803,Google Places,matched,accommodation_7e0afaa26d,remapped_by_osm_id
+accommodation_faf016eb93,12183840137,Sovotel Boutique Hotel,3.2,520,Google Places,matched,accommodation_672ec2fbf3,remapped_by_osm_id
+accommodation_88d8135e63,12194813621,A1 Design Hotel,4.5,114,Google Places,matched,accommodation_39e00c5833,remapped_by_osm_id
+accommodation_00b3182a3d,12241200642,The Patioz,3.7,119,Google Places,matched,accommodation_ba63cde99e,remapped_by_osm_id
+accommodation_ad074d371f,12241200661,Hotel Reko Inn,3.9,26,Google Places,matched,accommodation_5a65859ddc,remapped_by_osm_id
+accommodation_e555d5a984,12308775736,101 Hotel,3,401,Google Places,matched,accommodation_466a197d57,remapped_by_osm_id
+accommodation_def632e21a,12308775752,Ayuni Hotel,3.5,352,Google Places,matched,accommodation_c9046f2fc0,remapped_by_osm_id
+accommodation_21ecda9e7e,12465037833,Hotel Grand Village,4.5,2,Google Places,matched,accommodation_bb9d023b53,remapped_by_osm_id
+accommodation_4968933dd1,12590453634,AVANI Sepang Goldcoast Resort,4.1,10165,Google Places,matched,accommodation_e30879c4f0,remapped_by_osm_id
+accommodation_803255d5bc,12591795210,D’cherakah Homestay,3.3,11,Google Places,matched,accommodation_749901ce12,remapped_by_osm_id
+accommodation_629d7329c2,12625589343,Swing And Pillows,4.4,552,Google Places,matched,accommodation_58970f7a7c,remapped_by_osm_id
+accommodation_cfee77fe44,12755510415,Kepler,4.7,529,Google Places,matched,accommodation_d298a336a8,remapped_by_osm_id
+accommodation_a05aafbc60,12805178702,Crystal Villa,3.9,55,Google Places,matched,accommodation_be49c3d656,remapped_by_osm_id
+accommodation_f82d015f35,12809732042,Hostel Black 88,2.4,18,Google Places,matched,accommodation_2e8461c019,remapped_by_osm_id
+accommodation_fc68e42c49,12820000386,Le'genda Hotel,4.7,90,Google Places,matched,accommodation_7b9681a4d5,remapped_by_osm_id
+accommodation_230ff98d63,12951197177,House Ziyadh,3.7,141,Google Places,matched,accommodation_403ac2ab19,remapped_by_osm_id
+accommodation_2adf19bc58,12951200361,Retreat Saujana Rawang,4.4,17,Google Places,matched,accommodation_7e76ab8575,remapped_by_osm_id
+accommodation_e72ad7d90f,12951200951,Ivory Heights Bandar Country Homes,,,Google Places,matched,accommodation_231b542e81,remapped_by_osm_id
+accommodation_f8c27d898e,12951224869,D Zharif Zaffar Homes,4.2,36,Google Places,matched,accommodation_18ddd05ad1,remapped_by_osm_id
+accommodation_c2a0fd444a,12951228911,Alcedo Saujana Rawang,4.1,21,Google Places,matched,accommodation_a4bf69518e,remapped_by_osm_id
+accommodation_8d42d43739,12954078942,House Rayyan,5,49,Google Places,matched,accommodation_dea9b1ac0a,remapped_by_osm_id
+accommodation_c7508fe1c9,12954376047,Bayt Al Falah Homestay,3.6,7,Google Places,matched,accommodation_c3904de01f,remapped_by_osm_id
+accommodation_aced2cd2cb,12955627943,Nadiah Inn Homestay,3.3,3,Google Places,matched,accommodation_62b6618bd9,remapped_by_osm_id
+accommodation_bfcbc27361,13023568325,The Core Hotel,3.7,264,Google Places,matched,accommodation_f40a18056b,remapped_by_osm_id
+accommodation_ec3ea2cd5e,13026286481,Subang Park Hotel,3.4,320,Google Places,matched,accommodation_6c02bacfe9,remapped_by_osm_id
+accommodation_ddd42e0057,13026286482,Swing & Pillows @ Subang SS15,4.4,478,Google Places,matched,accommodation_91e0da5dae,remapped_by_osm_id
+accommodation_643877f717,13026742369,My SJ Hotel,4,98,Google Places,matched,accommodation_b6c402cc66,remapped_by_osm_id
+accommodation_d7263684ff,13026742370,Max Hotel SS15,3.5,322,Google Places,matched,accommodation_f0025506f9,remapped_by_osm_id
+accommodation_231cfa09fd,13041736201,Urban Inn Salak Tinggi,3.9,143,Google Places,matched,accommodation_9e794aa24c,remapped_by_osm_id
+accommodation_2928eb06d8,13058176599,Olive House,1.5,16,Google Places,matched,accommodation_07babdf138,remapped_by_osm_id
+accommodation_599749034f,13058180107,Glitz Hostel,3.9,16,Google Places,matched,accommodation_5bdc2c4371,remapped_by_osm_id
+accommodation_b1d0b5ec7c,13058180114,Ilive Hostel,3,6,Google Places,matched,accommodation_8ead4b9566,remapped_by_osm_id
+accommodation_026b3b7788,13069302124,Sweet Home,2.3,9,Google Places,matched,accommodation_94ea38face,remapped_by_osm_id
+accommodation_e8f27441c7,13076933613,Hotel Economy Kapar,3.3,202,Google Places,matched,accommodation_c8d6aabbde,remapped_by_osm_id
+accommodation_4c638716df,13385774171,OYO Comfort Hotel,4,279,Google Places,matched,accommodation_41b37d7c9b,remapped_by_osm_id
+accommodation_6eabf1af65,13395332533,Swing & Pillows (salak Tinggi),4.7,172,Google Places,matched,accommodation_6c4fb7d218,remapped_by_osm_id
+accommodation_7ae22e2fbb,13395332536,Youniq Hotel,3.6,1004,Google Places,matched,accommodation_7984038b66,remapped_by_osm_id
+accommodation_a9f4f4e990,1125356957,"Swing & Pillows @ Kota Kemuning, Shah Alam",4.7,330,Google Places,matched,accommodation_bd4ce5f0d7,remapped_by_osm_id
+accommodation_aa0bb0ccc1,13422392101,Oscar Inn Hotel,3.7,95,Google Places,matched,accommodation_d6fb3c5e78,remapped_by_osm_id
+accommodation_ae1831d0bc,13452624419,Hotel M9,3.9,40,Google Places,matched,accommodation_3d2e0480af,remapped_by_osm_id
+accommodation_df515f925d,13452624420,Rich Amore Hotel,4.5,22,Google Places,matched,accommodation_a3eda4153d,remapped_by_osm_id
+accommodation_8afca02d18,13506153640,House Aunty Effa,4.2,185,Google Places,matched,accommodation_5ba56e6ef2,remapped_by_osm_id
+accommodation_d59930c503,13506155728,House Aunty Lyza,5,49,Google Places,matched,accommodation_f676f70446,remapped_by_osm_id
+accommodation_7a41ebc87b,13506704013,House Dr Ali Uncle Ziyadh,3.7,141,Google Places,matched,accommodation_9c90c349c9,remapped_by_osm_id
+accommodation_5dc37fe70d,13508706787,KL Empire Hotel @ KLIR,4.1,56,Google Places,matched,accommodation_0159a2a34e,remapped_by_osm_id
+accommodation_2c602fe382,13523309840,Evo Studo Bangi,4.3,9,Google Places,matched,accommodation_769b182ba3,remapped_by_osm_id
+accommodation_fd187954d1,13523336652,Star Wars Evo Bangi,4.3,80,Google Places,matched,accommodation_6f42f814e1,remapped_by_osm_id
+accommodation_a163978461,13525381700,Hotel Grand Palace,3.4,292,Google Places,matched,accommodation_57848b73c3,remapped_by_osm_id
+accommodation_b39d0a30e4,13525508946,1one Ampang Hotel,4.4,45,Google Places,matched,accommodation_6c354945e2,remapped_by_osm_id
+accommodation_877550852a,13531419697,Taman Anggun 2,4.1,68,Google Places,matched,accommodation_ce3c40eec5,remapped_by_osm_id
+accommodation_3fd553a91e,13532416395,Old House Ziyadh,3.7,141,Google Places,matched,accommodation_5cbe1e37dd,remapped_by_osm_id
+accommodation_e4f25cd5b0,13572146311,Teratak Tulip Putih,4.3,4,Google Places,matched,accommodation_4e0f654f1a,remapped_by_osm_id
+accommodation_33071b7159,13858177903,SS15 MUJI Experience Homestay,2.1,8,Google Places,matched,accommodation_fd69ce6f88,remapped_by_osm_id
+accommodation_f76c686dc4,13886055349,天下民宿,,,Google Places,matched,accommodation_812e062630,remapped_by_osm_id
+accommodation_f1cfae1466,13893200306,Sungai Sekamat Homestay,5,2,Google Places,matched,accommodation_e3d94bdf0a,remapped_by_osm_id
+accommodation_2cdb203c6e,7288126,Tune KLIA2,4.5,18068,Google Places,matched,accommodation_fee20a7afb,remapped_by_osm_id
+accommodation_e657511afa,7739783,Shah's Village Hotel,5,1,Google Places,matched,accommodation_187cc7464a,remapped_by_osm_id
+accommodation_297f0ae052,8467455,Holiday Inn,4.5,586,Google Places,matched,accommodation_3366edf15a,remapped_by_osm_id
+accommodation_6e4c69eaaf,12477603,Kolej Seroja,4.2,10,Google Places,matched,accommodation_2f9cf4246b,remapped_by_osm_id
+accommodation_c224fbb9ac,14296779,Sunway Resort Hotel & Spa,4.5,9345,Google Places,matched,accommodation_a27bf5d676,remapped_by_osm_id
+accommodation_954c140aed,16827872,Courtyard,4.5,666,Google Places,matched,accommodation_1d2f42852a,remapped_by_osm_id
+accommodation_6d5951dad6,17082032,Eastin Hotel,4.5,114,Google Places,matched,accommodation_e63c7867f6,remapped_by_osm_id
+accommodation_dba4abf99f,17090292,UKIYO Hotel,3.9,125,Google Places,matched,accommodation_854789cfe2,remapped_by_osm_id
+accommodation_8c77377d47,23092396,Hotel Concorde,4.3,7087,Google Places,matched,accommodation_6835924b95,remapped_by_osm_id
+accommodation_eab5a540e2,23584746,Hotel Carlton Holiday,4.5,4062,Google Places,matched,accommodation_7db5da3881,remapped_by_osm_id
+accommodation_216c08f9b3,23798505,De'palma,4,2292,Google Places,matched,accommodation_33896238bb,remapped_by_osm_id
+accommodation_8cbeb9837c,24668258,Sama-Sama,4.5,4943,Google Places,matched,accommodation_318438200f,remapped_by_osm_id
+accommodation_860aac1669,24915813,Hotel Seri Malaysia,3.6,1343,Google Places,matched,accommodation_5b0d945cb9,remapped_by_osm_id
+accommodation_46b5d8de6b,26818378,Hotel Mardhiyyah,4.2,4904,Google Places,matched,accommodation_d82633a8c4,remapped_by_osm_id
+accommodation_6fe2cb7182,133992206,Palace Of The Golden Horses Hotel,4,3970,Google Places,matched,accommodation_db94b2cf06,remapped_by_osm_id
+accommodation_656c42ee54,144479311,Hilton Petaling Jaya,4.3,6985,Google Places,matched,accommodation_f98d1f8064,remapped_by_osm_id
+accommodation_26b4ef9791,169520388,Oriental Crystal Hotel,3.6,669,Google Places,matched,accommodation_46b046875a,remapped_by_osm_id
+accommodation_8edb3f0b2c,175769612,Genting Grand,,,Google Places,matched,accommodation_194dea0af9,remapped_by_osm_id
+accommodation_8693de8734,176115663,RW Hotel,5,1,Google Places,matched,accommodation_42cdfb2fd0,remapped_by_osm_id
+accommodation_68a1ede838,201436652,Nouvelle Hotel,4.7,90,Google Places,matched,accommodation_f242b51861,remapped_by_osm_id
+accommodation_451f090411,1326456883,Hotel Sri Puchong,3.7,332,Google Places,matched,accommodation_8012c199e5,remapped_by_osm_id
+accommodation_85a77fe18e,211092481,The Summit Hotel USJ,3.7,3519,Google Places,matched,accommodation_24313e6f49,remapped_by_osm_id
+accommodation_1813faa22c,211092507,Tanjong Subang Jaya Hotel,4.4,25,Google Places,matched,accommodation_05bebc667b,remapped_by_osm_id
+accommodation_8e04c248f4,221195020,Sunway Pyramid Hotel,4.5,10015,Google Places,matched,accommodation_74a72f4dc0,remapped_by_osm_id
+accommodation_13f4923eef,275861645,Premiere Hotel,4.2,2347,Google Places,matched,accommodation_722aef5558,remapped_by_osm_id
+accommodation_669f249d61,283544355,Royale Chulan Damansara,4.1,3796,Google Places,matched,accommodation_ad12013b75,remapped_by_osm_id
+accommodation_47a3fc28e6,295863912,Cyberview Lodge Resort And Spa,4.3,4747,Google Places,matched,accommodation_e62c414467,remapped_by_osm_id
+accommodation_8189cc2357,296774047,Tune KLIA Aeropolis,4.4,10278,Google Places,matched,accommodation_0fc27ba14f,remapped_by_osm_id
+accommodation_c1042e0ebc,310242457,De Palma Hotel,4.2,62,Google Places,matched,accommodation_38c4651f66,remapped_by_osm_id
+accommodation_39528be4ab,312027794,Kolej Anggerik,3.5,245,Google Places,matched,accommodation_9e7ab9b591,remapped_by_osm_id
+accommodation_08bdbfbcf0,366071850,Amverton,4.2,2543,Google Places,matched,accommodation_6d162e3ca9,remapped_by_osm_id
+accommodation_733287d4f0,367235289,Hilton Shah Alam Glenmarie,4.4,50,Google Places,matched,accommodation_2c451b147e,remapped_by_osm_id
+accommodation_f1907d0e8e,372791999,Hotel Puri Pujangga @ UKM Bangi,4.4,6088,Google Places,matched,accommodation_b9fc8cdd94,remapped_by_osm_id
+accommodation_961403c843,420952829,Movenpick Tabung Haji,4.4,5996,Google Places,matched,accommodation_60b579f49b,remapped_by_osm_id
+accommodation_4bc65d1f7d,425036034,Park Inn By Radisson,4.3,935,Google Places,matched,accommodation_226067b671,remapped_by_osm_id
+accommodation_aefeaed3a5,428729497,Ibis Styles,4,703,Google Places,matched,accommodation_5eacaa0e04,remapped_by_osm_id
+accommodation_f0b1c6ca14,449727355,FRIM Guesthouse,5,3,Google Places,matched,accommodation_85dc8f284a,remapped_by_osm_id
+accommodation_65a45e64e0,484132586,Concorde Inn KLIA,4.5,2799,Google Places,matched,accommodation_6f5910612b,remapped_by_osm_id
+accommodation_33a2888c19,579223770,D'metro Hotel,3.6,520,Google Places,matched,accommodation_413791de3e,remapped_by_osm_id
+accommodation_50a15ab32c,581791402,Premela Suites,4.2,1039,Google Places,matched,accommodation_078ea7e6b1,remapped_by_osm_id
+accommodation_5ff03ac87e,612798733,Qliq Hotel,3.9,1618,Google Places,matched,accommodation_feb13377fc,remapped_by_osm_id
+accommodation_f77a520ce3,619493292,Homestay Villa Solihin Sungai Buloh,4.4,161,Google Places,matched,accommodation_c7a58b4d53,remapped_by_osm_id
+accommodation_5345c4c70c,643414439,Bangi Guest House (teras Jernang Branch),4.3,60,Google Places,matched,accommodation_1629f36bf7,remapped_by_osm_id
+accommodation_217da9bf90,682797603,Asrama Putera,3,2,Google Places,matched,accommodation_d65ee57463,remapped_by_osm_id
+accommodation_277ef4d5e4,682807285,Asrama Saidina Umar Al-Khattab,5,1,Google Places,matched,accommodation_486e5ae011,remapped_by_osm_id
+accommodation_1411fa5f03,682807668,Asrama Saidina Abu Bakar As-Siddiq,,,Google Places,matched,accommodation_f7d8db56b5,remapped_by_osm_id
+accommodation_b0d79ae1a7,682808913,Asrama IKBN,3.5,14,Google Places,matched,accommodation_e17e633cb1,remapped_by_osm_id
+,711959602,,3.8,504,Google Places,matched,accommodation_148aebe792,osm_id_not_in_afed
+accommodation_e71c50ba71,752325464,Evo,4.3,80,Google Places,matched,accommodation_b7cca8737e,remapped_by_osm_id
+accommodation_2673fb8a3f,787651631,Two IOI Square,3.9,28,Google Places,matched,accommodation_cafe7de9b8,remapped_by_osm_id
+accommodation_5097036aa4,787651634,Putrajaya Marriott Hotel,4.3,6237,Google Places,matched,accommodation_d6b4263de1,remapped_by_osm_id
+accommodation_154f8c61af,866499181,Aliya Hotel,3.6,683,Google Places,matched,accommodation_b874d1b13c,remapped_by_osm_id
+accommodation_7db7bc4aa7,866499187,Wyndham Acmar Klang,4.4,3131,Google Places,matched,accommodation_86e8ad1b0c,remapped_by_osm_id
+accommodation_bc80d099a8,878494495,Top Glove Female Hostel,4.3,21,Google Places,matched,accommodation_cf76beea58,remapped_by_osm_id
+accommodation_183a505dff,884003697,Grand Dorsett Subang,4.2,6321,Google Places,matched,accommodation_51055e4090,remapped_by_osm_id
+accommodation_2d8c647023,884011744,Geno Hotel,4.1,3055,Google Places,matched,accommodation_ad9a22a3b7,remapped_by_osm_id
+accommodation_e2db3221df,888677101,AC Hotels,3.8,355,Google Places,matched,accommodation_63dd58f577,remapped_by_osm_id
+accommodation_b9004cc84a,899154643,Nexus Shah Alam,3.9,914,Google Places,matched,accommodation_1828577e9e,remapped_by_osm_id
+accommodation_d984a4bc2a,912732520,Gold Coast Morib International Resort,3,625,Google Places,matched,accommodation_520f2fd46e,remapped_by_osm_id
+accommodation_202be2cd24,1009670593,Hotel Armada Petaling Jaya,4.1,3327,Google Places,matched,accommodation_299123653b,remapped_by_osm_id
+accommodation_836f842035,1009670596,Sheraton Petaling Jaya Hotel,4.4,4924,Google Places,matched,accommodation_83ab71a67e,remapped_by_osm_id
+accommodation_42ba3269f4,1009689769,Royale Chulan The Curve,4,1880,Google Places,matched,accommodation_8097b2207b,remapped_by_osm_id
+accommodation_f07eb2f89c,1018447960,One World Hotel,4.4,6889,Google Places,matched,accommodation_5dd1b57285,remapped_by_osm_id
+accommodation_a904dbaa77,1072948193,Prescott Ace Hotel,4.1,1851,Google Places,matched,accommodation_51bf63c65f,remapped_by_osm_id
+accommodation_7cec555a47,1078958124,Le Méridien Putrajaya,4.5,8996,Google Places,matched,accommodation_677b6edbc2,remapped_by_osm_id
+accommodation_dcbf9c72b1,1079434372,Doubletree By Hilton Shah Alam I-City,4.5,1595,Google Places,matched,accommodation_93c206f102,remapped_by_osm_id
+accommodation_6b35c1fc8c,1080015893,Palm Garden Hotel,4.1,3400,Google Places,matched,accommodation_4c6e277e5c,remapped_by_osm_id
+accommodation_42d49cf204,1080543043,Hotel Tenera,4.3,4943,Google Places,matched,accommodation_159a9568ac,remapped_by_osm_id
+accommodation_7aa6d7c271,1084511853,Pulau Ketam Inn,3.9,109,Google Places,matched,accommodation_b650053f96,remapped_by_osm_id
+accommodation_0e1e2dec80,1106401971,Homestay Batu Arang,5,8,Google Places,matched,accommodation_1528a15a4a,remapped_by_osm_id
+accommodation_1d28f6b718,1122900316,Moxy Putrajaya Hotel,4.5,730,Google Places,matched,accommodation_5dc884034f,remapped_by_osm_id
+accommodation_2e98645ed0,1126646249,Smooth Room Stay Site A,4.8,38,Google Places,matched,accommodation_a2cd110dde,remapped_by_osm_id
+accommodation_6017f23759,1126646250,Smooth Room Stay Site B,4.8,38,Google Places,matched,accommodation_4c19da4fc6,remapped_by_osm_id
+accommodation_e8dcafda53,1126646259,Teratak Room Stay Building A,4.8,33,Google Places,matched,accommodation_9cc6ebf427,remapped_by_osm_id
+accommodation_861003099d,1126646260,Teratak Room Stay Building B,4.7,60,Google Places,matched,accommodation_6e03bdc881,remapped_by_osm_id
+accommodation_63c09530b9,1137616005,Kem Latihan & Rekreasi Sungai Congkak,4.3,46,Google Places,matched,accommodation_959d604c5b,remapped_by_osm_id
+accommodation_4e89bba73b,1161399834,Hotel Le-Shore,4.4,412,Google Places,matched,accommodation_caed5f57cd,remapped_by_osm_id
+accommodation_ab9cff6284,1167551225,De Palma Eco-Resort Kuala Selangor,3.9,1255,Google Places,matched,accommodation_1ade229b57,remapped_by_osm_id
+accommodation_dd7e15dbb6,1168535239,Rumah Rehat VVIP,4.2,304,Google Places,matched,accommodation_1c3399c978,remapped_by_osm_id
+,1176527533,,3.4,261,Google Places,matched,accommodation_69e4995654,osm_id_not_in_afed
+accommodation_6285e4925f,1182670684,Jati 09,3.9,100,Google Places,matched,accommodation_21a23e305d,remapped_by_osm_id
+accommodation_d3c5f71320,1182670685,Jati 07,4.6,1946,Google Places,matched,accommodation_086a7c8a78,remapped_by_osm_id
+accommodation_c824a9c184,1182670686,Jati 05,4.6,1946,Google Places,matched,accommodation_ca0ad44c8d,remapped_by_osm_id
+accommodation_9dc053e819,1182670687,Jati 03,4.4,1557,Google Places,matched,accommodation_d71087255f,remapped_by_osm_id
+accommodation_f63b411530,1182670688,Jati 01,3.7,823,Google Places,matched,accommodation_8a28082c85,remapped_by_osm_id
+accommodation_992a10feec,1182670689,Jati 10,4.4,6088,Google Places,matched,accommodation_f52dadb9aa,remapped_by_osm_id
+accommodation_06bcd93ee3,1182670690,Jati 08,4.6,1946,Google Places,matched,accommodation_4a63faeb77,remapped_by_osm_id
+accommodation_f0b31a72c4,1182670691,Jati 06,4.6,1946,Google Places,matched,accommodation_8a318f3a05,remapped_by_osm_id
+accommodation_5339feb7ff,1182670692,Jati 04,4.6,1946,Google Places,matched,accommodation_9782715467,remapped_by_osm_id
+accommodation_ad66196514,1182670693,Jati 02,4.6,1946,Google Places,matched,accommodation_586a710255,remapped_by_osm_id
+accommodation_56999c9827,1182674037,Dorm A,4.3,7087,Google Places,matched,accommodation_7c060d0bfc,remapped_by_osm_id
+accommodation_483a5f3166,1182674039,Dorm B,5,6,Google Places,matched,accommodation_a4c10f46ff,remapped_by_osm_id
+accommodation_4c5170d00b,1182674040,Dorm H,5,6,Google Places,matched,accommodation_907fd02386,remapped_by_osm_id
+accommodation_f1c0087100,1182674041,Dorm C,4.4,450,Google Places,matched,accommodation_3e4ce5834c,remapped_by_osm_id
+accommodation_2d489a76cb,1182674042,Dorm D,4.4,450,Google Places,matched,accommodation_d1345b186d,remapped_by_osm_id
+accommodation_d78d80950a,1182674043,Dorm G,5,6,Google Places,matched,accommodation_3a07b82a36,remapped_by_osm_id
+accommodation_8b126e4cb6,1182674044,Dorm E,3.6,2324,Google Places,matched,accommodation_f1f25de600,remapped_by_osm_id
+accommodation_063770fa79,1182674045,Dorm F,4.3,7087,Google Places,matched,accommodation_82eecd8585,remapped_by_osm_id
+accommodation_ba9348d00a,1185571597,KSL Esplanade Hotel,4.2,1011,Google Places,matched,accommodation_eba2ee4b32,remapped_by_osm_id
+accommodation_1fa418effb,1302101650,Grand Sabak Hotel & Mini Convention Centre,4.3,96,Google Places,matched,accommodation_adb2ddf489,remapped_by_osm_id
+accommodation_59fb44bcab,1312664318,FOX Hotel Glenmarie Shah Alam,4.1,192,Google Places,matched,accommodation_e12b97e4f0,remapped_by_osm_id
+accommodation_a5f4eef1f0,304666144,Rumah Rehat Kenamaan Segamat,4.8,55,Google Places,matched,accommodation_1e2cc9cea4,remapped_by_osm_id
+accommodation_f061d745a0,358487852,Hotel Harmony,3.4,45,Google Places,matched,accommodation_6534aefd45,remapped_by_osm_id
+accommodation_59ac5e48b4,951073357,Rimba Resort,4.6,236,Google Places,matched,accommodation_4b27320e92,remapped_by_osm_id
+accommodation_6e27c1fb23,951073395,Sea Gypsy Resort,4.6,221,Google Places,matched,accommodation_94ce820d8d,remapped_by_osm_id
+accommodation_e71881d487,972351749,Swan Garden,4.2,281,Google Places,matched,accommodation_241cff8ef2,remapped_by_osm_id
+accommodation_98e8d93bf2,1226062611,Timotel Hotel,3,2,Google Places,matched,accommodation_d9566f47f1,remapped_by_osm_id
+accommodation_45de9cebdb,3781826741,Kolej Tun Hussein Onn,4.5,23,Google Places,matched,accommodation_67c660e67d,remapped_by_osm_id
+accommodation_bedecbd9a6,1471659487,Kolej Tun Razak,3.9,7,Google Places,matched,accommodation_07d4503328,remapped_by_osm_id
+accommodation_17cb9b5d77,1471659511,Kolej Datin Seri Endon,3.5,2,Google Places,matched,accommodation_e0e2b52d9d,remapped_by_osm_id
+accommodation_adfab839ba,1471659514,Kolej Tuanku Canselor,4.3,105,Google Places,matched,accommodation_50dca9a019,remapped_by_osm_id
+accommodation_f463f5e752,1471659517,Kolej Rahman Putra,4,129,Google Places,matched,accommodation_d791d06ba1,remapped_by_osm_id
+accommodation_4a324ab12a,1672783091,Citrus Hotel,3.7,2491,Google Places,matched,accommodation_f93cc4426f,remapped_by_osm_id
+accommodation_0f854ba6e4,1701782241,Garden Hotel,3.6,213,Google Places,matched,accommodation_f370ec1dd6,remapped_by_osm_id
+accommodation_1fee8564c3,1701782259,Meilin Hotel,3.8,53,Google Places,matched,accommodation_87bcd7492c,remapped_by_osm_id
+accommodation_cafaaf4354,1701782267,Bungaraya Hotel,4.4,336,Google Places,matched,accommodation_6f35f669a5,remapped_by_osm_id
+accommodation_763b1f0c1e,1704471510,Hong Kong Hotel,3.6,289,Google Places,matched,accommodation_7cc84bc82d,remapped_by_osm_id
+accommodation_1ea2e464df,1704471512,JB Hotel,3.8,186,Google Places,matched,accommodation_c392d92863,remapped_by_osm_id
+accommodation_bd52833b66,1704471525,Meldrum Hotel,3.8,352,Google Places,matched,accommodation_7c9feec3c5,remapped_by_osm_id
+accommodation_9a5e8599fe,1707973342,Cintaayu,,,Google Places,matched,accommodation_edcf7f0d44,remapped_by_osm_id
+accommodation_a3730e2de6,1711346476,Hotel Pontian,3.8,186,Google Places,matched,accommodation_982650f1c1,remapped_by_osm_id
+accommodation_6632ecbf1f,1712488981,Hotel Wan Loong,3.3,139,Google Places,matched,accommodation_416cc12d32,remapped_by_osm_id
+accommodation_e1b5a5a65f,1879078351,Coconut Resort,3.7,238,Google Places,matched,accommodation_2aad28ef28,remapped_by_osm_id
+accommodation_d60ce1ba18,1880201301,Twin Beach Resort,4.8,197,Google Places,matched,accommodation_583de8eeaf,remapped_by_osm_id
+accommodation_69f8deb824,1920294035,Junansa Villa,4.2,102,Google Places,matched,accommodation_3d56db7dd8,remapped_by_osm_id
+accommodation_7502259bfc,2004146817,Oriental City Inn,3.7,222,Google Places,matched,accommodation_1c711e3dc7,remapped_by_osm_id
+accommodation_367722f0b8,2004147899,Cultural City Inn,3.7,135,Google Places,matched,accommodation_10e2ca53a1,remapped_by_osm_id
+accommodation_dd99c7ab1e,2081272162,Orient Hotel,3.6,669,Google Places,matched,accommodation_e3292be905,remapped_by_osm_id
+accommodation_e50c261415,2163857914,Scholar INN (guest House),4.2,934,Google Places,matched,accommodation_365901319a,remapped_by_osm_id
+accommodation_07364b5867,2165423555,Kolej Tun Doktor Ismail,3.9,22,Google Places,matched,accommodation_045eb84425,remapped_by_osm_id
+accommodation_a506df45b2,2197591473,Rina Balinese Resort,4.5,434,Google Places,matched,accommodation_1d3bd62cb9,remapped_by_osm_id
+accommodation_0be673e5cc,2402982876,Bluebell Hotel,3.4,254,Google Places,matched,accommodation_13b169c223,remapped_by_osm_id
+accommodation_5814310d0c,2419955974,8 Days Boutique Hotel,4,803,Google Places,matched,accommodation_dd179d824c,remapped_by_osm_id
+accommodation_fe66e91de2,2513538664,Bluewater Hotel,3.3,108,Google Places,matched,accommodation_2b9b128c3f,remapped_by_osm_id
+accommodation_c01884ccfa,2584916441,Muara Inn,3.6,32,Google Places,matched,accommodation_ebe2baef91,remapped_by_osm_id
+accommodation_84ec84391a,2746828581,Fives Hotel,4.5,1595,Google Places,matched,accommodation_5b3e6f47c2,remapped_by_osm_id
+accommodation_60b19bf52e,2800941866,Mersing,3.5,539,Google Places,matched,accommodation_ccc2204ee0,remapped_by_osm_id
+accommodation_4674b40385,2800942633,Embassy,3.5,149,Google Places,matched,accommodation_9ea3cde83b,remapped_by_osm_id
+accommodation_6e793eaadf,699940574,Chariton Hotel,4.4,4924,Google Places,matched,accommodation_a137d65769,remapped_by_osm_id
+accommodation_5e540a7539,3357618283,Hotel Pintar,3.7,583,Google Places,matched,accommodation_d4344b0d7f,remapped_by_osm_id
+accommodation_cf4bedf61d,3385899663,Hotel Classic,5,1,Google Places,matched,accommodation_287eb858e6,remapped_by_osm_id
+accommodation_37936fc1c9,3557985832,Bliss Boutique Hotel,4.3,269,Google Places,matched,accommodation_0567b8b407,remapped_by_osm_id
+accommodation_32a5cce440,3687583633,Belllo Hotel,3.9,897,Google Places,matched,accommodation_dd8f821e06,remapped_by_osm_id
+accommodation_2197c1ee28,3770148917,Orchid Valley,4.1,10165,Google Places,matched,accommodation_15caa538e2,remapped_by_osm_id
+accommodation_a8f73a6e10,4142083492,Mayres Hotel,3.3,351,Google Places,matched,accommodation_3abb317313,remapped_by_osm_id
+accommodation_fc9c512968,4142091189,Restin Hotel,4.3,7087,Google Places,matched,accommodation_80397586d5,remapped_by_osm_id
+accommodation_7afc2b80d8,11807068388,Sakura Hotel,3.7,208,Google Places,matched,accommodation_04ba5f081b,remapped_by_osm_id
+accommodation_6c20c423cc,4175995398,Memory Homestay,4.4,60,Google Places,matched,accommodation_dc8e4e514d,remapped_by_osm_id
+accommodation_8c04462af2,4202411321,Wonderful,3.7,129,Google Places,matched,accommodation_95126fad57,remapped_by_osm_id
+accommodation_aa8573046c,4219430990,Double K Hostel,4.2,395,Google Places,matched,accommodation_ee3f138319,remapped_by_osm_id
+accommodation_cbeba9b5fe,4225663696,888 Boutique Hotel,4.2,1631,Google Places,matched,accommodation_4bcfbecf56,remapped_by_osm_id
+accommodation_2dbbbdb1ad,4230844628,Sebana Cove Resort,4.2,403,Google Places,matched,accommodation_1664221b6c,remapped_by_osm_id
+accommodation_5c7417fc14,4234909489,Impiana,4.2,6706,Google Places,matched,accommodation_edbead6b3f,remapped_by_osm_id
+accommodation_4f373d9480,4235449893,Le Grandeur Palm Resort,4,2690,Google Places,matched,accommodation_d73fba282b,remapped_by_osm_id
+accommodation_dccb5bec36,4240279889,Masna,3.5,167,Google Places,matched,accommodation_0ab62b77e5,remapped_by_osm_id
+accommodation_b988e045eb,4240811194,ID Hotel,4,327,Google Places,matched,accommodation_28b045ff32,remapped_by_osm_id
+accommodation_79c5eeed2a,4247881194,J.G. Resort Hotel,4.2,104,Google Places,matched,accommodation_039eba4a59,remapped_by_osm_id
+accommodation_3631687aad,4265344376,Teratak Bonda,4.2,48,Google Places,matched,accommodation_ab695515d5,remapped_by_osm_id
+accommodation_10a8b76e50,4265727358,D'inspire,4,519,Google Places,matched,accommodation_05e68e3921,remapped_by_osm_id
+accommodation_419659694a,4275521092,Zeeadam Guesthouse,3.7,18,Google Places,matched,accommodation_488da2bf85,remapped_by_osm_id
+accommodation_0cac91fc69,4275934391,Vintage,4.1,306,Google Places,matched,accommodation_0c7bf8f544,remapped_by_osm_id
+accommodation_5b4db70a76,4316352194,Hotel PPT,4.3,2086,Google Places,matched,accommodation_b87eb6d5eb,remapped_by_osm_id
+accommodation_dc8f9451f1,4329314289,D'view,3.6,347,Google Places,matched,accommodation_8e7b62fdc6,remapped_by_osm_id
+accommodation_dea2fe171b,4329361589,Sakiza View Mersing,3.4,168,Google Places,matched,accommodation_9caea02d6b,remapped_by_osm_id
+accommodation_488fa00935,4331606792,Country,3.8,418,Google Places,matched,accommodation_0f8296e4e9,remapped_by_osm_id
+accommodation_3716d4b518,4331606793,River Side Budget,3.8,186,Google Places,matched,accommodation_96f5088cd8,remapped_by_osm_id
+accommodation_5ecb3c0f59,4331608492,Hoi Seng,3,3,Google Places,matched,accommodation_a8dc4db693,remapped_by_osm_id
+accommodation_5556f48d8a,4331608495,River Side,4.1,263,Google Places,matched,accommodation_7da3e9d7fd,remapped_by_osm_id
+accommodation_25a5b14927,4334919514,Bluewater,3.3,20,Google Places,matched,accommodation_c67e68bcb6,remapped_by_osm_id
+accommodation_f795cf1961,4335709757,Desasiswa Taman Kelisa,4.1,101,Google Places,matched,accommodation_020f8ceedb,remapped_by_osm_id
+accommodation_e3229c6a0b,4339129890,Home,3.9,222,Google Places,matched,accommodation_1f55a0c0f5,remapped_by_osm_id
+accommodation_2a7571f21f,4357551690,Goody Hotel,3.6,122,Google Places,matched,accommodation_b6a23b61a7,remapped_by_osm_id
+accommodation_8428759156,10605295219,Kozi Hotel,3.8,111,Google Places,matched,accommodation_7fe2815241,remapped_by_osm_id
+accommodation_b6e5303109,4375696887,Euro Hotel Skudai,3.2,371,Google Places,matched,accommodation_5ffeb7a6e3,remapped_by_osm_id
+accommodation_4f4bae7596,4375696888,Euro Plus,3.3,135,Google Places,matched,accommodation_bfe2843374,remapped_by_osm_id
+accommodation_77cf348e17,4402082889,Hotel Eighty One,4.4,6889,Google Places,matched,accommodation_5d17ad81d1,remapped_by_osm_id
+accommodation_25fd47dc83,4405185992,Homestay Johor Tangkak Amir Damia,4.9,43,Google Places,matched,accommodation_bcaa9621d8,remapped_by_osm_id
+accommodation_c7e66b314e,4407686789,Home Stay Bekok,3.7,29,Google Places,matched,accommodation_455a54c113,remapped_by_osm_id
+accommodation_183e23d0b4,4411442725,Hanyasatu Hotel,3.8,186,Google Places,matched,accommodation_5c600616a2,remapped_by_osm_id
+accommodation_8c2efdd110,4411442727,Hotel CIQ,3.9,380,Google Places,matched,accommodation_3a423db203,remapped_by_osm_id
+accommodation_b08bc0a426,4411442728,Z Hotel,4.6,395,Google Places,matched,accommodation_0a15aa061d,remapped_by_osm_id
+accommodation_1756870e1a,4411442729,New Hotel,4.7,90,Google Places,matched,accommodation_948f1c085d,remapped_by_osm_id
+accommodation_199d24c76f,356256890,T Hotel,3.2,53,Google Places,matched,accommodation_0a105861c6,remapped_by_osm_id
+accommodation_5532a15686,4428820483,Singgah Inn Boutique Hotel,5,1,Google Places,matched,accommodation_e1b3958e40,remapped_by_osm_id
+accommodation_1fed3a6470,4458666390,Massage For Man,3.8,72,Google Places,matched,accommodation_956b252d93,remapped_by_osm_id
+accommodation_c648de3a16,4501704390,Lading 31,4.4,1198,Google Places,matched,accommodation_976f727c27,remapped_by_osm_id
+accommodation_9d37cf7024,4539197740,Hotel Zamburger Swiss Permas,3.4,95,Google Places,matched,accommodation_372bfe0cd8,remapped_by_osm_id
+accommodation_40564cd7af,993213423,Hotel Jen,4.3,7103,Google Places,matched,accommodation_e86954649c,remapped_by_osm_id
+accommodation_e98ff66f49,4635109863,Forest City Phoenix Hotel,4.2,462,Google Places,matched,accommodation_e0032af168,remapped_by_osm_id
+accommodation_7cee25c9a3,4650629390,Havona Hotel,4.8,187,Google Places,matched,accommodation_8c0a094c61,remapped_by_osm_id
+accommodation_b5db85562b,4664897689,Homestay Dhiya Afina,4.8,37,Google Places,matched,accommodation_5e31517b56,remapped_by_osm_id
+accommodation_3b0c5e1622,4692742786,Sweet,3.8,164,Google Places,matched,accommodation_2a57bcd727,remapped_by_osm_id
+accommodation_a0d688ff49,4714142890,Ben's House,3.9,259,Google Places,matched,accommodation_64412d5c63,remapped_by_osm_id
+accommodation_f72698125f,4756031521,Mewah View Luxurious Apartment,4.2,140,Google Places,matched,accommodation_7cae84a923,remapped_by_osm_id
+accommodation_675d93d7c7,4741035725,Hotel Gest Inn,2.4,129,Google Places,matched,accommodation_e216b464ee,remapped_by_osm_id
+accommodation_06da1e067d,4766973032,White House Hotel,3.7,95,Google Places,matched,accommodation_f62c95f842,remapped_by_osm_id
+accommodation_232cbd2d67,4769186683,Double K,4.6,13,Google Places,matched,accommodation_a41f7b8abd,remapped_by_osm_id
+accommodation_edcacb40e8,4824379821,Hotel Leewa,4.4,412,Google Places,matched,accommodation_739f44ddba,remapped_by_osm_id
+accommodation_f2368ccc7c,4827949521,May Flower Hotel,3.8,184,Google Places,matched,accommodation_9594dec4a4,remapped_by_osm_id
+accommodation_b34310cd40,6038603985,Homestay,4.5,581,Google Places,matched,accommodation_4e060418f1,remapped_by_osm_id
+accommodation_3191f53275,4875445221,Ghazrins Budget Hotel,3.8,568,Google Places,matched,accommodation_0f637493a7,remapped_by_osm_id
+accommodation_444768cc95,4851942021,Austin Suite Service Apartments,2.7,7,Google Places,matched,accommodation_41039d760b,remapped_by_osm_id
+accommodation_33618e0a30,4866231821,Sam Huat Hotel,2.8,163,Google Places,matched,accommodation_e7ada2b040,remapped_by_osm_id
+accommodation_b6417f6c4c,4875518821,Red Velvet Hotel,4,72,Google Places,matched,accommodation_7a87237e1a,remapped_by_osm_id
+accommodation_a06ac3a0d7,4882604223,Hotel Dragon Inn,3.9,89,Google Places,matched,accommodation_cb4aca9463,remapped_by_osm_id
+accommodation_aef9a5fff6,4933545521,Rumah Sg Abong,3.7,33,Google Places,matched,accommodation_d9072ef5b8,remapped_by_osm_id
+accommodation_b481a5203c,4934049388,Mersing Inn Hotel,3.7,46,Google Places,matched,accommodation_63017298ef,remapped_by_osm_id
+accommodation_20d55e7a42,4934810128,Myra,3.1,55,Google Places,matched,accommodation_72680f019f,remapped_by_osm_id
+accommodation_f4f5b53beb,4934810928,Inari,4.3,1013,Google Places,matched,accommodation_23c2106f4f,remapped_by_osm_id
+accommodation_028653e219,4935019631,Golden City,3.9,14,Google Places,matched,accommodation_a09c149afe,remapped_by_osm_id
+accommodation_a6e31818b5,4936370333,Cik Usop Serom,3.3,558,Google Places,matched,accommodation_c52eac0a4e,remapped_by_osm_id
+accommodation_c0feb3ebe7,4936988624,Rumah Paksu Salim,4.4,412,Google Places,matched,accommodation_0c6afcc579,remapped_by_osm_id
+accommodation_0b46c53514,4996555823,Air Bnb,4.8,1233,Google Places,matched,accommodation_6e9750f765,remapped_by_osm_id
+accommodation_a30ba1e583,5004935941,H3 Hotel,3.3,276,Google Places,matched,accommodation_da69a978ea,remapped_by_osm_id
+accommodation_3c2111a838,5100079122,Mirage Island Resort,4.3,103,Google Places,matched,accommodation_b4da0b7605,remapped_by_osm_id
+accommodation_d7588f9fdb,5111933105,D'coconut Resort,3.7,238,Google Places,matched,accommodation_67873af48e,remapped_by_osm_id
+accommodation_ccaebf4224,5111932879,Aseania Beach Resort,4.1,254,Google Places,matched,accommodation_0bb09e0ef0,remapped_by_osm_id
+accommodation_4b54e817fc,5112209434,Midori Concept Hotel,4.5,653,Google Places,matched,accommodation_34519b21fd,remapped_by_osm_id
+accommodation_90f6b7624a,5123086814,Guesthouse Johor,3.8,186,Google Places,matched,accommodation_306c93ae50,remapped_by_osm_id
+accommodation_a4300d9f60,5578522023,Rose Cottage,4,121,Google Places,matched,accommodation_46881c6664,remapped_by_osm_id
+accommodation_64ec662a79,5146572822,Li Garden Hotel,3.9,553,Google Places,matched,accommodation_b145bb985c,remapped_by_osm_id
+accommodation_0867312f83,5175613821,Omar's Backpackers Hostel,4.5,10,Google Places,matched,accommodation_9a3c276292,remapped_by_osm_id
+accommodation_aa1d29f374,5193392522,Ophir Hotel,3.5,317,Google Places,matched,accommodation_d4054c6fe4,remapped_by_osm_id
+accommodation_77e2c10d3d,5208759622,Hotel New Dawn,4,241,Google Places,matched,accommodation_94d34822ce,remapped_by_osm_id
+accommodation_66db7ada16,13850646393,Riverview Hotel,3.4,347,Google Places,matched,accommodation_8381e8c95e,remapped_by_osm_id
+accommodation_ec7537f1e2,5257085399,Townview Hotel,3.8,174,Google Places,matched,accommodation_7a028000af,remapped_by_osm_id
+accommodation_a888e8a5bc,5296799821,Horizon Residence Apartment,3.8,84,Google Places,matched,accommodation_5d2b11af74,remapped_by_osm_id
+accommodation_0f2af65624,5416261223,Happiness,3.8,12,Google Places,matched,accommodation_0f4c484b59,remapped_by_osm_id
+accommodation_f25c9028d4,5423695568,Homestay Felcra Sungai Ara,3.7,9,Google Places,matched,accommodation_3a91b1e37f,remapped_by_osm_id
+accommodation_eed24db215,5436868068,Homestay Makjun,4.9,66,Google Places,matched,accommodation_4283320d8b,remapped_by_osm_id
+accommodation_c4cbff17ad,5464537222,Hotel Ciq,3.9,380,Google Places,matched,accommodation_ba8f5876fe,remapped_by_osm_id
+accommodation_c46b9030da,5494944622,Princess Hotel,4.4,224,Google Places,matched,accommodation_970fdc02a2,remapped_by_osm_id
+accommodation_8b1223edde,5578513022,Retto Hotel,3.6,1612,Google Places,matched,accommodation_6c53640eab,remapped_by_osm_id
+accommodation_7e067b70ad,5599724621,Boutique Hotel,4.7,90,Google Places,matched,accommodation_561f3ce93f,remapped_by_osm_id
+accommodation_00feceb357,5643635649,Kong Khian Hing Hotel,3.8,15,Google Places,matched,accommodation_7cdd9f9de0,remapped_by_osm_id
+accommodation_ccadfd891d,5643635652,Sayang Homestay,5,29,Google Places,matched,accommodation_2325a82206,remapped_by_osm_id
+accommodation_64393e9d79,5643635653,Skylight Hotel,4.8,231,Google Places,matched,accommodation_02e9dc7724,remapped_by_osm_id
+accommodation_1eaa771043,12738701237,Creator Hotel,4,533,Google Places,matched,accommodation_55e3182538,remapped_by_osm_id
+accommodation_fa4da83729,5643635806,Exin Homestay,,,Google Places,matched,accommodation_83479d8770,remapped_by_osm_id
+accommodation_325c6efa93,5669010532,The Westin Desaru Coast Resort,4.5,2436,Google Places,matched,accommodation_e27edc0924,remapped_by_osm_id
+accommodation_96c8dbed97,5677594718,Sri Hoover Hotel,3.9,176,Google Places,matched,accommodation_ab7e2b6695,remapped_by_osm_id
+accommodation_904f940f11,5818674353,Kluang Villa Airbnb,5,4,Google Places,matched,accommodation_d7c3726a4d,remapped_by_osm_id
+accommodation_e81f06e198,5853277885,BEI Boutiques Hotel,3.9,370,Google Places,matched,accommodation_686112cc3f,remapped_by_osm_id
+accommodation_918ef913b7,5874223988,Southkey Mosaic @ JB City Homestay,4.5,4,Google Places,matched,accommodation_9ef22d7842,remapped_by_osm_id
+accommodation_e0b5d9e6fe,5995778046,DK Hotel,4,416,Google Places,matched,accommodation_13c3522f03,remapped_by_osm_id
+accommodation_a3b8e4b34a,5998511759,Thistle Johor Bahru,4.5,6308,Google Places,matched,accommodation_0cd7c2fc86,remapped_by_osm_id
+accommodation_c1cc4e17df,6036265685,Citizen Hotel,4.5,1253,Google Places,matched,accommodation_5892c744e4,remapped_by_osm_id
+accommodation_ca212ed56f,6036283185,Hotel Ppt Muar,4,918,Google Places,matched,accommodation_8d69a2302c,remapped_by_osm_id
+accommodation_0ad47a760b,6036404987,Streetview,3.9,288,Google Places,matched,accommodation_4a7c6660bc,remapped_by_osm_id
+accommodation_916f11bbda,6038600386,Dinamik Homestay,5,21,Google Places,matched,accommodation_71e475bfcd,remapped_by_osm_id
+accommodation_e4bad626b5,6040806286,Mega 68,4.2,165,Google Places,matched,accommodation_dd27ad6934,remapped_by_osm_id
+accommodation_19ccd81d9c,6183346150,Tiong Hua Hotel,4.2,150,Google Places,matched,accommodation_cd615c0b5b,remapped_by_osm_id
+accommodation_bdee56640f,6222248586,Laiing Hotel,4.3,7087,Google Places,matched,accommodation_bbb2f31d0a,remapped_by_osm_id
+accommodation_fc2e37d79c,6245967658,Hotel Zamsaham,3.7,392,Google Places,matched,accommodation_3320ace13e,remapped_by_osm_id
+accommodation_c46b1fad25,6250837952,Impiana Hotel Senai,4.6,6762,Google Places,matched,accommodation_054bfbede8,remapped_by_osm_id
+accommodation_86cf76ee8b,6312045086,Asrama Pertubuhan Kebajikan An Nur,5,6,Google Places,matched,accommodation_d0ca611a26,remapped_by_osm_id
+accommodation_33e475bdbc,6351619861,Hi-Tech 1,,,Google Places,matched,accommodation_d416c7543a,remapped_by_osm_id
+accommodation_d08f4c10f2,6351619862,Hi-Tech 2,3.8,38,Google Places,matched,accommodation_925681a0ec,remapped_by_osm_id
+accommodation_72bb738e50,6351619863,Hi-Tech 3,3.1,7,Google Places,matched,accommodation_d43c5fd7c5,remapped_by_osm_id
+accommodation_6c5dd39e7d,6351619864,Info-Tech 1,4.9,1571,Google Places,matched,accommodation_2cbf18af31,remapped_by_osm_id
+accommodation_1213791193,6351619865,Info-Tech 2,4.9,1571,Google Places,matched,accommodation_061a721c31,remapped_by_osm_id
+accommodation_9ab5157584,6351656784,Politeknik Ibrahim Sultan Jati Inn,3.6,8,Google Places,matched,accommodation_0da96c7a5a,remapped_by_osm_id
+accommodation_a783ee63eb,6357648367,Hi- 10,4.4,59,Google Places,matched,accommodation_1518759c5b,remapped_by_osm_id
+accommodation_02eadb4135,211569125,New York Hotel,3.8,4157,Google Places,matched,accommodation_9aba89dc02,remapped_by_osm_id
+accommodation_681e1ac756,6416253487,Sunflower Hotel,3.5,76,Google Places,matched,accommodation_6a024a6c46,remapped_by_osm_id
+accommodation_8e8fcc3832,6431204518,Pelangi Baru Hotel,3.6,55,Google Places,matched,accommodation_b46319eb93,remapped_by_osm_id
+accommodation_4fd62b8d4c,6432215485,Ophir Inn,3.8,72,Google Places,matched,accommodation_b9d7ede6d5,remapped_by_osm_id
+accommodation_95bd0cd198,6432232375,Tangkak Greenville Homestay,4.5,83,Google Places,matched,accommodation_54bfb5b984,remapped_by_osm_id
+accommodation_79b5225cc3,6467753501,Trove Johor Bahru,4.1,2935,Google Places,matched,accommodation_33f8cf573e,remapped_by_osm_id
+accommodation_8fc1eacd2c,6472960585,My Sister In Law Home,5,49,Google Places,matched,accommodation_18177d46ed,remapped_by_osm_id
+accommodation_90f925d490,6482416490,Kota Heritage Hotel,3.8,515,Google Places,matched,accommodation_037839e07b,remapped_by_osm_id
+accommodation_b99c357d9d,6515983507,Kong Kong Seafood Restaurant And Resort,4,1286,Google Places,matched,accommodation_38d5fabe6a,remapped_by_osm_id
+accommodation_f9074dae95,6516262067,Hotel Pavilion,4.5,1933,Google Places,matched,accommodation_64afb32748,remapped_by_osm_id
+accommodation_97fdc5a8f0,6547496485,The Imperial,4.1,1115,Google Places,matched,accommodation_9d443d4dda,remapped_by_osm_id
+accommodation_75187fcd7f,6549423487,Four Seasons Ruili,2.8,37,Google Places,matched,accommodation_95c110ec1a,remapped_by_osm_id
+accommodation_052cfabcab,6556442285,Casa Bianca Villa,4.3,430,Google Places,matched,accommodation_3e4e9508e7,remapped_by_osm_id
+accommodation_ad54709273,6560926494,Be Boutique,4,196,Google Places,matched,accommodation_474452dbae,remapped_by_osm_id
+accommodation_11dd441d39,6578334386,Moon Palace,4.1,10165,Google Places,matched,accommodation_cfe0c00493,remapped_by_osm_id
+accommodation_77a9c8dbc8,8567985952,Merdeka,3.8,838,Google Places,matched,accommodation_6c7bf9a413,remapped_by_osm_id
+accommodation_8456c2be94,6596743185,Setia,3.5,330,Google Places,matched,accommodation_cc3dee6d0d,remapped_by_osm_id
+accommodation_b223444629,6679603185,Chez K,4.1,432,Google Places,matched,accommodation_12b5fc988b,remapped_by_osm_id
+accommodation_64475c2fa0,6786182685,Biz Hotel,1,1,Google Places,matched,accommodation_820296102c,remapped_by_osm_id
+accommodation_e73478f89a,6997637485,Kahang Adventure & Eco Camp,4.1,35,Google Places,matched,accommodation_32c665ae07,remapped_by_osm_id
+accommodation_529b2af920,7033606986,Riders Lodge Resort,4.5,133,Google Places,matched,accommodation_ebb7de53b4,remapped_by_osm_id
+accommodation_ac389d1882,7033702588,Poseidon Oyster Bay Resort Johor,4.3,169,Google Places,matched,accommodation_d1a7391e65,remapped_by_osm_id
+accommodation_a13dbac8fe,7115600808,LA Residences,4.7,38,Google Places,matched,accommodation_d8d6b6cad4,remapped_by_osm_id
+accommodation_64d49bbcfe,7115600809,Lakeview Terrace Resort,3.8,761,Google Places,matched,accommodation_734cc76381,remapped_by_osm_id
+accommodation_c06a9233c0,7147487485,Sea Horizon Resort,3.9,596,Google Places,matched,accommodation_f06ab2349f,remapped_by_osm_id
+accommodation_2509549868,7147487585,Bob Homestay,5,2,Google Places,matched,accommodation_04e452b34f,remapped_by_osm_id
+accommodation_9e5aa5e77b,7241918748,Muo Boutique Hotel,4.6,1326,Google Places,matched,accommodation_64ac440276,remapped_by_osm_id
+accommodation_6614c3bcda,7265675606,Hotel Anika,4.1,1386,Google Places,matched,accommodation_b9d90f6788,remapped_by_osm_id
+accommodation_edd95e0267,7265679197,Golden Lake Hotel,3.9,349,Google Places,matched,accommodation_eee3b71924,remapped_by_osm_id
+accommodation_1c7dc147c3,7265702057,OYO 44036 Hotel De Perdana Hill,3.6,268,Google Places,matched,accommodation_fdd030f8aa,remapped_by_osm_id
+accommodation_be6beb697b,7266898250,Pak Anjang Homestay,5,46,Google Places,matched,accommodation_6c7e53d1e0,remapped_by_osm_id
+accommodation_a1b347ae09,7266898251,Homestay Berlian 5,5,21,Google Places,matched,accommodation_648e80e409,remapped_by_osm_id
+accommodation_0dcacfddc9,7274648135,Arfaan Guest House,4.7,57,Google Places,matched,accommodation_b9e3f4dee6,remapped_by_osm_id
+accommodation_4f75f36f64,7276011563,U Homestay,3.4,110,Google Places,matched,accommodation_5bb54bd1f5,remapped_by_osm_id
+accommodation_7e7e70228d,7276011564,Ikhsan & Ros Homestay,4.4,37,Google Places,matched,accommodation_94b6974d42,remapped_by_osm_id
+accommodation_9225ff46cd,7276011565,Norizan Homestay,5,49,Google Places,matched,accommodation_255c3da8de,remapped_by_osm_id
+accommodation_719beede97,7276011566,Azie Homestay Skudai Johor Bahru,5,1,Google Places,matched,accommodation_bbe34775fc,remapped_by_osm_id
+accommodation_95ce85502c,7276011567,Homestay Kebangsaan,4.9,114,Google Places,matched,accommodation_b68e1e022f,remapped_by_osm_id
+accommodation_73c4e396b9,7276011568,Adam Homestay Skudai,3.8,9,Google Places,matched,accommodation_97c024f6d6,remapped_by_osm_id
+accommodation_3e13777145,7276011569,Rumah Homestay UTM,4.2,941,Google Places,matched,accommodation_ffa9c08ad4,remapped_by_osm_id
+accommodation_02cc42f852,7276011570,De Yaz Homestay,4.9,207,Google Places,matched,accommodation_9c1e8ffedf,remapped_by_osm_id
+accommodation_ef6308dd2f,7276011571,Homestay Skudai Kak Eda Legoland,4.4,1282,Google Places,matched,accommodation_a9b332f33a,remapped_by_osm_id
+accommodation_127daca16c,7276011572,Chun Homestay,4.8,5910,Google Places,matched,accommodation_44fd229560,remapped_by_osm_id
+accommodation_e165d1bc6c,7281006757,My MEGA Hotel,4.1,31,Google Places,matched,accommodation_df43067e49,remapped_by_osm_id
+accommodation_b0eec8a478,7281006765,The Union Garden Hotel,3.7,247,Google Places,matched,accommodation_032f63f064,remapped_by_osm_id
+accommodation_a345de6c14,7283113614,Homestay Ederus Pertanian,4.2,114,Google Places,matched,accommodation_bb979687fc,remapped_by_osm_id
+accommodation_4840f31684,7283113615,Homestay Maryam,4.8,40,Google Places,matched,accommodation_ad07dcc48f,remapped_by_osm_id
+accommodation_c963008793,7283113616,Ayahaji,4.3,7669,Google Places,matched,accommodation_23dd319c33,remapped_by_osm_id
+accommodation_8ff8b664e5,7283113617,Aulia Homestay,4.8,29,Google Places,matched,accommodation_486f858d7b,remapped_by_osm_id
+accommodation_055ab925db,7284027658,SR INN Hotel (simpang Renggam),3.8,220,Google Places,matched,accommodation_31c3ba92d5,remapped_by_osm_id
+accommodation_76123a0ea5,7294731356,Seri Murni Homestay,,,Google Places,not_found,accommodation_c00d6eb974,remapped_by_osm_id
+accommodation_bbd7f529b4,7417194262,E.G Hotel,2.9,457,Google Places,matched,accommodation_0f8da56f63,remapped_by_osm_id
+accommodation_fc34c90cbf,7417262414,Sakiza Hotel,3,43,Google Places,matched,accommodation_8e60a00df4,remapped_by_osm_id
+accommodation_5c5478e641,7553505856,Hotel Tune,4.5,18068,Google Places,matched,accommodation_9ccbd56072,remapped_by_osm_id
+accommodation_9436b2a444,7553505872,Ileaf Boutique Hotel,3.5,253,Google Places,matched,accommodation_ecee5e0181,remapped_by_osm_id
+accommodation_594f9c4b67,7553508312,Hotel Golden Leaf,3.2,355,Google Places,matched,accommodation_e54ec8ae5e,remapped_by_osm_id
+accommodation_f58ff906b8,7553515388,Zoom Inn Boutique Hotel,3.7,296,Google Places,matched,accommodation_a392209f03,remapped_by_osm_id
+accommodation_b531809e23,7553897823,Hotel Suan Bee,3.5,256,Google Places,matched,accommodation_feb6b76366,remapped_by_osm_id
+accommodation_3511c67ada,7553897839,Here Hotel,3.4,723,Google Places,matched,accommodation_2407541427,remapped_by_osm_id
+accommodation_d88003b8d7,7555418258,Mood Hotel,3.7,295,Google Places,matched,accommodation_1419dcba4c,remapped_by_osm_id
+accommodation_1e2cd9482c,7555421547,Rumah Tumpangan Ample Hotel,2.8,326,Google Places,matched,accommodation_f0e0aa8b0f,remapped_by_osm_id
+accommodation_f0889a6d26,7555424427,Avantgarde Hotel,3.9,300,Google Places,matched,accommodation_e7f7bc75ae,remapped_by_osm_id
+accommodation_395d9386eb,7555551025,Hotel The Leverage,4.5,419,Google Places,matched,accommodation_a12757232f,remapped_by_osm_id
+accommodation_fed62f087a,7555646040,Oyo Oak Valley Hotel,2.7,3,Google Places,matched,accommodation_f9c9421ed2,remapped_by_osm_id
+accommodation_1655ffa60b,7818492214,Zenz Hotel,4,285,Google Places,matched,accommodation_4d31771e11,remapped_by_osm_id
+accommodation_20f70a959f,7843496359,Hotel Hiap Hwa,3.6,97,Google Places,matched,accommodation_24ce2ef2a7,remapped_by_osm_id
+accommodation_e0a2077368,8021339070,Range Hotel,4.3,7087,Google Places,matched,accommodation_ae0b83deef,remapped_by_osm_id
+accommodation_bd2624a59f,8296325021,V3 Hotel,3.7,411,Google Places,matched,accommodation_1a7fb1e5c1,remapped_by_osm_id
+accommodation_659103b9fb,8503531596,Southern Village Resort,4.2,315,Google Places,matched,accommodation_b0e81aec5a,remapped_by_osm_id
+accommodation_bfb2296bc3,8857627615,Kali's Guest House,4.3,28,Google Places,matched,accommodation_1c340913c6,remapped_by_osm_id
+accommodation_58bd02ebf1,9265030640,Ibis Styles Johor Iskandar Puteri,4.5,1728,Google Places,matched,accommodation_dc70512175,remapped_by_osm_id
+accommodation_27bdb9713f,9834974965,1 Million Hotel @ Austin Heights,4.2,560,Google Places,matched,accommodation_07c64db5fa,remapped_by_osm_id
+accommodation_2a2a3ca743,9878376553,Prestigo Hotel,4,276,Google Places,matched,accommodation_be03c89b2f,remapped_by_osm_id
+accommodation_9e242a40e5,1121947926,Four Points By Sheraton Desaru,4.4,1080,Google Places,matched,accommodation_e5c92bd4b2,remapped_by_osm_id
+accommodation_34896dbb15,9903587020,Kluang Riverview Hotel,3.6,167,Google Places,matched,accommodation_a209dd20a4,remapped_by_osm_id
+accommodation_c2bfd1b3a2,10946616170,Hako Hotel,4.1,259,Google Places,matched,accommodation_087d009c70,remapped_by_osm_id
+accommodation_c202d2951f,10284086044,Capri,4.4,1234,Google Places,matched,accommodation_6072fcadf9,remapped_by_osm_id
+accommodation_d53e89a6e4,10284090623,Amansari Hotel Desaru,4.1,2007,Google Places,matched,accommodation_e6ffdb3488,remapped_by_osm_id
+accommodation_4c488a1f59,10284131927,Amari,4.4,808,Google Places,matched,accommodation_a032119a42,remapped_by_osm_id
+accommodation_297f0ae052,8467455,Holiday Inn,4.5,586,Google Places,matched,accommodation_3366edf15a,remapped_by_osm_id
+accommodation_7978f4e675,10284820070,St. Giles Hotel,4.3,2430,Google Places,matched,accommodation_0900e2a660,remapped_by_osm_id
+accommodation_c489741775,10286061974,Dormitory,3.1,680,Google Places,matched,accommodation_37a3af4131,remapped_by_osm_id
+accommodation_147251eef8,10286078275,Hotel Legend,4,292,Google Places,matched,accommodation_2f4a458ae4,remapped_by_osm_id
+accommodation_24e3fbff2a,10290829246,The Wood Hotel,4.3,541,Google Places,matched,accommodation_32f170ab89,remapped_by_osm_id
+accommodation_2f6367c7ae,10292627644,OYO 89915 East Mount Hotel,3.6,56,Google Places,matched,accommodation_be600a2778,remapped_by_osm_id
+accommodation_d6cfdab827,10297623724,Extreme Boutique Hotel,3.7,538,Google Places,matched,accommodation_598405170f,remapped_by_osm_id
+accommodation_4f9008beba,10584001306,The Second Jade Hotel,3.7,63,Google Places,matched,accommodation_101d6b5480,remapped_by_osm_id
+accommodation_50dbc23c4b,10584321139,Sunway Big Box Hotel,4.6,2144,Google Places,matched,accommodation_44ec631a59,remapped_by_osm_id
+accommodation_502e37c1db,10605293803,Hotel Granada Johor Bahru,3.9,1873,Google Places,matched,accommodation_8442f4cbb6,remapped_by_osm_id
+accommodation_612d8d0574,10605295222,Geobay Hotel,3.7,734,Google Places,matched,accommodation_47c08ccc7c,remapped_by_osm_id
+accommodation_9cc3dcc2db,10605295237,Princeton Hotel,3.6,190,Google Places,matched,accommodation_090ae9868a,remapped_by_osm_id
+accommodation_1cdb7bf5b7,10719630305,Family In Law House,4.4,6088,Google Places,matched,accommodation_eb917f075a,remapped_by_osm_id
+accommodation_90899fc5eb,10735302605,TMN Desa,3.8,329,Google Places,matched,accommodation_69c33c3d03,remapped_by_osm_id
+accommodation_436ebfd668,10792257406,JB Central Hotel,3.4,250,Google Places,matched,accommodation_5490e506aa,remapped_by_osm_id
+accommodation_5b45053280,10928717677,Durian Guesthouse,4.8,106,Google Places,matched,accommodation_192b4d5192,remapped_by_osm_id
+accommodation_4d563c128e,10933484589,Eight Days Boutique Hotel,4,803,Google Places,matched,accommodation_29affbb93a,remapped_by_osm_id
+accommodation_8227e6ea3f,10933489599,Hotel Austin Paradise,3.7,421,Google Places,matched,accommodation_bc80289673,remapped_by_osm_id
+accommodation_b1bec237ba,10933494477,Austin Happy Hotel,2.8,136,Google Places,matched,accommodation_ed4fe26044,remapped_by_osm_id
+accommodation_a7710b4c9e,10946610824,Hotel Austin Park,4,349,Google Places,matched,accommodation_ea61857f06,remapped_by_osm_id
+accommodation_b36deac817,10946614741,Miico Hotel,3.9,676,Google Places,matched,accommodation_2b6c7bb80f,remapped_by_osm_id
+accommodation_f62702f0c7,10946617915,Prince 33 Hotel,3.6,386,Google Places,matched,accommodation_ffa7bf85d0,remapped_by_osm_id
+accommodation_2e5caa7713,10946618160,Hotel Oyo,3.9,417,Google Places,matched,accommodation_9d376bb224,remapped_by_osm_id
+accommodation_c0023b059e,10946618167,Hotel Cappuccino,3.2,225,Google Places,matched,accommodation_ba45b174d3,remapped_by_osm_id
+accommodation_c2012cc505,10946619833,Hotel Vistaria,3.6,360,Google Places,matched,accommodation_7c8ecd8c7d,remapped_by_osm_id
+accommodation_5b1678d89c,10996581445,Homestay Muslim,4.5,34,Google Places,matched,accommodation_1cc0e94e9d,remapped_by_osm_id
+accommodation_052b4838d0,10996581447,Homestay Haura Skudai,4.3,47,Google Places,matched,accommodation_7d3d01cc65,remapped_by_osm_id
+accommodation_f4f289b648,10996581452,Annis Homestay,4.6,192,Google Places,matched,accommodation_cdeca475dc,remapped_by_osm_id
+accommodation_fa0b64d96c,10996581453,Homestay Bagus,4.5,70,Google Places,matched,accommodation_138a35d848,remapped_by_osm_id
+accommodation_bbaf9cef40,10996594662,Perdana Height,4.5,19,Google Places,matched,accommodation_8d7cf139b1,remapped_by_osm_id
+accommodation_50856338aa,11003341167,沐月当归月子中心,4,13,Google Places,matched,accommodation_a4ffbe8453,remapped_by_osm_id
+accommodation_f5a9c9060b,11003341624,Hotel Shiki,3.6,400,Google Places,matched,accommodation_6001ae3c2c,remapped_by_osm_id
+accommodation_73c812980e,11037136409,Singsport Holiday House,4.1,40,Google Places,matched,accommodation_31bfd096b3,remapped_by_osm_id
+accommodation_7ff9871f5a,11068121415,Beach Homestay,4.8,32,Google Places,matched,accommodation_861ec00156,remapped_by_osm_id
+accommodation_e35d096820,11111225005,Opero Hotel Southkey,4,1493,Google Places,matched,accommodation_c2f06147f5,remapped_by_osm_id
+accommodation_813624612b,11152405205,Cheapest Hotel In Town,3.8,717,Google Places,matched,accommodation_35240bfe5f,remapped_by_osm_id
+accommodation_c6274f7482,11292452669,Xie Fai Son House,4.4,295,Google Places,matched,accommodation_b8e6d9cabc,remapped_by_osm_id
+accommodation_99d6101741,11482165469,Wakaf Homestay,,,Google Places,not_found,accommodation_9f6feaed4a,remapped_by_osm_id
+accommodation_ace4c1a79f,11482167869,Noor Homestay,4.9,29,Google Places,matched,accommodation_9587797c76,remapped_by_osm_id
+accommodation_9fb3347fa5,11516531985,Hotel Let Seng,3.5,20,Google Places,matched,accommodation_27f378a282,remapped_by_osm_id
+accommodation_07427e07a9,11516532028,Rumah Tumpangan Ocean View,3.8,121,Google Places,matched,accommodation_0905a2be3d,remapped_by_osm_id
+accommodation_8218787f8f,11516670275,Rose Cottage Hotel,3.6,183,Google Places,matched,accommodation_4d333c4962,remapped_by_osm_id
+accommodation_f936ac753d,231526148,Bayu Marina Resort,3.8,682,Google Places,matched,accommodation_ba98b1fc8e,remapped_by_osm_id
+accommodation_4e6e59ba6b,11676731875,Hotel Inn,3.7,545,Google Places,matched,accommodation_9f4fca9a51,remapped_by_osm_id
+accommodation_e5248e98ed,11676731991,Crystal Crown Hotel,3.9,2826,Google Places,matched,accommodation_953c91d9b1,remapped_by_osm_id
+accommodation_12a30eb65c,2609103344,Holiday Villa,4.6,14,Google Places,matched,accommodation_9dfd947061,remapped_by_osm_id
+accommodation_644af35570,11676732202,KSL Resort,4,12238,Google Places,matched,accommodation_a3dfc972a1,remapped_by_osm_id
+accommodation_0835ed921f,11676732495,Hotel Tai Kah Hoe,3.6,141,Google Places,matched,accommodation_a7e643d0a5,remapped_by_osm_id
+accommodation_e8f91dfe6b,11676732504,Hotel Satu Lapan Tujuh,4.4,6889,Google Places,matched,accommodation_f5e4988049,remapped_by_osm_id
+accommodation_ee923f144f,11686374681,Grand Paragon Hotel,4,2026,Google Places,matched,accommodation_c58a0ef69a,remapped_by_osm_id
+accommodation_3790574093,11686375436,Hallmark Regency Hotel,3.7,1589,Google Places,matched,accommodation_c14d960cbc,remapped_by_osm_id
+accommodation_3db48d66e5,11733292036,Rumah Tumpangan Stay Hotel,4.8,1233,Google Places,matched,accommodation_dfb9402317,remapped_by_osm_id
+accommodation_4851d7b802,11757161511,Rumah Tumpangan Golden Court Hotel,3.3,191,Google Places,matched,accommodation_2d71d66da8,remapped_by_osm_id
+accommodation_8253633b8b,11757161536,Rumah Tumpangan SG Hotel,2.5,2,Google Places,matched,accommodation_0d96dba509,remapped_by_osm_id
+accommodation_642912881d,11757161539,Rumah Tumpangan Atelier Hotel,4.4,209,Google Places,matched,accommodation_d1b7cc55bc,remapped_by_osm_id
+accommodation_5eba1219e4,11795362069,GC Hotel @taman Gaya,4,47,Google Places,matched,accommodation_af2498e474,remapped_by_osm_id
+accommodation_56ab830019,11833980615,Hotel Comfort Inn,3.6,134,Google Places,matched,accommodation_950656b623,remapped_by_osm_id
+accommodation_51a63b321d,12050825437,The Luxurious One @ Grand Bali Villa,4.9,40,Google Places,matched,accommodation_0a21630dca,remapped_by_osm_id
+accommodation_78c8fe5695,12065953069,JS Hotel,5,1,Google Places,matched,accommodation_d36c1d97b2,remapped_by_osm_id
+accommodation_bf41cbede6,12065953269,Hotel Tebrau CT,3.8,511,Google Places,matched,accommodation_9e52100e06,remapped_by_osm_id
+accommodation_35da943285,12071311901,Savanna Hill Resort,4.2,1742,Google Places,matched,accommodation_bdc63024a8,remapped_by_osm_id
+accommodation_52f82a07c3,12100748503,Sungai Gersik Hot Spring,4,911,Google Places,matched,accommodation_ee27a255db,remapped_by_osm_id
+accommodation_8c5d1ec9fb,12105955148,Forest City Golf Hotel,4.4,6088,Google Places,matched,accommodation_b0409f9ea9,remapped_by_osm_id
+accommodation_eb90f360df,12260082216,OYO 1230 Zen Zeng Budget Hotel,3.5,489,Google Places,matched,accommodation_f9d32894f7,remapped_by_osm_id
+accommodation_b50ede0197,12260082217,Golden Court,3.5,470,Google Places,matched,accommodation_339c985486,remapped_by_osm_id
+accommodation_e353df2c98,12260082222,Shobi,3.8,211,Google Places,matched,accommodation_2d248c3aa3,remapped_by_osm_id
+accommodation_60919e8ff7,12299193078,JO Hotel,3.7,151,Google Places,matched,accommodation_ce50403b7e,remapped_by_osm_id
+accommodation_49ebe2c745,4661609471,Kingston Hotel,4.6,145,Google Places,matched,accommodation_63c408916b,remapped_by_osm_id
+accommodation_9f3bbe28b6,12338309401,Sunjer,4.5,9345,Google Places,matched,accommodation_6acbb54f2d,remapped_by_osm_id
+accommodation_6b268cf2e1,12345136817,Hotel Kuda Emas Muar,3.8,55,Google Places,matched,accommodation_83e36fd5b6,remapped_by_osm_id
+accommodation_7e06a79921,12383067201,Austin Park Hotel-Main Lobby,4,349,Google Places,matched,accommodation_beb7b1627d,remapped_by_osm_id
+accommodation_1532d0e345,12393390800,Siam Oriental,4.1,882,Google Places,matched,accommodation_5b35031641,remapped_by_osm_id
+accommodation_e53be069e9,13640410156,Remember Hotel,3.5,514,Google Places,matched,accommodation_18bd649cfe,remapped_by_osm_id
+accommodation_4f38578a9c,12393825379,MY Hostel SKP,4.4,16,Google Places,matched,accommodation_45a4f977a3,remapped_by_osm_id
+accommodation_54b72f2b20,12393835687,Just Hotel,3.8,405,Google Places,matched,accommodation_4e5376babe,remapped_by_osm_id
+accommodation_52a63faa38,12395863212,Maple Lodge,4.2,302,Google Places,matched,accommodation_d9aba5f48a,remapped_by_osm_id
+accommodation_9b239e3795,12395896771,Pelican Hotel,3.8,844,Google Places,matched,accommodation_96662281fd,remapped_by_osm_id
+accommodation_aee8f00217,12395919986,The Landmark Hotel,4,1007,Google Places,matched,accommodation_824dc2243e,remapped_by_osm_id
+accommodation_a3c21f1ae7,12396026927,The Silver Inn,4,296,Google Places,matched,accommodation_58eac17865,remapped_by_osm_id
+accommodation_b31a4b5719,12402411101,Hotel Holmez,4.1,642,Google Places,matched,accommodation_c3a549e758,remapped_by_osm_id
+accommodation_0f2242582d,12408107883,Garuda Charming,3.8,568,Google Places,matched,accommodation_1eda1d2634,remapped_by_osm_id
+accommodation_8c4cb6d1c4,12408107885,Ghazrin's Garuda,3.8,568,Google Places,matched,accommodation_790638915f,remapped_by_osm_id
+accommodation_e21553ab88,12422206801,RR Homestay & Event Cafe,4.6,273,Google Places,matched,accommodation_68159aad91,remapped_by_osm_id
+accommodation_103863aab7,12466396300,Sheraton,4.4,4924,Google Places,matched,accommodation_fbf4020745,remapped_by_osm_id
+accommodation_f772dec4dd,12484358692,Hostel Baru,4.9,12,Google Places,matched,accommodation_cb1b480d59,remapped_by_osm_id
+accommodation_8162cb6786,12484398301,My Hostel - SKP,4.4,16,Google Places,matched,accommodation_5b5f594954,remapped_by_osm_id
+accommodation_8211cf9084,12488390760,Hotel 57,4,165,Google Places,matched,accommodation_6713b29193,remapped_by_osm_id
+accommodation_29d5a8d6a1,12537790678,BP Hotel,3.8,186,Google Places,matched,accommodation_a64f95fa01,remapped_by_osm_id
+accommodation_a464c104d1,12656060801,Seaway Hotel,3.8,186,Google Places,matched,accommodation_006d7e8a13,remapped_by_osm_id
+accommodation_7cbb766b73,12696259327,Attrus,4.1,387,Google Places,matched,accommodation_84f07bdc13,remapped_by_osm_id
+accommodation_e0f461d4b9,12716378500,NK Hotel,4,220,Google Places,matched,accommodation_cda9b75fef,remapped_by_osm_id
+accommodation_0754e1e198,12716406592,Mye Hotel,4.2,279,Google Places,matched,accommodation_bbfb1344a5,remapped_by_osm_id
+accommodation_1eaa771043,12738701237,Creator Hotel,4,533,Google Places,matched,accommodation_b531074180,remapped_by_osm_id
+accommodation_65b23aaeef,12821266201,My Dream Hotel,4.5,4,Google Places,matched,accommodation_6211957f02,remapped_by_osm_id
+accommodation_9b1ef97f4a,13246099996,Hotel Kersang Laut,3.4,149,Google Places,matched,accommodation_984f8fde24,remapped_by_osm_id
+accommodation_d53e459b7f,13622511402,Benutten 99,3.8,445,Google Places,matched,accommodation_070bfd0fdc,remapped_by_osm_id
+accommodation_64d85e93d9,13622694201,Hotel Benut,3.8,20,Google Places,matched,accommodation_0c60ce5d4f,remapped_by_osm_id
+accommodation_ec47f4b3a3,13644413775,City Star Hotel,3.5,202,Google Places,matched,accommodation_da200b28f2,remapped_by_osm_id
+accommodation_c5faa6b376,13663104881,Wisdom Inn,4.7,13,Google Places,matched,accommodation_22ce8c9c56,remapped_by_osm_id
+accommodation_81dead73ed,161046430,KLG Block A,3.9,271,Google Places,matched,accommodation_da29aaef7a,remapped_by_osm_id
+accommodation_03d572721a,161046435,KLG Block B,4.1,36,Google Places,matched,accommodation_453dca8687,remapped_by_osm_id
+accommodation_ca91be1d8e,170854907,Bayu Balau Beach Resort,3.9,1184,Google Places,matched,accommodation_eaee9feba1,remapped_by_osm_id
+accommodation_7f18cb837d,193804947,Student Village,3.8,460,Google Places,matched,accommodation_b801afbc1c,remapped_by_osm_id
+accommodation_a9867186a6,6329097524,Swiss Inn,3.6,1180,Google Places,matched,accommodation_c4c6b5607e,remapped_by_osm_id
+accommodation_f8d1ebdaa4,201941463,Puteri Pan Pacific Hotel,,,Google Places,matched,accommodation_15943ec268,remapped_by_osm_id
+accommodation_c8d27baa96,201941476,Grand Bluewave Hotel,,,Google Places,not_found,accommodation_c9fd6ff577,remapped_by_osm_id
+accommodation_360b32e617,206800770,H25,4.8,5910,Google Places,matched,accommodation_d68ff8cd58,remapped_by_osm_id
+accommodation_42fbc00b7a,211569118,Berjaya Waterfront Hotel,4.2,8981,Google Places,matched,accommodation_aeba9bf69c,remapped_by_osm_id
+accommodation_d22ecc7093,211628036,Lotus Desaru Beach Resort,4.2,7117,Google Places,matched,accommodation_8b29fbcc5e,remapped_by_osm_id
+accommodation_d51169d809,211628038,Sand & Sandals Resort & Spa,3.9,2525,Google Places,matched,accommodation_22266e1985,remapped_by_osm_id
+accommodation_807990dd60,223351173,Kolej Kediaman Tun Syed Nasir,5,4,Google Places,matched,accommodation_a30c650b00,remapped_by_osm_id
+accommodation_572cc6cebe,223351264,Kolej Kediaman Tun Dr. Ismail,4,198,Google Places,matched,accommodation_fbab176776,remapped_by_osm_id
+accommodation_9e9399a6a9,223351266,Kolej Kediaman Tun Fatimah,4.1,14,Google Places,matched,accommodation_977a2c23d9,remapped_by_osm_id
+,,,3.8,682,Google Places,matched,facility_71c5aea716,legacy_id_unresolved
+accommodation_71db0bcdff,261407073,S32,4.5,9345,Google Places,matched,accommodation_84429b0585,remapped_by_osm_id
+accommodation_f4294f3dea,261407168,S30,3.6,360,Google Places,matched,accommodation_6d007f50e2,remapped_by_osm_id
+accommodation_bbeccee311,261407240,S28,4.4,2087,Google Places,matched,accommodation_0086ca2a7e,remapped_by_osm_id
+accommodation_a278bed565,261407999,S31,4.2,3013,Google Places,matched,accommodation_13a0850c50,remapped_by_osm_id
+accommodation_a025dc317d,261408151,S29,,,Google Places,matched,accommodation_d4acb60711,remapped_by_osm_id
+accommodation_ab54eacc88,261472846,S27,4.3,1552,Google Places,matched,accommodation_bf43ae0368,remapped_by_osm_id
+accommodation_859753bb24,269484813,Straits View Hotel,3.9,465,Google Places,matched,accommodation_3e19f3a647,remapped_by_osm_id
+accommodation_e8bdd28513,279950927,Asrama Putera Maktab Sultan Abu Bakar,5,1,Google Places,matched,accommodation_abb54a3443,remapped_by_osm_id
+accommodation_41381e6862,288915119,Havanita,4.2,62,Google Places,matched,accommodation_6b27c3e1ef,remapped_by_osm_id
+accommodation_2eed84adf0,308040645,Legoland Hotel Malaysia,4.4,1282,Google Places,matched,accommodation_d5640956aa,remapped_by_osm_id
+accommodation_879e6fbca3,331518295,Hotel Sri Pelangi,3.7,125,Google Places,matched,accommodation_6973e092c2,remapped_by_osm_id
+accommodation_1f417753ef,331518296,Muar Traders Hotel,3.9,1927,Google Places,matched,accommodation_5567741887,remapped_by_osm_id
+accommodation_a2ffe6fefd,369452608,Hotel JKL,3.8,186,Google Places,matched,accommodation_47d8f4aa21,remapped_by_osm_id
+accommodation_bcaeedd4df,369637611,Star Inn,3.5,2,Google Places,matched,accommodation_cdf0bd8385,remapped_by_osm_id
+accommodation_ac09cf1a26,370383551,Tian Jin Hotel,4.7,252,Google Places,matched,accommodation_da8f6ff139,remapped_by_osm_id
+accommodation_6552b147c0,381267174,Somerset Medini Iskandar Puteri,4.1,1510,Google Places,matched,accommodation_efca7c096e,remapped_by_osm_id
+accommodation_6e564593e1,386971173,WF Hotel,3.8,186,Google Places,matched,accommodation_62245858c0,remapped_by_osm_id
+accommodation_5132f192e6,392780895,Rumah Rehat Eksekutif,4.7,20,Google Places,matched,accommodation_0454a42cee,remapped_by_osm_id
+accommodation_128c78e282,395083313,Asrama Semai Bakti Felda,4.6,7,Google Places,matched,accommodation_aaa527bc8f,remapped_by_osm_id
+accommodation_68b9a0b363,399871727,Asrama Pusat Putera,5,1,Google Places,matched,accommodation_caad573a84,remapped_by_osm_id
+accommodation_eea9cd3247,400912367,Asrama J.A.V,5,1,Google Places,matched,accommodation_57da275326,remapped_by_osm_id
+accommodation_3e0c4bab44,436557606,Renaissance Johor Bahru Hotel,4.4,5218,Google Places,matched,accommodation_93751a3da5,remapped_by_osm_id
+accommodation_fc7a7b6cdd,443496405,Doubletree By Hilton Johor Bahru,4.5,6308,Google Places,matched,accommodation_c4191377f8,remapped_by_osm_id
+accommodation_12ed78f8da,489801084,Amansari,4.1,2007,Google Places,matched,accommodation_86820086e2,remapped_by_osm_id
+accommodation_9f97c36600,491888380,Tunamaya Beach & Spa Resort,5,2,Google Places,matched,accommodation_6bdf205cd3,remapped_by_osm_id
+accommodation_b1cc0614e5,494798890,Teratak Sheikh Kadir,4.9,10,Google Places,matched,accommodation_77f3370d7b,remapped_by_osm_id
+accommodation_99b06de7ea,494803204,Pasir Gogok Hotel,4.1,10165,Google Places,matched,accommodation_b99e7d587e,remapped_by_osm_id
+accommodation_21a0ceb466,5125958148,Somerset,4.4,851,Google Places,matched,accommodation_5c1b3ea211,remapped_by_osm_id
+accommodation_510b73fc6f,531703538,Pinetree Marina Resort,4.2,644,Google Places,matched,accommodation_30e0087d8c,remapped_by_osm_id
+accommodation_2f944eed4f,531724938,Citadines Medini Apart Hotel,4.2,1566,Google Places,matched,accommodation_132edc58f1,remapped_by_osm_id
+accommodation_28defd1b4c,536601919,Baguss Hotel & Serviced Apartment,4.2,1476,Google Places,matched,accommodation_622d38d832,remapped_by_osm_id
+accommodation_1e76c0208f,550250118,Hard Rock Hotel Desaru Coast,4.3,4591,Google Places,matched,accommodation_0aedcb72cb,remapped_by_osm_id
+accommodation_79c2a0f83d,562977407,Summit Signature Hotel Batu Pahat,3.6,863,Google Places,matched,accommodation_8af60d56fc,remapped_by_osm_id
+accommodation_802c2604e1,585715592,Hotel Golden Lake,3.9,291,Google Places,matched,accommodation_26399c3b53,remapped_by_osm_id
+accommodation_195518a52d,585787809,Villa Hotel Segamat,3.9,65,Google Places,matched,accommodation_c56dc23ea5,remapped_by_osm_id
+accommodation_e712dcc143,594543941,Westin Hotel Desaru Coast,4.5,2436,Google Places,matched,accommodation_85118c7a52,remapped_by_osm_id
+accommodation_cd5ed5eeba,612456903,Rumah Gunasama,4.4,295,Google Places,matched,accommodation_2037852e49,remapped_by_osm_id
+accommodation_61c2f38cf2,635666587,Hilton Garden Inn,4.3,2053,Google Places,matched,accommodation_241798aa60,remapped_by_osm_id
+accommodation_ce8e209e86,667598927,H06,4.3,7087,Google Places,matched,accommodation_b63dcc17af,remapped_by_osm_id
+accommodation_fe3bcb220b,667598928,H07,3.8,323,Google Places,matched,accommodation_bfe315df43,remapped_by_osm_id
+accommodation_6ed3102ab3,667598929,H08,3.8,323,Google Places,matched,accommodation_255531e27e,remapped_by_osm_id
+accommodation_27c1508d07,675443278,國玉楼,4.4,6889,Google Places,matched,accommodation_f8bb88be31,remapped_by_osm_id
+accommodation_25ec44b93e,689908163,Ailang,3.4,171,Google Places,matched,accommodation_3143ebd6f3,remapped_by_osm_id
+accommodation_3854082820,689919795,CHHS Student Hostel,5,2,Google Places,matched,accommodation_29ba5fa66f,remapped_by_osm_id
+accommodation_3be0e17524,700097888,Kluang Container Hotel Sdn. Bhd.,4.4,542,Google Places,matched,accommodation_8a1c570bcb,remapped_by_osm_id
+accommodation_fbc4c70fe9,758441619,Heritage Bay Hotel,4,3101,Google Places,matched,accommodation_99309eae3c,remapped_by_osm_id
+accommodation_3d72eff5f5,840071982,Desasiswa Taman U,4.4,169,Google Places,matched,accommodation_734fd4bec0,remapped_by_osm_id
+accommodation_f423c6ebbb,857169162,Asrama Jururawat,4,1,Google Places,matched,accommodation_7440671d0a,remapped_by_osm_id
+accommodation_081be43f80,876543372,Amerin Hotel,3.8,2759,Google Places,matched,accommodation_d8824cdd15,remapped_by_osm_id
+accommodation_293a9699fe,901072971,Muarar 99 Hotel,3.8,1277,Google Places,matched,accommodation_b988301968,remapped_by_osm_id
+accommodation_860aac1669,24915813,Hotel Seri Malaysia,3.2,1457,Google Places,matched,accommodation_5b0d945cb9,remapped_by_osm_id
+accommodation_735adc0441,925055391,My Village,4.6,3102,Google Places,matched,accommodation_15ed4dc832,remapped_by_osm_id
+accommodation_2bf5552bf9,956357606,Mersing Merlin Inn,3.8,374,Google Places,matched,accommodation_2532de3320,remapped_by_osm_id
+accommodation_fe436660e9,956357611,R Villa Resort & Hotel,3,4,Google Places,matched,accommodation_f9215c1573,remapped_by_osm_id
+accommodation_745ccf6ffa,957136893,Mersing Riesa Inn,4.2,48,Google Places,matched,accommodation_f5b6c9844c,remapped_by_osm_id
+accommodation_7a5f8deaf7,959015525,Roomstay Maimunah,4,14,Google Places,matched,accommodation_d5a6593df4,remapped_by_osm_id
+accommodation_5cc77672b7,961209307,Homestay D'koris,4,1,Google Places,matched,accommodation_7bc7b4ceb5,remapped_by_osm_id
+accommodation_87e8ae2a23,967478338,Sri Mersing Resort,3.5,107,Google Places,matched,accommodation_987a709377,remapped_by_osm_id
+accommodation_375bf4f958,967521049,Malinja Homestay,3.5,17,Google Places,matched,accommodation_4405f7e580,remapped_by_osm_id
+accommodation_08ae115a13,1070478061,SEM9 Senai,4,866,Google Places,matched,accommodation_0c41675538,remapped_by_osm_id
+accommodation_2ff2672cab,1178351083,Austin Park Hotel,4,349,Google Places,matched,accommodation_8fac586851,remapped_by_osm_id
+accommodation_c9f4955d89,1185617180,3,4,2292,Google Places,matched,accommodation_801af8403f,remapped_by_osm_id
+,,,4.5,800,Google Places,matched,facility_705797ed44,legacy_id_unresolved
+accommodation_ca98a84578,1261880765,The Luxurious 27 @ Slider Villa,4.7,45,Google Places,matched,accommodation_03d76f3a28,remapped_by_osm_id
+accommodation_346af0da69,1305678254,Ramada Suites By Wyndham The Straits Johor Bahru,4,387,Google Places,matched,accommodation_73ed4b825d,remapped_by_osm_id
+accommodation_c0c4e3120f,1323556820,Talula Hill Farmstay,4.4,671,Google Places,matched,accommodation_5c1d77c9a9,remapped_by_osm_id
+accommodation_8b0906c066,1461842385,The Katerina Hotel,4,2059,Google Places,matched,accommodation_736891848e,remapped_by_osm_id
+accommodation_3a1688c69d,1513619400,Avenue M,4,834,Google Places,matched,accommodation_aed728dadf,remapped_by_osm_id

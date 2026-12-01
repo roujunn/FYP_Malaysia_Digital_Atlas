@@ -19,7 +19,7 @@ Final Year Project, Universiti Malaya.
 |----------|------------|
 | Frontend | React 19, Vite, ArcGIS Maps SDK for JS 4.34, Cytoscape, Framer Motion, Lucide icons |
 | Backend  | Node.js, Express 5, Anthropic SDK / OpenAI SDK, Neo4j driver |
-| Data     | ArcGIS REST map services (OSM and Malaysia Gazetteer 2022), Neo4j knowledge graph or CSV exports |
+| Data     | ArcGIS REST map services (OSM and Malaysia Gazetteer 2022), Neo4j knowledge graph, or the CSV exports bundled in `data/` |
 
 ## Project structure
 
@@ -31,6 +31,9 @@ MapMalaysiaAtlas/
 │   ├── styles/
 │   ├── api.js            # Client for the backend API
 │   └── App.jsx
+├── data/
+│   ├── exports/          # Entities, relationships, district profiles, ratings (CSV)
+│   └── processed/        # Kuala Lumpur tourism & rivers GeoJSON
 ├── public/               # Basemap thumbnails and OSM symbol SVGs
 ├── scripts/              # build-symbol-map.mjs
 ├── server/               # Express backend
@@ -53,7 +56,7 @@ MapMalaysiaAtlas/
 - Node.js 20 or later
 - An Anthropic API key, or an OpenAI API key
 - Internet access, because the basemaps and feature services are loaded online
-- Optional: Neo4j 5 running at `bolt://localhost:7687` for the knowledge graph
+- Optional: Neo4j 5 running at `bolt://localhost:7687`. If Neo4j isn't running, the backend reads the bundled CSV exports in `MapMalaysiaAtlas/data/` instead.
 
 ### 1. Install
 
