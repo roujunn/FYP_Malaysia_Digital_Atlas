@@ -12,7 +12,7 @@ export const mapTypeDefinitions = {
     simpleName: "Political Map",
     short: "Governance & Rep",
     description:
-      "Shows governance-related areas such as parliament seats, state constituencies, local authority areas and representatives. It can support questions about who represents an area or how political boundaries change over time.",
+      "Shows governance-related geography: state boundaries, government premises, local authority offices, courts, police and other civic buildings. Parliament (P) and state assembly (DUN) constituency boundaries are not yet available from the connected data sources.",
     examples: ["Parliament", "DUN", "Representative", "Local Authority"],
   },
   transport: {

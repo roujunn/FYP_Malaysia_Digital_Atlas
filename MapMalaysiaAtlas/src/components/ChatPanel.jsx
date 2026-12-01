@@ -1,29 +1,32 @@
-import React, { useEffect, useMemo, useRef, useState } from "react";
+import { useEffect, useRef, useState } from "react";
+import AnswerFeedback from "./AnswerFeedback";
 import { popularQueries } from "../data/mockAtlasData";
-import { Bot, User, Send, Volume2, Square, Sparkles } from "lucide-react";
-
-function splitWords(text = "") {
-  return String(text).match(/\S+\s*/g) || [];
-}
+import {
+  Bot,
+  User,
+  Send,
+  Sparkles,
+  MessageSquarePlus,
+} from "lucide-react";
 
 function ChatPanel({
   messages,
+  sessionId,
   query,
   setQuery,
   onSearch,
+  onCreateSession,
   result,
-  activeGuideStep,
-  setActiveGuideStep,
+  sessions = [],
+  busy = false,
+  onSessionAction,
 }) {
-  const [speaking, setSpeaking] = useState(false);
-  const [currentWordIndex, setCurrentWordIndex] = useState(-1);
   const messagesEndRef = useRef(null);
   const messagesContainerRef = useRef(null);
+  const [editingId, setEditingId] = useState(null);
+  const [title, setTitle] = useState("");
+  const [deleteId, setDeleteId] = useState(null);
   const [showPromptChips, setShowPromptChips] = useState(true);
-  const latestAnswerWords = useMemo(
-    () => splitWords(result?.userFriendlyAnswer || ""),
-    [result?.userFriendlyAnswer],
-  );
 
   useEffect(() => {
     const box = messagesContainerRef.current;
@@ -34,51 +37,6 @@ function ChatPanel({
       behavior: "smooth",
     });
   }, [messages]);
-
-  useEffect(() => {
-    stopSpeaking();
-    return () => stopSpeaking();
-  }, [result.userFriendlyAnswer]);
-
-  function speakAnswer() {
-    if (!window.speechSynthesis)
-      return alert("Text-to-speech is not supported in this browser.");
-
-    window.speechSynthesis.cancel();
-    setSpeaking(true);
-    setCurrentWordIndex(0);
-
-    const answerText =
-      result?.userFriendlyAnswer || "No answer is available for this query.";
-    const utterance = new SpeechSynthesisUtterance(answerText);
-
-    utterance.onboundary = (event) => {
-      if (event.name !== "word") return;
-      const spokenText = result.userFriendlyAnswer.slice(0, event.charIndex);
-      const wordsBefore = spokenText.trim()
-        ? spokenText.trim().split(/\s+/).length
-        : 0;
-      setCurrentWordIndex(wordsBefore);
-    };
-
-    utterance.onend = () => {
-      setSpeaking(false);
-      setCurrentWordIndex(-1);
-    };
-
-    utterance.onerror = () => {
-      setSpeaking(false);
-      setCurrentWordIndex(-1);
-    };
-
-    window.speechSynthesis.speak(utterance);
-  }
-
-  function stopSpeaking() {
-    if (window.speechSynthesis) window.speechSynthesis.cancel();
-    setSpeaking(false);
-    setCurrentWordIndex(-1);
-  }
 
   function submit(event) {
     event?.preventDefault();
@@ -96,53 +54,59 @@ function ChatPanel({
         </div>
 
         <div className="voice-actions">
-          <button type="button" onClick={speakAnswer}>
-            <Volume2 size={12} />
-            Listen
-          </button>
-          <button
-            type="button"
-            onClick={stopSpeaking}
-            className="danger-button"
-          >
-            <Square size={12} />
-            Stop
+          <button type="button" disabled={busy} onClick={onCreateSession}>
+            <MessageSquarePlus size={12} />
+            New Chat
           </button>
         </div>
       </div>
 
+      <details className="session-history">
+        <summary>Chat history ({sessions.length})</summary>
+        {!sessions.length && <p>Your conversations will appear here.</p>}
+        {sessions.map(session => <div className="session-history-row" key={session.id}>
+          {editingId === session.id ? <form onSubmit={async event => {
+            event.preventDefault();
+            if (!title.trim()) return;
+            await onSessionAction("rename", session.id, title.trim()); setEditingId(null);
+          }}>
+            <input aria-label="Chat title" maxLength={80} value={title} onChange={event => setTitle(event.target.value)} autoFocus />
+            <button disabled={busy || !title.trim()}>Save</button>
+            <button type="button" onClick={() => setEditingId(null)}>Cancel</button>
+          </form> : <>
+            <button className={session.id === sessionId ? "active-session" : ""} disabled={busy} onClick={() => onSessionAction("open", session.id)} aria-current={session.id === sessionId ? "true" : undefined}>{session.title}</button>
+            <button disabled={busy} onClick={() => { setEditingId(session.id); setTitle(session.title); }}>Rename</button>
+            <button className="session-delete" disabled={busy} onClick={() => setDeleteId(session.id)}>Delete</button>
+          </>}
+          {deleteId === session.id && <div role="alert">
+            <p>Delete this conversation and its saved results?</p>
+            <button className="session-delete" disabled={busy} onClick={async () => { await onSessionAction("delete", session.id); setDeleteId(null); }}>Delete permanently</button>
+            <button onClick={() => setDeleteId(null)}>Cancel</button>
+          </div>}
+        </div>)}
+      </details>
+      <div className="chat-session-strip">
+        <span>{sessions.find(session => session.id === sessionId)?.title || "New conversation"}</span>
+        {result?.interpretation && (
+          <b>
+            {result.interpretation.intent} · {result.interpretation.mapType}
+          </b>
+        )}
+      </div>
+
       <div className="chat-messages" ref={messagesContainerRef}>
-        {messages.map((message, index) => {
-          const isLatestAi =
-            message.role === "ai" && index === messages.length - 1;
-
-          return (
-            <div key={index} className={`message-row ${message.role}`}>
-              <div className="message-avatar">
-                {message.role === "ai" ? <Bot size={16} /> : <User size={16} />}
-              </div>
-
-              <div className="message-bubble">
-                {isLatestAi && speaking
-                  ? latestAnswerWords.map((word, wordIndex) => (
-                      <span
-                        key={`${word}-${wordIndex}`}
-                        className={
-                          wordIndex <= currentWordIndex
-                            ? "spoken-word"
-                            : wordIndex === currentWordIndex + 1
-                              ? "next-word"
-                              : ""
-                        }
-                      >
-                        {word}
-                      </span>
-                    ))
-                  : message.text}
-              </div>
+        {messages.map((message, index) => (
+          <div key={index} className={`message-row ${message.role}`}>
+            <div className="message-avatar">
+              {message.role === "ai" ? <Bot size={16} /> : <User size={16} />}
             </div>
-          );
-        })}
+
+            <div className="message-bubble">{message.text}
+              {message.role === "ai" && typeof message.id === "string" && <AnswerFeedback key={`${sessionId}-${message.id}`} sessionId={sessionId} messageId={message.id} />}
+              {!!message.result?.appliedCorrections?.length && <small className="correction-note">Approved correction applied: {message.result.appliedCorrections.map(item => item.type === "category" ? `"${item.keyword}" = ${item.kindKey.replace(/_/g, " ")}` : `${item.alias} = ${item.canonicalName}`).join(", ")}</small>}
+            </div>
+          </div>
+        ))}
         <div ref={messagesEndRef} />
       </div>
 
@@ -159,7 +123,7 @@ function ChatPanel({
       {showPromptChips && (
         <div className="prompt-chips">
           {popularQueries.map((item) => (
-            <button key={item} type="button" onClick={() => onSearch(item)}>
+            <button key={item} type="button" disabled={busy} onClick={() => onSearch(item)}>
               {item}
             </button>
           ))}
@@ -168,12 +132,15 @@ function ChatPanel({
 
       <div className="chat-input">
         <input
+          aria-label="Geographical question"
+          disabled={busy}
+          maxLength={4000}
           value={query}
           onChange={(event) => setQuery(event.target.value)}
           onKeyDown={(event) => event.key === "Enter" && submit(event)}
           placeholder="Ask about places, transport, tourism..."
         />
-        <button type="button" onClick={submit}>
+        <button type="button" disabled={busy || !query.trim()} aria-label="Send question" onClick={submit}>
           <Send size={17} />
         </button>
       </div>

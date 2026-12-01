@@ -1,18 +1,13 @@
-import React from "react";
-import { CheckCircle2, X } from "lucide-react";
+import { CheckCircle2, AlertCircle, Info, X } from "lucide-react";
 
-function NotificationToast({ message, onClose }) {
-  if (!message) return null;
-
-  return (
-    <div className="toast">
-      <CheckCircle2 size={18} />
-      <span>{message}</span>
-      <button onClick={onClose}>
-        <X size={16} />
-      </button>
-    </div>
-  );
+export default function NotificationToast({ notifications, onDismiss }) {
+  return <div className="toast-container" aria-live="polite" aria-relevant="additions">
+    {notifications.map(item => {
+      const Icon = item.kind === "error" ? AlertCircle : item.kind === "success" ? CheckCircle2 : Info;
+      return <div className={`toast toast-${item.kind || "info"}`} key={item.id} role={item.kind === "error" ? "alert" : "status"}>
+        <Icon size={18} /><span>{item.message}</span>
+        <button type="button" aria-label="Dismiss notification" onClick={() => onDismiss(item.id)}><X size={16} /></button>
+      </div>;
+    })}
+  </div>;
 }
-
-export default NotificationToast;

@@ -1,4 +1,4 @@
-import React, { useMemo, useState } from "react";
+import { Fragment, useCallback, useEffect, useMemo, useState } from "react";
 import {
   Brain,
   Building2,
@@ -9,18 +9,18 @@ import {
   GitBranch,
   Info,
   Landmark,
-  Mailbox,
-  MapPin,
   Mountain,
-  Navigation,
   Play,
   RotateCcw,
   Route,
   Square,
-  StepForward,
   Users,
+  Volume2,
 } from "lucide-react";
 import GraphVisualization from "./GraphVisualization";
+import ThematicLayerPanel from "./ThematicLayerPanel";
+import { defaultLayersFor } from "../data/thematicLayers";
+import MapView from "./MapView";
 import { mapTypeDefinitions } from "../data/mockAtlasData";
 
 const mapIcons = {
@@ -95,21 +95,127 @@ function groupSpatialResults(results = []) {
   }, {});
 }
 
+function formatDisplaySource(source) {
+  const text = String(source || "").toLowerCase();
+  if (
+    !text ||
+    text.includes("csv") ||
+    text.includes("exports") ||
+    text.includes("data/")
+  ) {
+    return "Atlas data";
+  }
+
+  return source;
+}
+
+// FR9-04: knowledge-graph enrichment shown on the marker card.
+const DETAIL_FIELDS = [
+  ["area", "Area"],
+  ["rating", "Rating", (value, details) => `${value} / 5${details.user_ratings_total ? ` (${Number(details.user_ratings_total).toLocaleString()} reviews)` : ""}`],
+  ["stars", "Stars", (value) => `${value}-star`],
+  ["rooms", "Rooms"],
+  ["opening_hours", "Opening hours"],
+  ["fee", "Entrance fee", (value) => (value === "no" ? "Free" : value === "yes" ? "Paid" : value)],
+  ["elevation_m", "Elevation", (value) => `about ${Math.round(Number(value)).toLocaleString()} m`],
+  ["heritage", "Heritage", (value, details) => details.heritage_site || value],
+  ["description", "About"],
+  ["phone", "Phone"],
+  // Only http(s) links are clickable; anything else is shown as text.
+  ["website", "Website", (value) => (/^https?:\/\//i.test(value)
+    ? <a href={value} target="_blank" rel="noreferrer noopener">{value.replace(/^https?:\/\/(www\.)?/i, "").replace(/\/$/, "")}</a>
+    : value)],
+];
+
+function MarkerDetails({ details }) {
+  if (!details) return null;
+  const rows = DETAIL_FIELDS.filter(([field]) => details[field]);
+  if (!rows.length) return null;
+  const sources = [...new Set([details.details_source, details.rating_source, details.elevation_source].filter(Boolean))];
+  return (
+    <>
+      <dl className="marker-details">
+        {rows.map(([field, label, format]) => (
+          <Fragment key={field}>
+            <dt>{label}</dt>
+            <dd>{format ? format(details[field], details) : details[field]}</dd>
+          </Fragment>
+        ))}
+      </dl>
+      {sources.length > 0 && <small className="marker-details-source">Source: {sources.join("; ")}</small>}
+    </>
+  );
+}
+
+function playSpeech(text, setNarrationError, setIsNarrating, callbacks = {}) {
+  setNarrationError("");
+
+  if (!window.speechSynthesis) {
+    setNarrationError("Text-to-speech is not supported in this browser.");
+    callbacks.onUnsupported?.();
+    return;
+  }
+
+  window.speechSynthesis.cancel();
+
+  const utterance = new SpeechSynthesisUtterance(
+    text || "No guided narration is available.",
+  );
+  utterance.onend = () => {
+    setIsNarrating(false);
+    callbacks.onEnd?.();
+  };
+  utterance.onerror = (event) => {
+    if (event.error === "canceled" || event.error === "interrupted") return;
+    setIsNarrating(false);
+    setNarrationError("Voice narration could not be played.");
+    callbacks.onError?.();
+  };
+
+  setIsNarrating(true);
+  window.speechSynthesis.speak(utterance);
+  return () => {
+    utterance.onend = null;
+    utterance.onerror = null;
+    window.speechSynthesis.cancel();
+  };
+}
+
+function stopSpeech(setIsNarrating, setVoiceNarrationEnabled) {
+  if (window.speechSynthesis) window.speechSynthesis.cancel();
+  setIsNarrating(false);
+  setVoiceNarrationEnabled(false);
+}
+
 function buildAIUnderstanding(result, selectedDefinition) {
   const analysis = result.spatialAnalysis || {};
+  const workflowSteps =
+    result.workflow?.operations?.map(
+      (operation) =>
+        `${operation.label}${operation.status && operation.status !== "completed" ? ` [${operation.status}]` : ""}: ${operation.detail}`,
+    ) || result.steps || [];
   const center = analysis.center || result.focus || "Selected area";
   const entityNames = [
     center,
     ...(result.mapMarkers || []).slice(0, 3).map((marker) => marker.label),
   ]
     .filter(Boolean)
-    .filter((value, index, array) => array.indexOf(value) === index);
+    .filter(
+      (value, index, array) =>
+        array.findIndex(
+          (item) => item.toLowerCase() === value.toLowerCase(),
+        ) === index,
+    );
 
   return {
-    intent: analysis.queryType || "General geographical query",
+    intent:
+      result.workflow?.intent ||
+      result.interpretation?.intent ||
+      analysis.queryType ||
+      "General geographical query",
     entities: entityNames,
     mapType: selectedDefinition?.label || "Selected Map",
-    workflow: result.steps || [],
+    workflow: workflowSteps,
   };
 }
 
@@ -119,11 +225,36 @@ function MapWorkspace({
   setSelectedMapType,
   activeGuideStep = -1,
   setActiveGuideStep,
+  theme = "light",
+  mapRevision,
+  onMapReady,
+  layerOverride,
+  setLayerOverride,
+  onNotify,
 }) {
   const [showSideTools, setShowSideTools] = useState(true);
   const [selectedMarker, setSelectedMarker] = useState(null);
   const [showAllSpatial, setShowAllSpatial] = useState(false);
   const [showFullGraph, setShowFullGraph] = useState(false);
+  const [isNarrating, setIsNarrating] = useState(false);
+  const [voiceNarrationEnabled, setVoiceNarrationEnabled] = useState(false);
+  const [narrationError, setNarrationError] = useState("");
+  const [readyScene, setReadyScene] = useState(-2);
+  const [isTourRunning, setIsTourRunning] = useState(false);
+
+  // Module 6: the active thematic layers default to the selected map type's
+  // layers; a user combination is kept until the map type changes again.
+  const isCustomLayers = layerOverride?.mapType === selectedMapType;
+  const activeLayerKeys = useMemo(
+    () => (isCustomLayers ? layerOverride.keys : defaultLayersFor(selectedMapType)),
+    [isCustomLayers, layerOverride, selectedMapType],
+  );
+  const changeLayers = (keys) => setLayerOverride?.({ mapType: selectedMapType, keys });
+  const resetLayers = () => setLayerOverride?.(null);
+  const reportLayerError = useCallback(
+    (entry, error) => onNotify?.(`Layer "${entry.title}" could not load: ${error?.message || "service unavailable"}.`, "error"),
+    [onNotify],
+  );
 
   const selectedDefinition = useMemo(
     () =>
@@ -136,32 +267,140 @@ function MapWorkspace({
   );
   const aiUnderstanding = buildAIUnderstanding(result, selectedDefinition);
   const mapMarkers = result.mapMarkers || [];
+  const cinematicScenes =
+    result.cinematic?.scenes?.map((scene) => scene.narration) || [];
+  const cinematicTitles =
+    result.cinematic?.scenes?.map((scene) => scene.title) || [];
+  const activeScene =
+    activeGuideStep >= 0 ? result.cinematic?.scenes?.[activeGuideStep] : null;
+  const cinematicSteps = cinematicScenes.length
+    ? cinematicScenes
+    : aiUnderstanding.workflow.length
+      ? aiUnderstanding.workflow
+    : ["Read the generated answer.", "Highlight relevant map results."];
 
-  const highlightedMarkerIndex =
-    activeGuideStep >= 0
-      ? activeGuideStep % Math.max(mapMarkers.length, 1)
-      : -1;
-  const maxStep = Math.max((result.steps?.length || 1) - 1, 0);
+  const maxStep = Math.max(cinematicSteps.length - 1, 0);
   const nodeCount = new Set(
     (result.graph || []).flatMap((edge) => [edge[0], edge[2]]),
   ).size;
+  const currentNarrative =
+    activeGuideStep >= 0
+      ? cinematicSteps[activeGuideStep] || result.userFriendlyAnswer
+      : cinematicSteps[0] || result.userFriendlyAnswer;
+
+  useEffect(() => {
+    const timer = setTimeout(() => {
+      setIsTourRunning(false);
+      stopSpeech(setIsNarrating, setVoiceNarrationEnabled);
+    }, 0);
+
+    return () => {
+      clearTimeout(timer);
+      stopSpeech(setIsNarrating, setVoiceNarrationEnabled);
+    };
+  }, [result.query]);
+
+  useEffect(() => {
+    if (
+      readyScene !== activeGuideStep ||
+      !isTourRunning ||
+      voiceNarrationEnabled ||
+      activeGuideStep < 0
+    )
+      return undefined;
+
+    const timer = setTimeout(() => {
+      if (activeGuideStep >= maxStep) {
+        setIsTourRunning(false);
+        return;
+      }
+      setActiveGuideStep?.((prev) => Math.min((prev < 0 ? 0 : prev) + 1, maxStep));
+    }, Math.max(2800, currentNarrative.split(/\s+/).length * 300));
+
+    return () => clearTimeout(timer);
+  }, [
+    activeGuideStep,
+    readyScene,
+    currentNarrative,
+    isTourRunning,
+    maxStep,
+    setActiveGuideStep,
+    voiceNarrationEnabled,
+  ]);
+
+  useEffect(() => {
+    if (!isTourRunning || !voiceNarrationEnabled || readyScene !== activeGuideStep || activeGuideStep < 0) return undefined;
+
+    let cancelSpeech;
+    const timer = setTimeout(() => {
+      cancelSpeech = playSpeech(currentNarrative, setNarrationError, setIsNarrating, {
+        onEnd: () => {
+          if (!isTourRunning) return;
+          if (activeGuideStep >= maxStep) {
+            setIsTourRunning(false);
+            setVoiceNarrationEnabled(false);
+            return;
+          }
+          setActiveGuideStep?.((prev) =>
+            Math.min((prev < 0 ? 0 : prev) + 1, maxStep),
+          );
+        },
+        onUnsupported: () => setIsTourRunning(false),
+        onError: () => setIsTourRunning(false),
+      });
+    }, 0);
+    return () => {
+      clearTimeout(timer);
+      cancelSpeech?.();
+    };
+  }, [
+    activeGuideStep, readyScene, currentNarrative, isTourRunning,
+    maxStep, setActiveGuideStep, voiceNarrationEnabled,
+  ]);
+
+  useEffect(() => {
+    if (activeScene?.mapAction !== "switch_layer") return;
+    const layer = activeScene.mapType || result.recommendedMapType;
+    if (mapTypeDefinitions[layer]) setSelectedMapType(layer);
+  }, [activeScene, result.recommendedMapType, setSelectedMapType]);
+
+  // FR10: at each tour stop, show that result's detail card.
+  const stopFocus = activeScene?.mapAction === "highlight"
+    ? String(activeScene.focus || "").trim().toLowerCase()
+    : "";
+  const tourStopMarker = stopFocus
+    ? mapMarkers.find((marker) =>
+      [marker.label, marker.name].some((value) => String(value || "").trim().toLowerCase() === stopFocus))
+    : null;
+  const shownMarker = tourStopMarker || selectedMarker;
 
   function startTour() {
     setActiveGuideStep?.(0);
-  }
-
-  function nextStep() {
-    setActiveGuideStep?.((prev) =>
-      prev < 0 ? 0 : Math.min(prev + 1, maxStep),
-    );
+    setIsTourRunning(true);
   }
 
   function stopTour() {
-    setActiveGuideStep?.(-1);
+    setIsTourRunning(false);
+    stopNarration();
   }
 
   function resetTour() {
+    setIsTourRunning(false);
+    setVoiceNarrationEnabled(false);
     setActiveGuideStep?.(-1);
+    stopNarration();
+  }
+
+  function startVoiceNarration() {
+    setVoiceNarrationEnabled(true);
+    setIsTourRunning(true);
+    if (activeGuideStep < 0 || activeGuideStep >= maxStep) {
+      setActiveGuideStep?.(0);
+    }
+  }
+
+  function stopNarration() {
+    stopSpeech(setIsNarrating, setVoiceNarrationEnabled);
   }
 
   return (
@@ -212,6 +451,14 @@ function MapWorkspace({
                   </button>
                 </div>
 
+                <ThematicLayerPanel
+                  selectedMapType={selectedMapType}
+                  activeLayerKeys={activeLayerKeys}
+                  onChange={changeLayers}
+                  onReset={resetLayers}
+                  isCustom={isCustomLayers}
+                />
+
                 {result.spatialAnalysis && (
                   <div className="side-card left-widget spatial-left-widget">
                     <div className="side-card-title">
@@ -229,11 +476,16 @@ function MapWorkspace({
                       </div>
                       <div>
                         <dt>Rule</dt>
-                        <dd>{result.spatialAnalysis.radius}</dd>
+                        <dd>{result.spatialAnalysis.rule || result.spatialAnalysis.radius}</dd>
                       </div>
                       <div>
                         <dt>Results</dt>
-                        <dd>{result.spatialAnalysis.results.length} places</dd>
+                        <dd>
+                          {(result.spatialAnalysis.resultCount ?? result.spatialAnalysis.results.length).toLocaleString()} places
+                          {result.spatialAnalysis.resultCount > result.spatialAnalysis.results.length
+                            ? ` (${result.spatialAnalysis.results.length} listed)`
+                            : ""}
+                        </dd>
                       </div>
                     </dl>
                     <p>{result.spatialAnalysis.explanation}</p>
@@ -293,15 +545,13 @@ function MapWorkspace({
                     <h3>Cinematic AI</h3>
                   </div>
                   <p>
-                    Guides the user through the answer using narration-style
-                    steps and marker highlighting.
+                    Narrates, animates, and guides the user through the answer
+                    as a story-driven map experience.
                   </p>
+                  <p role="status">{isTourRunning ? "Playing" : "Stopped"} · {activeGuideStep < 0 ? "Ready" : `Scene ${activeGuideStep + 1} of ${cinematicSteps.length}`}</p>
                   <div className="compact-cinematic-actions">
-                    <button type="button" onClick={startTour}>
+                    <button type="button" disabled={!result.query} onClick={startTour}>
                       <Play size={12} /> Start
-                    </button>
-                    <button type="button" onClick={nextStep}>
-                      <StepForward size={12} /> Next
                     </button>
                     <button type="button" onClick={stopTour}>
                       <Square size={11} /> Stop
@@ -310,10 +560,34 @@ function MapWorkspace({
                       <RotateCcw size={12} /> Reset
                     </button>
                   </div>
+                  <div className="cinematic-voice-actions">
+                    <button
+                      type="button"
+                      disabled={!result.query}
+                      onClick={startVoiceNarration}
+                      className={
+                        voiceNarrationEnabled || isNarrating
+                          ? "active-tool-button"
+                          : ""
+                      }
+                    >
+                      <Volume2 size={12} /> Start Voice
+                    </button>
+                    <button
+                      type="button"
+                      onClick={stopNarration}
+                      className="danger-button"
+                    >
+                      <Square size={11} /> Stop Voice
+                    </button>
+                  </div>
+                  {narrationError && (
+                    <p className="cinematic-warning">{narrationError}</p>
+                  )}
                   <div className="cinematic-step-box">
-                    {(result.steps || []).map((step, index) => (
+                    {cinematicSteps.map((step, index) => (
                       <button
-                        key={`${step}-${index}`}
+                        key={`${cinematicTitles[index] || step}-${index}`}
                         type="button"
                         className={
                           activeGuideStep === index
@@ -322,10 +596,13 @@ function MapWorkspace({
                               ? "done"
                               : ""
                         }
-                        onClick={() => setActiveGuideStep?.(index)}
+                        onClick={() => { stopTour(); setActiveGuideStep?.(index); }}
                       >
                         <span>{index + 1}</span>
-                        <p>{step}</p>
+                        <p>
+                          <b>{cinematicTitles[index] || `Scene ${index + 1}`}</b>
+                          <small>{step}</small>
+                        </p>
                       </button>
                     ))}
                   </div>
@@ -370,51 +647,45 @@ function MapWorkspace({
         <div
           className={`atlas-map-canvas final-map-canvas ${mapColors[selectedMapType]}`}
         >
+          <MapView
+            isTourRunning={isTourRunning}
+            mapRevision={mapRevision}
+            onMapReady={onMapReady}
+            onSceneReady={setReadyScene}
+            graph={result.graph}
+            markers={mapMarkers}
+            selectedMapType={selectedMapType}
+            activeLayerKeys={activeLayerKeys}
+            mapConfiguration={result.mapConfiguration}
+            onLayerError={reportLayerError}
+            activeGuideStep={activeGuideStep}
+            activeScene={activeScene}
+            focus={result.focus}
+            theme={theme}
+            selectedMarker={shownMarker}
+            onMarkerClick={setSelectedMarker}
+          />
           <div className="map-bg" />
           <div className="map-gradient" />
-          <div className="land land-1" />
-          <div className="land land-2" />
-          <div className="land land-3" />
-          <div className="route route-1" />
-          <div className="route route-2" />
-          <div className="river" />
-          {(result.mapMarkers || []).map((marker, index) => (
-            <button
-              type="button"
-              key={marker.label}
-              className={`map-marker marker-${index} ${selectedMarker?.label === marker.label ? "selected-marker" : ""} ${highlightedMarkerIndex === index ? "tour-highlight-marker" : ""}`}
-              style={{ left: `${marker.x}%`, top: `${marker.y}%` }}
-              onClick={() => setSelectedMarker(marker)}
-            >
-              <MapPin size={15} />
-              <span>{marker.label}</span>
-            </button>
-          ))}
-          {selectedMarker && (
+          {shownMarker && (
             <div className="marker-detail-card">
               <div>
-                <strong>{selectedMarker.label}</strong>
+                <strong>{shownMarker.label}</strong>
                 <button type="button" onClick={() => setSelectedMarker(null)}>
                   ×
                 </button>
               </div>
               <p>
-                {selectedMarker.description ||
+                {shownMarker.description ||
                   "Relevant location highlighted by the atlas."}
               </p>
-              <span>{selectedMarker.type || "Map result"}</span>
-              {selectedMarker.distance && (
-                <small>{selectedMarker.distance}</small>
+              <span>{shownMarker.type || "Map result"}</span>
+              {shownMarker.distance && (
+                <small>{shownMarker.distance}</small>
               )}
+              <MarkerDetails details={shownMarker.details} />
             </div>
           )}
-          <div className="map-tools">
-            <button type="button">+</button>
-            <button type="button">−</button>
-            <button type="button">
-              <Navigation size={15} />
-            </button>
-          </div>
         </div>
       </div>
 
@@ -463,7 +734,7 @@ function MapWorkspace({
                       </div>
                       <div>
                         <dt>Source</dt>
-                        <dd>{place.source || "JPS Pahang"}</dd>
+                        <dd>{formatDisplaySource(place.source)}</dd>
                       </div>
                     </dl>
                   </div>
@@ -492,7 +763,7 @@ function MapWorkspace({
                 ×
               </button>
             </div>
-            <GraphVisualization graph={result.graph} />
+            <GraphVisualization graph={result.graph} extra={result.graphExtra} nodeTypes={result.graphNodeTypes} />
           </div>
         </div>
       )}

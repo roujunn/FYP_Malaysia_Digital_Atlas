@@ -1,16 +1,48 @@
-# React + Vite
+# Malaysia Digital Atlas Frontend
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React + Vite interface for the Malaysia Digital Atlas chat and map dashboard.
 
-Currently, two official plugins are available:
+## Run the app
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Start the chat API server:
 
-## React Compiler
+```powershell
+cd C:\FYP\Project_Data\frontend\MapMalaysiaAtlas\server
+npm.cmd start
+```
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+Start the Vite frontend in another terminal:
 
-## Expanding the ESLint configuration
+```powershell
+cd C:\FYP\Project_Data\frontend\MapMalaysiaAtlas
+npm.cmd run dev -- --host 127.0.0.1
+```
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+Open:
+
+```text
+http://127.0.0.1:5173
+```
+
+An internet connection is required: the map uses ArcGIS Maps SDK for JavaScript 4.34, Esri basemaps and the AFED ArcGIS services.
+
+## Data flow
+
+- **Feature searches and place names** (all of Malaysia) come from the collaborator's AFED ArcGIS services: the OSM MapServer and the Malaysia Gazetteer 2022. The server plans a multi-step workflow for each question (`server/planner.js`, `server/afed.js`).
+- **Knowledge-graph relationships**, district profiles and accommodation ratings come from Neo4j, or from the Malaysia Digital Atlas exports when Neo4j is not running:
+
+```text
+C:\FYP\Project_Data\malaysia-digital-atlas\data\exports
+```
+
+- **Thematic map layers** are drawn by the AFED server from `src/data/thematicLayers.js`.
+
+Set `AFED_ENABLED=false` in `server/.env` to run with local data only. See [docs/modules-5-to-12-status.md](docs/modules-5-to-12-status.md) for the requirement-by-requirement status.
+
+Useful API checks:
+
+```text
+http://localhost:5000/api/health
+POST http://localhost:5000/api/sessions
+POST http://localhost:5000/api/chat
+```

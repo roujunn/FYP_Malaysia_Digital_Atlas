@@ -22,3 +22,10 @@ dist-ssr
 *.njsproj
 *.sln
 *.sw?
+
+# Local conversation history
+server/data/sessions.json*
+
+server/data/corrections.json*
+server/data/ratings.json*
+server/.env
