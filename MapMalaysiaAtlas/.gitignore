@@ -29,3 +29,6 @@ server/data/sessions.json*
 server/data/corrections.json*
 server/data/ratings.json*
 server/.env
+
+# Project notes, test outputs and thesis material (kept locally)
+docs/
