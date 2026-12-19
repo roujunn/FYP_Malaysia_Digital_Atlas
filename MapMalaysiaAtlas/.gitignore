@@ -1,0 +1,38 @@
+# Logs
+logs
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+lerna-debug.log*
+
+node_modules
+dist
+dist-ssr
+*.local
+
+# Editor directories and files
+.vscode/*
+!.vscode/extensions.json
+.idea
+.DS_Store
+*.suo
+*.ntvs*
+*.njsproj
+*.sln
+*.sw?
+
+# Local conversation history
+server/data/sessions.json*
+
+server/data/corrections.json*
+server/data/ratings.json*
+server/.env
+
+# Project notes, test outputs and thesis material (kept locally)
+docs/
+
+# Testing scripts (kept locally)
+/server/benchmark.mjs
+/server/integration-check.mjs

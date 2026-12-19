@@ -1,0 +1,5 @@
+node_modules
+
+# Stray root npm files
+/package.json
+/package-lock.json

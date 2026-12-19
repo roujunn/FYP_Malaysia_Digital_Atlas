@@ -1,0 +1,1566 @@
+{
+  "source": "Smart Cartography Symbol Intelligence repository (OpenStreetMap Carto/Symbols, revision 3077058)",
+  "repositoryId": "smart-cartography.osm-carto-symbols",
+  "generatedBy": "scripts/build-symbol-map.mjs",
+  "matcher": "matchSymbols() from the repository, Geofabrik class tags as input",
+  "symbols": {
+    "city": {
+      "symbolId": "osm-carto:places:place-6",
+      "description": "City",
+      "file": "symbols/place-6.svg",
+      "tags": {
+        "place": "city"
+      },
+      "layer": "places",
+      "sha256": "e99d737e7f80207630dc9e4c21b80e71c030481dfbf670a7f2bc3ba0c82a5cbf",
+      "license": "not individually checked"
+    },
+    "police": {
+      "symbolId": "osm-carto:admin:police-16",
+      "description": "Police station",
+      "file": "symbols/police-16.svg",
+      "tags": {
+        "amenity": "police"
+      },
+      "layer": "pois",
+      "sha256": "5da80dd80a98350a0cff1141ea9f230150ec168a5822a0b9092f8fc01c7dbc24",
+      "license": "not individually checked"
+    },
+    "fire_station": {
+      "symbolId": "osm-carto:admin:fire-station-16",
+      "description": "Fire station",
+      "file": "symbols/fire-station-16.svg",
+      "tags": {
+        "amenity": "fire_station"
+      },
+      "layer": "pois",
+      "sha256": "cd991c87b3898c8f658e822f63d7ccb76c8b1a4cf1b20f8775685fc1bd975e84",
+      "license": "not individually checked"
+    },
+    "post_box": {
+      "symbolId": "osm-carto:comm:post-box-12",
+      "description": "Post box",
+      "file": "symbols/post-box-12.svg",
+      "tags": {
+        "amenity": "post_box"
+      },
+      "layer": "pois",
+      "sha256": "20f291413a0a065aaab45b49ed8889244cbcb96017b87dbf9cad019e45eaea55",
+      "license": "not individually checked"
+    },
+    "post_office": {
+      "symbolId": "osm-carto:comm:post-office-14",
+      "description": "Post office",
+      "file": "symbols/post-office-14.svg",
+      "tags": {
+        "amenity": "post_office"
+      },
+      "layer": "pois",
+      "sha256": "1cf632b53fef9e037a42af0d82e918011ec944150a6b246aa4aeb25d38965112",
+      "license": "not individually checked"
+    },
+    "telephone": {
+      "symbolId": "osm-carto:comm:telephone-16",
+      "description": "Public telephone",
+      "file": "symbols/telephone-16.svg",
+      "tags": {
+        "amenity": "telephone"
+      },
+      "layer": "pois",
+      "sha256": "2460b01f594356b3a26a148ee56b297202d55753f35f6625b6de27605a38e9e6",
+      "license": "not individually checked"
+    },
+    "library": {
+      "symbolId": "osm-carto:culture:library-16",
+      "description": "Library",
+      "file": "symbols/library-16.svg",
+      "tags": {
+        "amenity": "library"
+      },
+      "layer": "pois",
+      "sha256": "b2ef11aaa0f1853d55f7c645c9a217630b01da6e001ee86886f2ea0b3724f4f1",
+      "license": "not individually checked"
+    },
+    "town_hall": {
+      "symbolId": "osm-carto:admin:town-hall-16",
+      "description": "Townhall",
+      "file": "symbols/town-hall-16.svg",
+      "tags": {
+        "amenity": "townhall"
+      },
+      "layer": "pois",
+      "sha256": "2ebdaa310609ee35c647c881b50f646ecc692bd6b17a39acf545da8a25f0cd6c",
+      "license": "not individually checked"
+    },
+    "courthouse": {
+      "symbolId": "osm-carto:admin:courthouse-16",
+      "description": "Court house",
+      "file": "symbols/courthouse-16.svg",
+      "tags": {
+        "amenity": "courthouse"
+      },
+      "layer": "pois",
+      "sha256": "ea69f0c275d886aac1d83287acbed8644ee549914b12352bf902e07837558abc",
+      "license": "not individually checked"
+    },
+    "prison": {
+      "symbolId": "osm-carto:admin:prison-16",
+      "description": "Prison",
+      "file": "symbols/prison-16.svg",
+      "tags": {
+        "amenity": "prison"
+      },
+      "layer": "pois",
+      "sha256": "0a1ca924e385ca38f9facdda96fe549bd9964f00b7071eede5dac03b424999eb",
+      "license": "not individually checked"
+    },
+    "community_centre": {
+      "symbolId": "osm-carto:culture:community-centre-14",
+      "description": "Community centre",
+      "file": "symbols/community-centre-14.svg",
+      "tags": {
+        "amenity": "community_centre"
+      },
+      "layer": "pois",
+      "sha256": "0e6ba8c53d9db3136d0d16bce35d7913ef85c25ffc00d31dd671c65591fb88be",
+      "license": "not individually checked"
+    },
+    "nursing_home": {
+      "symbolId": "osm-carto:shop:social-amenity-darken-80-16",
+      "description": "Nursing home care / Childcare",
+      "file": "symbols/social-amenity-darken-80-16.svg",
+      "tags": {
+        "amenity": "nursing_home"
+      },
+      "layer": "pois",
+      "sha256": "74f40968c2a0d7bd3172852e46f36618772e419de11ca5217e562cc5b0ccfd41",
+      "license": "not individually checked"
+    },
+    "arts_centre": {
+      "symbolId": "osm-carto:culture:arts-centre",
+      "description": "Arts centre",
+      "file": "symbols/arts-centre.svg",
+      "tags": {
+        "amenity": "arts_centre"
+      },
+      "layer": "pois",
+      "sha256": "4d0830d2670d8a45c950498510ea9f7b6dfa7df4d3750d2a40b9a2d431b422c1",
+      "license": "not individually checked"
+    },
+    "market_place": {
+      "symbolId": "osm-carto:shop:marketplace-14",
+      "description": "Marketplace",
+      "file": "symbols/marketplace-14.svg",
+      "tags": {
+        "amenity": "marketplace"
+      },
+      "layer": "pois",
+      "sha256": "0eb91cc0f88be309ec0f7061d8c476076990098034de3a077872ccdf79239a7a",
+      "license": "not individually checked"
+    },
+    "pharmacy": {
+      "symbolId": "osm-carto:healthcare:pharmacy-14",
+      "description": "Pharmacy",
+      "file": "symbols/pharmacy-14.svg",
+      "tags": {
+        "amenity": "pharmacy"
+      },
+      "layer": "pois",
+      "sha256": "db8d17c49eeffbe488e12c15bef945df61260370669d7c48a047b6d738a3d97e",
+      "license": "not individually checked"
+    },
+    "hospital": {
+      "symbolId": "osm-carto:healthcare:hospital-14",
+      "description": "Hospital (for stationary treatment)",
+      "file": "symbols/hospital-14.svg",
+      "tags": {
+        "amenity": "hospital"
+      },
+      "layer": "pois",
+      "sha256": "eb4244b2871c6f3b06c9ae075e5f81f7ab1fdadf9a48b50607a76567a3ff8983",
+      "license": "not individually checked"
+    },
+    "doctors": {
+      "symbolId": "osm-carto:healthcare:doctors-14",
+      "description": "surgery or a small clinic (for ambulant treatment) / Doctor's practice",
+      "file": "symbols/doctors-14.svg",
+      "tags": {
+        "amenity": "doctors"
+      },
+      "layer": "pois",
+      "sha256": "ce47c2def5849143c3d09b5e59cfe74d3f3c5e5cb6043631c05d2515068e4f3a",
+      "license": "not individually checked"
+    },
+    "dentist": {
+      "symbolId": "osm-carto:healthcare:dentist-14",
+      "description": "Dentist",
+      "file": "symbols/dentist-14.svg",
+      "tags": {
+        "amenity": "dentist"
+      },
+      "layer": "pois",
+      "sha256": "3fc8b4b002d43d3bcfeb280d2d0cde88b62ea05f005230ef9fc68dd9153e83f8",
+      "license": "not individually checked"
+    },
+    "veterinary": {
+      "symbolId": "osm-carto:healthcare:veterinary-14",
+      "description": "Veterinary",
+      "file": "symbols/veterinary-14.svg",
+      "tags": {
+        "amenity": "veterinary"
+      },
+      "layer": "pois",
+      "sha256": "ee28303cfab30333cbb00ecf44f5f188d3a43312ae7a11e788fbf308147ee4b3",
+      "license": "not individually checked"
+    },
+    "theatre": {
+      "symbolId": "osm-carto:culture:theatre-16",
+      "description": "Theatre",
+      "file": "symbols/theatre-16.svg",
+      "tags": {
+        "amenity": "theatre"
+      },
+      "layer": "pois",
+      "sha256": "eff1ed0b76fd340279c04716ffb42592fcc5c3b7d409149db4ef069e5bca069d",
+      "license": "not individually checked"
+    },
+    "nightclub": {
+      "symbolId": "osm-carto:culture:nightclub-16",
+      "description": "Nightclub",
+      "file": "symbols/nightclub-16.svg",
+      "tags": {
+        "amenity": "nightclub"
+      },
+      "layer": "pois",
+      "sha256": "4f40a8e23e8bdc4faecc41b20c885ee44c53130bf3170e89cef8f691834e5790",
+      "license": "not individually checked"
+    },
+    "cinema": {
+      "symbolId": "osm-carto:culture:cinema-16",
+      "description": "Cinema",
+      "file": "symbols/cinema-16.svg",
+      "tags": {
+        "amenity": "cinema"
+      },
+      "layer": "pois",
+      "sha256": "65498f29aaba7620f42e86b91655c1e7f3ae23245f6624955e5fec3f279f971b",
+      "license": "not individually checked"
+    },
+    "playground": {
+      "symbolId": "osm-carto:leisure:playground-16",
+      "description": "Playground",
+      "file": "symbols/playground-16.svg",
+      "tags": {
+        "leisure": "playground"
+      },
+      "layer": "pois",
+      "sha256": "ee7dd0d51e9a017b6141817548ab1997da52164e57920f8deb1a05dc99b81e00",
+      "license": "not individually checked"
+    },
+    "dog_park": {
+      "symbolId": "osm-carto:leisure:dog-park",
+      "description": "Dog park",
+      "file": "symbols/dog-park.svg",
+      "tags": {
+        "leisure": "dog_park"
+      },
+      "layer": "pois",
+      "sha256": "4af167a0c0b9b031941ec34cf7623e089d0f2e851cd72d6e2750de98f1440ae9",
+      "license": "not individually checked"
+    },
+    "golf_course": {
+      "symbolId": "osm-carto:leisure:golf-icon",
+      "description": "Golf course",
+      "file": "symbols/golf-icon.svg",
+      "tags": {
+        "leisure": "golf_course"
+      },
+      "layer": "pois",
+      "sha256": "41747810fe1d29fd9caa50ae8c2a728f8796403b23e5855557603bebd6c72e14",
+      "license": "not individually checked"
+    },
+    "restaurant": {
+      "symbolId": "osm-carto:gastronomy:restaurant-14",
+      "description": "Restaurant (except fast food) / food court",
+      "file": "symbols/restaurant-14.svg",
+      "tags": {
+        "amenity": "restaurant"
+      },
+      "layer": "pois",
+      "sha256": "19d62b2bbeb6c58d25abe78a6e3a03c979869c477afb701c31251e9767b2f5a3",
+      "license": "CC0-1.0"
+    },
+    "fast_food": {
+      "symbolId": "osm-carto:gastronomy:fast-food-16",
+      "description": "Fast food restaurant or snack bar or sandwich bar or similar",
+      "file": "symbols/fast-food-16.svg",
+      "tags": {
+        "amenity": "fast_food"
+      },
+      "layer": "pois",
+      "sha256": "2f9196de20ae844baa6d036b03f050f089711d3344ba4eb19beda2489d591369",
+      "license": "not individually checked"
+    },
+    "cafe": {
+      "symbolId": "osm-carto:gastronomy:cafe-16",
+      "description": "Cafe",
+      "file": "symbols/cafe-16.svg",
+      "tags": {
+        "amenity": "cafe"
+      },
+      "layer": "pois",
+      "sha256": "1649e924fd68f5c73ead0f2a9bf07bc9ceeb2c518fdb4fc4f3bff9965ee8cfa8",
+      "license": "not individually checked"
+    },
+    "pub": {
+      "symbolId": "osm-carto:gastronomy:pub-16",
+      "description": "Pub",
+      "file": "symbols/pub-16.svg",
+      "tags": {
+        "amenity": "pub"
+      },
+      "layer": "pois",
+      "sha256": "27683d2ba1e3a66c7bc3a7c2fcfae5c0ab44ef3ff2a1ed2059e7217a77611ccd",
+      "license": "not individually checked"
+    },
+    "bar": {
+      "symbolId": "osm-carto:gastronomy:bar-16",
+      "description": "Bar",
+      "file": "symbols/bar-16.svg",
+      "tags": {
+        "amenity": "bar"
+      },
+      "layer": "pois",
+      "sha256": "1590a79b36da1a695fa1834f966fd6152b15a81dd1284e0f54b494ccae97f7f7",
+      "license": "not individually checked"
+    },
+    "food_court": {
+      "symbolId": "osm-carto:gastronomy:restaurant-14",
+      "description": "Restaurant (except fast food) / food court",
+      "file": "symbols/restaurant-14.svg",
+      "tags": {
+        "amenity": "food_court"
+      },
+      "layer": "pois",
+      "sha256": "19d62b2bbeb6c58d25abe78a6e3a03c979869c477afb701c31251e9767b2f5a3",
+      "license": "CC0-1.0"
+    },
+    "biergarten": {
+      "symbolId": "osm-carto:gastronomy:biergarten-16",
+      "description": "Biergarten (traditional sense)",
+      "file": "symbols/biergarten-16.svg",
+      "tags": {
+        "amenity": "biergarten"
+      },
+      "layer": "pois",
+      "sha256": "462616be6dba5d62148e7b33386fc38159b624febd117c9de55665f21fbbdeda",
+      "license": "not individually checked"
+    },
+    "hotel": {
+      "symbolId": "osm-carto:tourism:hotel-16",
+      "description": "Hotel",
+      "file": "symbols/hotel-16.svg",
+      "tags": {
+        "tourism": "hotel"
+      },
+      "layer": "pois",
+      "sha256": "794fd5b9438ee65b104bdbe24f1e7eb4038a528fdd2133647153d2e025dd1485",
+      "license": "not individually checked"
+    },
+    "motel": {
+      "symbolId": "osm-carto:tourism:motel-16",
+      "description": "Motel",
+      "file": "symbols/motel-16.svg",
+      "tags": {
+        "tourism": "motel"
+      },
+      "layer": "pois",
+      "sha256": "9f78888bece4171aede641368129e8f014a3c288c52c6abad17aaaa28d0eea8e",
+      "license": "not individually checked"
+    },
+    "guesthouse": {
+      "symbolId": "osm-carto:tourism:tourism-guest-house",
+      "description": "Guest house",
+      "file": "symbols/tourism-guest-house.svg",
+      "tags": {
+        "tourism": "guest_house"
+      },
+      "layer": "pois",
+      "sha256": "0b9b8a153eae2bcd2d051dbac25dbef3c306d1365aa2111f1883cef5db8c74cc",
+      "license": "not individually checked"
+    },
+    "hostel": {
+      "symbolId": "osm-carto:tourism:hostel-16",
+      "description": "Hostel",
+      "file": "symbols/hostel-16.svg",
+      "tags": {
+        "tourism": "hostel"
+      },
+      "layer": "pois",
+      "sha256": "3881764fbbeab29ca14d75ae61d064f158d73d8454cdb998c7dd772a55b5f8ef",
+      "license": "not individually checked"
+    },
+    "chalet": {
+      "symbolId": "osm-carto:tourism:chalet",
+      "description": "Chalet (holiday cottage)",
+      "file": "symbols/chalet.svg",
+      "tags": {
+        "tourism": "chalet"
+      },
+      "layer": "pois",
+      "sha256": "8aa2ab1f15e2460cb1539cf8d23f4c18bc3c0f194a85ecd9eda094874e8d2069",
+      "license": "not individually checked"
+    },
+    "shelter": {
+      "symbolId": "osm-carto:outdoor:shelter-14",
+      "description": "Shelter (e.g. weather shelter)",
+      "file": "symbols/shelter-14.svg",
+      "tags": {
+        "amenity": "shelter"
+      },
+      "layer": "pois",
+      "sha256": "f544a065c55a82d23f8e98ad9485e7162f86490685e8d649b5eeb7b3211b2c1b",
+      "license": "not individually checked"
+    },
+    "camp_site": {
+      "symbolId": "osm-carto:outdoor:camping-16",
+      "description": "Campsite, campground",
+      "file": "symbols/camping-16.svg",
+      "tags": {
+        "tourism": "camp_site"
+      },
+      "layer": "pois",
+      "sha256": "815c2c14eb2bb8869f0407512078ba361ab63b46b600f410a52dd36abe830cdb",
+      "license": "not individually checked"
+    },
+    "alpine_hut": {
+      "symbolId": "osm-carto:tourism:alpinehut",
+      "description": "Alpine hut",
+      "file": "symbols/alpinehut.svg",
+      "tags": {
+        "tourism": "alpine_hut"
+      },
+      "layer": "pois",
+      "sha256": "9747afbf05378d871362b60550c8581cddfd516e00439c2cc8d6b8ed487dc9b3",
+      "license": "not individually checked"
+    },
+    "caravan_site": {
+      "symbolId": "osm-carto:outdoor:caravan-16",
+      "description": "Caravan site, caravan park, RV park",
+      "file": "symbols/caravan-16.svg",
+      "tags": {
+        "tourism": "caravan_site"
+      },
+      "layer": "pois",
+      "sha256": "e558038e2b662e8fd162af42f8b5a873b8c772fa925f07fd7f328f03f29bc2de",
+      "license": "not individually checked"
+    },
+    "supermarket": {
+      "symbolId": "osm-carto:shop:supermarket-14",
+      "description": "Supermarket",
+      "file": "symbols/supermarket-14.svg",
+      "tags": {
+        "shop": "supermarket"
+      },
+      "layer": "pois",
+      "sha256": "9f84d99fe16b3bfef617c8bc2cfa047bb7b275f338560fcbd40e4f0403f722a5",
+      "license": "not individually checked"
+    },
+    "bakery": {
+      "symbolId": "osm-carto:shop:bakery-16",
+      "description": "Bakery",
+      "file": "symbols/bakery-16.svg",
+      "tags": {
+        "shop": "bakery"
+      },
+      "layer": "pois",
+      "sha256": "ff9708c6a225c1197d5b2f30b1b5b2af8e3c0195576ff1a3937a1706a7b1cdad",
+      "license": "not individually checked"
+    },
+    "kiosk": {
+      "symbolId": "osm-carto:shop:newsagent-14",
+      "description": "Kiosk / Newsstand",
+      "file": "symbols/newsagent-14.svg",
+      "tags": {
+        "shop": "kiosk"
+      },
+      "layer": "pois",
+      "sha256": "0ba5ef2f97e8d756837d5711a8c7b13407f849b757202954b0e3e8aafb58a47b",
+      "license": "not individually checked"
+    },
+    "department_store": {
+      "symbolId": "osm-carto:shop:department-store-16",
+      "description": "Department store",
+      "file": "symbols/department-store-16.svg",
+      "tags": {
+        "shop": "department_store"
+      },
+      "layer": "pois",
+      "sha256": "b228f438a0dd2cf67bd1db21462ab27d3bcc2b030a59df9a18b5a52d7d67d938",
+      "license": "not individually checked"
+    },
+    "convenience": {
+      "symbolId": "osm-carto:shop:convenience-14",
+      "description": "Convenience store",
+      "file": "symbols/convenience-14.svg",
+      "tags": {
+        "shop": "convenience"
+      },
+      "layer": "pois",
+      "sha256": "8133e4f3d32cbdce9e0c50acc538cf54de348cc2ff672ed61f6339135ffbf266",
+      "license": "not individually checked"
+    },
+    "clothes": {
+      "symbolId": "osm-carto:shop:clothes-16",
+      "description": "Clothes shop / Fashion shop",
+      "file": "symbols/clothes-16.svg",
+      "tags": {
+        "shop": "clothes"
+      },
+      "layer": "pois",
+      "sha256": "ee8735f42054ddfddbb8653d3cd908eceda96b85ddc69f8ce996df27dc0072af",
+      "license": "not individually checked"
+    },
+    "florist": {
+      "symbolId": "osm-carto:shop:florist-16",
+      "description": "Florist",
+      "file": "symbols/florist-16.svg",
+      "tags": {
+        "shop": "florist"
+      },
+      "layer": "pois",
+      "sha256": "eddee1ffa58d02569db538ccbfce4c44ef223378957ee0563897a7f8c215dc6b",
+      "license": "not individually checked"
+    },
+    "chemist": {
+      "symbolId": "osm-carto:shop:chemist-14",
+      "description": "Chemist",
+      "file": "symbols/chemist-14.svg",
+      "tags": {
+        "shop": "chemist"
+      },
+      "layer": "pois",
+      "sha256": "ad076a33063f0f335d585335084c2feac911d00712a12b0403eca8b4a4897ec9",
+      "license": "not individually checked"
+    },
+    "bookshop": {
+      "symbolId": "osm-carto:shop:books-16",
+      "description": "Book store",
+      "file": "symbols/books-16.svg",
+      "tags": {
+        "shop": "books"
+      },
+      "layer": "pois",
+      "sha256": "0b4f8b87daa35ba7ea5a030eea5bd80f9d6b04a959c844b4304479b33e7c1340",
+      "license": "not individually checked"
+    },
+    "butcher": {
+      "symbolId": "osm-carto:shop:butcher",
+      "description": "Butcher",
+      "file": "symbols/butcher.svg",
+      "tags": {
+        "shop": "butcher"
+      },
+      "layer": "pois",
+      "sha256": "0710059a3a58c82693edbc365a7630d0606b3cf345feaafa1b9e22a08a62cbb5",
+      "license": "not individually checked"
+    },
+    "shoe_shop": {
+      "symbolId": "osm-carto:shop:shoes-16",
+      "description": "Shoe store",
+      "file": "symbols/shoes-16.svg",
+      "tags": {
+        "shop": "shoes"
+      },
+      "layer": "pois",
+      "sha256": "d048862064c999ebcc1f1daac4ddde5c6c74db75bbbcb4a0ea326918191f7167",
+      "license": "not individually checked"
+    },
+    "optician": {
+      "symbolId": "osm-carto:shop:optician-16",
+      "description": "Optician",
+      "file": "symbols/optician-16.svg",
+      "tags": {
+        "shop": "optician"
+      },
+      "layer": "pois",
+      "sha256": "04d3a82f03be59d223495c9175db00bf72339b3c9b29bd846e29fa5c855c3933",
+      "license": "not individually checked"
+    },
+    "jeweller": {
+      "symbolId": "osm-carto:shop:jewellery-16",
+      "description": "Jewellery",
+      "file": "symbols/jewellery-16.svg",
+      "tags": {
+        "shop": "jewelry"
+      },
+      "layer": "pois",
+      "sha256": "c9bcb23cdce2f73e086c081a7efa9104b7d070216557badbdfa37505072ec972",
+      "license": "not individually checked"
+    },
+    "gift_shop": {
+      "symbolId": "osm-carto:shop:gift-16",
+      "description": "Gift or souvenier shop",
+      "file": "symbols/gift-16.svg",
+      "tags": {
+        "shop": "gift"
+      },
+      "layer": "pois",
+      "sha256": "50a182781a7e5078de8cff5c297132f06821dfa52a8cb44376b7828348726e8f",
+      "license": "not individually checked"
+    },
+    "sports_shop": {
+      "symbolId": "osm-carto:shop:sports-14",
+      "description": "Sports equipment shop",
+      "file": "symbols/sports-14.svg",
+      "tags": {
+        "shop": "sports"
+      },
+      "layer": "pois",
+      "sha256": "56433df61e6bc9a3e6e3244b2ef1651cf422a28858969d480b2b1cdb4ac9fe84",
+      "license": "not individually checked"
+    },
+    "stationery": {
+      "symbolId": "osm-carto:shop:stationery-14",
+      "description": "Stationery shop",
+      "file": "symbols/stationery-14.svg",
+      "tags": {
+        "shop": "stationery"
+      },
+      "layer": "pois",
+      "sha256": "f2aa50e6844d208248dad513d3e5b6fb5b21ad2f2f90124ebd8533b1122523dd",
+      "license": "not individually checked"
+    },
+    "outdoor_shop": {
+      "symbolId": "osm-carto:shop:outdoor-14",
+      "description": "Shop selling outdoor equipment",
+      "file": "symbols/outdoor-14.svg",
+      "tags": {
+        "shop": "outdoor"
+      },
+      "layer": "pois",
+      "sha256": "46118d1a21a37c5ca69ceeb20b66eb9e20e42fd3db183d4d4ef242b43ea4c05f",
+      "license": "not individually checked"
+    },
+    "mobile_phone_shop": {
+      "symbolId": "osm-carto:shop:mobile-phone-16",
+      "description": "Shop selling mobile phones and accessories",
+      "file": "symbols/mobile-phone-16.svg",
+      "tags": {
+        "shop": "mobile_phone"
+      },
+      "layer": "pois",
+      "sha256": "3391b00d4781c46af08f07dbf21a67c71fa0167cffb7713f36afc60ef071f8b8",
+      "license": "not individually checked"
+    },
+    "toy_shop": {
+      "symbolId": "osm-carto:shop:toys-14",
+      "description": "Toy shop",
+      "file": "symbols/toys-14.svg",
+      "tags": {
+        "shop": "toys"
+      },
+      "layer": "pois",
+      "sha256": "a3136c5257bcffdd2c77b63d5e10e2752d2a5ba27319230b6ed2c076513438c8",
+      "license": "not individually checked"
+    },
+    "newsagent": {
+      "symbolId": "osm-carto:shop:newsagent-14",
+      "description": "Kiosk / Newsstand",
+      "file": "symbols/newsagent-14.svg",
+      "tags": {
+        "shop": "newsagent"
+      },
+      "layer": "pois",
+      "sha256": "0ba5ef2f97e8d756837d5711a8c7b13407f849b757202954b0e3e8aafb58a47b",
+      "license": "not individually checked"
+    },
+    "greengrocer": {
+      "symbolId": "osm-carto:shop:greengrocer-14",
+      "description": "Greengrocer / Farm shop",
+      "file": "symbols/greengrocer-14.svg",
+      "tags": {
+        "shop": "greengrocer"
+      },
+      "layer": "pois",
+      "sha256": "2340b1a0631a4d1f8417e99080b79f5b550bc73536c35125b24b9dbf5b7dc12c",
+      "license": "not individually checked"
+    },
+    "beauty_shop": {
+      "symbolId": "osm-carto:shop:beauty-14",
+      "description": "Beauty services except hairdressing",
+      "file": "symbols/beauty-14.svg",
+      "tags": {
+        "shop": "beauty"
+      },
+      "layer": "pois",
+      "sha256": "dcefad849e4d5e5b5a59880ecd978170c30188367ab0ab6863fb48ad658c062b",
+      "license": "not individually checked"
+    },
+    "video_shop": {
+      "symbolId": "osm-carto:shop:video-14",
+      "description": "Shop selling or renting videos/DVDs",
+      "file": "symbols/video-14.svg",
+      "tags": {
+        "shop": "video"
+      },
+      "layer": "pois",
+      "sha256": "b95bca4451d14884f35d40b7afce566b3e2f93b10a6e17f08af95d30e6d33f98",
+      "license": "not individually checked"
+    },
+    "car_dealership": {
+      "symbolId": "osm-carto:shop:purple-car",
+      "description": "Car store",
+      "file": "symbols/purple-car.svg",
+      "tags": {
+        "shop": "car"
+      },
+      "layer": "pois",
+      "sha256": "871eef9a9a8058af3dacda45d18d63ae0a79bc8f1a406ffa23e14aaa83d3ef83",
+      "license": "not individually checked"
+    },
+    "bicycle_shop": {
+      "symbolId": "osm-carto:shop:bicycle-16",
+      "description": "Bicycle shop, retail, repair and/or rental",
+      "file": "symbols/bicycle-16.svg",
+      "tags": {
+        "shop": "bicycle"
+      },
+      "layer": "pois",
+      "sha256": "34a60fa9b85b35064592ef2e2327b2573b0f9f4fab95d90d7b7c834b7a5b954c",
+      "license": "not individually checked"
+    },
+    "doityourself": {
+      "symbolId": "osm-carto:shop:doityourself-16",
+      "description": "Do-It-Yourself store / Hardware store",
+      "file": "symbols/doityourself-16.svg",
+      "tags": {
+        "shop": "hardware"
+      },
+      "layer": "pois",
+      "sha256": "5c6a2931315ef133ddcfad432cbd77c17d9a57681feed09573dc8b5dca80c625",
+      "license": "not individually checked"
+    },
+    "furniture_shop": {
+      "symbolId": "osm-carto:shop:furniture-16",
+      "description": "Furniture store",
+      "file": "symbols/furniture-16.svg",
+      "tags": {
+        "shop": "furniture"
+      },
+      "layer": "pois",
+      "sha256": "80def6a92c17ab56ba7f41ad5e5e577145746b69d1a091a4a75f094c4562dcaa",
+      "license": "not individually checked"
+    },
+    "computer_shop": {
+      "symbolId": "osm-carto:shop:computer-14",
+      "description": "Computer store",
+      "file": "symbols/computer-14.svg",
+      "tags": {
+        "shop": "computer"
+      },
+      "layer": "pois",
+      "sha256": "ceeb9b58b27b2d840f1061f5b98f6a29a5e5245d825da76b1fe33e914874b893",
+      "license": "not individually checked"
+    },
+    "garden_centre": {
+      "symbolId": "osm-carto:shop:garden-centre-14",
+      "description": "Garden centre",
+      "file": "symbols/garden-centre-14.svg",
+      "tags": {
+        "shop": "garden_centre"
+      },
+      "layer": "pois",
+      "sha256": "b58ae467dc202ed7c646e073a6dfcaff54dd3bb5d431aa2006e8a053bd80b273",
+      "license": "not individually checked"
+    },
+    "hairdresser": {
+      "symbolId": "osm-carto:shop:hairdresser-16",
+      "description": "Hairdresser's and/or barber's",
+      "file": "symbols/hairdresser-16.svg",
+      "tags": {
+        "shop": "hairdresser"
+      },
+      "layer": "pois",
+      "sha256": "19f19ad65c19979a19a5b5ce14c2e0bae0ab8559176e07497fab3c87dedb00cc",
+      "license": "not individually checked"
+    },
+    "car_repair": {
+      "symbolId": "osm-carto:shop:car-repair-14",
+      "description": "Car repair service",
+      "file": "symbols/car-repair-14.svg",
+      "tags": {
+        "shop": "car_repair"
+      },
+      "layer": "pois",
+      "sha256": "7ccd959ad5df193b08be312a078c0383ad2b188841a3664fe30bc97bd86b3bd4",
+      "license": "not individually checked"
+    },
+    "car_rental": {
+      "symbolId": "osm-carto:transportation:rental-car-16",
+      "description": "Rent a car",
+      "file": "symbols/rental-car-16.svg",
+      "tags": {
+        "amenity": "car_rental"
+      },
+      "layer": "pois",
+      "sha256": "d2a6e3ee7b8be673470c4823cc26ec122c7410b0c62e1b53f55297334e991b24",
+      "license": "not individually checked"
+    },
+    "car_wash": {
+      "symbolId": "osm-carto:shop:car-wash-14",
+      "description": "Car wash",
+      "file": "symbols/car-wash-14.svg",
+      "tags": {
+        "amenity": "car_wash"
+      },
+      "layer": "pois",
+      "sha256": "d804945bd6ae8759a7d904880c28063b5cfb6368fd229cf7c000c0b5857d7055",
+      "license": "not individually checked"
+    },
+    "bicycle_rental": {
+      "symbolId": "osm-carto:transportation:rental-bicycle-16",
+      "description": "Bicycle-sharing/rental station",
+      "file": "symbols/rental-bicycle-16.svg",
+      "tags": {
+        "amenity": "bicycle_rental"
+      },
+      "layer": "pois",
+      "sha256": "ea8dab94e2062759fc9687defce8740c028b9ef458c2dd4e624aa3ac6d9b9a5d",
+      "license": "not individually checked"
+    },
+    "travel_agent": {
+      "symbolId": "osm-carto:shop:travel-agency-14",
+      "description": "Travel agency",
+      "file": "symbols/travel-agency-14.svg",
+      "tags": {
+        "shop": "travel_agency"
+      },
+      "layer": "pois",
+      "sha256": "a7a58b5ea18214504c74030395e0a62e3ee5ed00f811aa401a1440f968364bb2",
+      "license": "not individually checked"
+    },
+    "bank": {
+      "symbolId": "osm-carto:financial:bank-16",
+      "description": "Bank",
+      "file": "symbols/bank-16.svg",
+      "tags": {
+        "amenity": "bank"
+      },
+      "layer": "pois",
+      "sha256": "e06bbccd3bd94500632f39b31bc76819cfe69d795e8e499aa87fb5a82f94eab3",
+      "license": "not individually checked"
+    },
+    "atm": {
+      "symbolId": "osm-carto:financial:atm-14",
+      "description": "ATM or cash point",
+      "file": "symbols/atm-14.svg",
+      "tags": {
+        "amenity": "atm"
+      },
+      "layer": "pois",
+      "sha256": "af4a2f78bff81eb9ae503581cb8c262d25491d1aaa1b0725262c37f3cf559ee9",
+      "license": "not individually checked"
+    },
+    "museum": {
+      "symbolId": "osm-carto:culture:museum-16",
+      "description": "Museum",
+      "file": "symbols/museum-16.svg",
+      "tags": {
+        "tourism": "museum"
+      },
+      "layer": "pois",
+      "sha256": "19770a71337bc91ec675b5f79497e22efc1bf996292ad37784bca76da7143294",
+      "license": "not individually checked"
+    },
+    "monument": {
+      "symbolId": "osm-carto:historic:monument-16",
+      "description": "Monument",
+      "file": "symbols/monument-16.svg",
+      "tags": {
+        "historic": "monument"
+      },
+      "layer": "pois",
+      "sha256": "0222d54d1b21f4c60bf4484a1623d7123e62eb5e913d1e1fb20c762aef1e1011",
+      "license": "not individually checked"
+    },
+    "memorial": {
+      "symbolId": "osm-carto:historic:memorial-16",
+      "description": "Memorial (standard size)",
+      "file": "symbols/memorial-16.svg",
+      "tags": {
+        "historic": "memorial"
+      },
+      "layer": "pois",
+      "sha256": "638e7813970215ba7506413be9bca756fbb975fdee2b3743bc04442be6dcf36b",
+      "license": "not individually checked"
+    },
+    "art": {
+      "symbolId": "osm-carto:culture:artwork-14",
+      "description": "Artwork",
+      "file": "symbols/artwork-14.svg",
+      "tags": {
+        "tourism": "artwork"
+      },
+      "layer": "pois",
+      "sha256": "e69361e94fa6225047ec2ef7e20e8254ef39be89b8d76d40a9138036eb3703e5",
+      "license": "not individually checked"
+    },
+    "castle": {
+      "symbolId": "osm-carto:historic:castle-14",
+      "description": "Castle",
+      "file": "symbols/castle-14.svg",
+      "tags": {
+        "historic": "castle"
+      },
+      "layer": "pois",
+      "sha256": "8e1b56d18c146f44fd64dbbbc36c68730d1f10f6521ae648b346c7d3ab93c706",
+      "license": "not individually checked"
+    },
+    "archaeological": {
+      "symbolId": "osm-carto:historic:archaeological-site-16",
+      "description": "Place in which objects of historic interest are preserved",
+      "file": "symbols/archaeological-site-16.svg",
+      "tags": {
+        "historic": "archaeological_site"
+      },
+      "layer": "pois",
+      "sha256": "55decb3254d3278ba73ef22c10926324b0cb44753441ecf528a17f3a47587cd1",
+      "license": "not individually checked"
+    },
+    "wayside_shrine": {
+      "symbolId": "osm-carto:historic:carto-shrine",
+      "description": "Historical shrine",
+      "file": "symbols/carto-shrine.svg",
+      "tags": {
+        "historic": "wayside_shrine"
+      },
+      "layer": "pois",
+      "sha256": "b02aceff8333a08870c96b82e51647f374b8ac89aae2e9560df4db50d9188ad9",
+      "license": "not individually checked"
+    },
+    "fort": {
+      "symbolId": "osm-carto:historic:historic-fort",
+      "description": "Military historic fort",
+      "file": "symbols/historic-fort.svg",
+      "tags": {
+        "historic": "fort"
+      },
+      "layer": "pois",
+      "sha256": "565b5c9fdb2ae0c52e9d56370a6fc082c5924c56f8aa81f269f22759836ed2ac",
+      "license": "not individually checked"
+    },
+    "picnic_site": {
+      "symbolId": "osm-carto:outdoor:picnic-site",
+      "description": "Picnic site",
+      "file": "symbols/picnic-site.svg",
+      "tags": {
+        "tourism": "picnic_site"
+      },
+      "layer": "pois",
+      "sha256": "6855e783873ad4bfb50dc33a7033859b8ac7b209d124155d83e02334627eea77",
+      "license": "not individually checked"
+    },
+    "viewpoint": {
+      "symbolId": "osm-carto:tourism:viewpoint-16",
+      "description": "Viewpoint",
+      "file": "symbols/viewpoint-16.svg",
+      "tags": {
+        "tourism": "viewpoint"
+      },
+      "layer": "pois",
+      "sha256": "c02f4ef1d7c49b8d149110108c0c3ec108154003342d2007f825006fc159ee6e",
+      "license": "not individually checked"
+    },
+    "toilet": {
+      "symbolId": "osm-carto:waste:toilets-16",
+      "description": "Public toilets",
+      "file": "symbols/toilets-16.svg",
+      "tags": {
+        "amenity": "toilets"
+      },
+      "layer": "pois",
+      "sha256": "7af428651617f70c67cfc388bae04b60a86e470d1cea712b0b8268959dbb7a7a",
+      "license": "not individually checked"
+    },
+    "bench": {
+      "symbolId": "osm-carto:outdoor:bench-16",
+      "description": "Bench",
+      "file": "symbols/bench-16.svg",
+      "tags": {
+        "amenity": "bench"
+      },
+      "layer": "pois",
+      "sha256": "9f7186ab877a69767ded021157071da4d6899ed252c55203b84be3b0d13da9f1",
+      "license": "not individually checked"
+    },
+    "drinking_water": {
+      "symbolId": "osm-carto:outdoor:drinking-water-16",
+      "description": "Drinking water, bubbler, drinking fountain",
+      "file": "symbols/drinking-water-16.svg",
+      "tags": {
+        "amenity": "drinking_water"
+      },
+      "layer": "pois",
+      "sha256": "5d8de8d9fe5ecaacc02ba6933ad40fb1e7a6d391ae4aab42c554076532e128a1",
+      "license": "not individually checked"
+    },
+    "fountain": {
+      "symbolId": "osm-carto:outdoor:fountain-14",
+      "description": "Fountain (recreational/decorational)",
+      "file": "symbols/fountain-14.svg",
+      "tags": {
+        "amenity": "fountain"
+      },
+      "layer": "pois",
+      "sha256": "7f85848eaa01eecd118e473a03f0b5ea6ad63e16adf097ff6f27dc4cf64e25e3",
+      "license": "not individually checked"
+    },
+    "hunting_stand": {
+      "symbolId": "osm-carto:misc:hunting-stand-16",
+      "description": "Hunting stand",
+      "file": "symbols/hunting-stand-16.svg",
+      "tags": {
+        "amenity": "hunting_stand"
+      },
+      "layer": "pois",
+      "sha256": "8cf93ebe502ffc0ae2ed8892f432998ea223c735a026df2541f33ff6168eb669",
+      "license": "not individually checked"
+    },
+    "waste_basket": {
+      "symbolId": "osm-carto:waste:waste-basket-12",
+      "description": "Waste basket",
+      "file": "symbols/waste-basket-12.svg",
+      "tags": {
+        "amenity": "waste_basket"
+      },
+      "layer": "pois",
+      "sha256": "b1513c833b3aebeac5d52f1fd1a643b747238ac116d1b1728ee81bef7af415ce",
+      "license": "not individually checked"
+    },
+    "tower_comms": {
+      "symbolId": "osm-carto:misc:tower-cantilever-communication",
+      "description": "Communication towers",
+      "file": "symbols/tower-cantilever-communication.svg",
+      "tags": {
+        "man_made": "tower",
+        "tower:type": "communication"
+      },
+      "layer": "pois",
+      "sha256": "245088363d5eaefcc8a8a169b9450bc7ef768ec0825635fe6385aa8f050b327a",
+      "license": "not individually checked"
+    },
+    "water_tower": {
+      "symbolId": "osm-carto:misc:water-tower-16",
+      "description": "Water tower",
+      "file": "symbols/water-tower-16.svg",
+      "tags": {
+        "man_made": "water_tower"
+      },
+      "layer": "pois",
+      "sha256": "eb2844cb1f472ab643e112871287fc778745fb8c55aab73fb8891b1b26158653",
+      "license": "not individually checked"
+    },
+    "tower_observation": {
+      "symbolId": "osm-carto:misc:tower-observation",
+      "description": "Observation tower / Watch tower",
+      "file": "symbols/tower-observation.svg",
+      "tags": {
+        "man_made": "tower",
+        "tower:type": "observation"
+      },
+      "layer": "pois",
+      "sha256": "085d1b8997a6ae0bc800b7fda7091acd79afa5934d1930fdc45cd2e857e6f8cd",
+      "license": "not individually checked"
+    },
+    "windmill": {
+      "symbolId": "osm-carto:misc:windmill-16",
+      "description": "Windmill",
+      "file": "symbols/windmill-16.svg",
+      "tags": {
+        "man_made": "windmill"
+      },
+      "layer": "pois",
+      "sha256": "5d5cbc3e656c4aa4ad059a94fd8effe0eccfb138d371510b3480232062dd46b7",
+      "license": "not individually checked"
+    },
+    "lighthouse": {
+      "symbolId": "osm-carto:misc:lighthouse-16",
+      "description": "Lighthouse",
+      "file": "symbols/lighthouse-16.svg",
+      "tags": {
+        "man_made": "lighthouse"
+      },
+      "layer": "pois",
+      "sha256": "39ea4b8eccc05d520e699a8eec82c94cb8f79568a9985a0b13baa1fe370b5e3e",
+      "license": "not individually checked"
+    },
+    "jewish": {
+      "symbolId": "osm-carto:religion:jewish-16",
+      "description": "Jewish",
+      "file": "symbols/jewish-16.svg",
+      "tags": {
+        "amenity": "place_of_worship",
+        "religion": "jewish"
+      },
+      "layer": "pofw",
+      "sha256": "af19ea5add04f10e676bf444744952c7cab29e70f3f960456947876a797a59c9",
+      "license": "not individually checked"
+    },
+    "muslim": {
+      "symbolId": "osm-carto:religion:muslim-16",
+      "description": "Muslim",
+      "file": "symbols/muslim-16.svg",
+      "tags": {
+        "amenity": "place_of_worship",
+        "religion": "muslim"
+      },
+      "layer": "pofw",
+      "sha256": "729001d65159ae0ecc6d69820103f52f25edcebd764f258f4be1c2cf5bf7f9a4",
+      "license": "CC0-1.0"
+    },
+    "buddhist": {
+      "symbolId": "osm-carto:religion:buddhist-16",
+      "description": "Buddhist",
+      "file": "symbols/buddhist-16.svg",
+      "tags": {
+        "amenity": "place_of_worship",
+        "religion": "buddhist"
+      },
+      "layer": "pofw",
+      "sha256": "e253132dc7aede82f838f3882a28662abce770867fac41fd1a740ebac1fed10b",
+      "license": "not individually checked"
+    },
+    "hindu": {
+      "symbolId": "osm-carto:religion:hinduist-16",
+      "description": "Hindu",
+      "file": "symbols/hinduist-16.svg",
+      "tags": {
+        "amenity": "place_of_worship",
+        "religion": "hindu"
+      },
+      "layer": "pofw",
+      "sha256": "3c5eb234fe4586c026b06a53cdb7cef9f17d5287f78749e8b47b354c3fa56f06",
+      "license": "not individually checked"
+    },
+    "taoist": {
+      "symbolId": "osm-carto:religion:taoist-16",
+      "description": "Taoist",
+      "file": "symbols/taoist-16.svg",
+      "tags": {
+        "amenity": "place_of_worship",
+        "religion": "taoist"
+      },
+      "layer": "pofw",
+      "sha256": "bd40110f212657bebee612d8a6878414c2b8d007d02149b85c39f3ebca04f9ae",
+      "license": "not individually checked"
+    },
+    "sikh": {
+      "symbolId": "osm-carto:religion:sikhist-16",
+      "description": "Sikh",
+      "file": "symbols/sikhist-16.svg",
+      "tags": {
+        "amenity": "place_of_worship",
+        "religion": "sikh"
+      },
+      "layer": "pofw",
+      "sha256": "44ead5ddce2853a4f2399f0c911cd50347bf5e026a5ff1b4862df40f066871e7",
+      "license": "not individually checked"
+    },
+    "spring": {
+      "symbolId": "osm-carto:nature:spring-14",
+      "description": "Spring",
+      "file": "symbols/spring-14.svg",
+      "tags": {
+        "natural": "spring"
+      },
+      "layer": "natural",
+      "sha256": "975d2c38670dfe192f8510b90bdcb7b7269f8fb91fff21f084b31743256d5790",
+      "license": "not individually checked"
+    },
+    "peak": {
+      "symbolId": "osm-carto:nature:peak-8",
+      "description": "Peak, summit, etc.",
+      "file": "symbols/peak-8.svg",
+      "tags": {
+        "natural": "peak"
+      },
+      "layer": "natural",
+      "sha256": "68cf3f17477347a6b74cb06fe2d0eb60726c95551cb4e76b36c5e8d7032084b5",
+      "license": "not individually checked"
+    },
+    "volcano": {
+      "symbolId": "osm-carto:nature:volcano-8",
+      "description": "Volcano",
+      "file": "symbols/volcano-8.svg",
+      "tags": {
+        "natural": "volcano"
+      },
+      "layer": "natural",
+      "sha256": "cfad67eb6cb55af8b2df99538212fcaebbeb898c380451fc5c826f69732356fb",
+      "license": "not individually checked"
+    },
+    "tree": {
+      "symbolId": "osm-carto:nature:tree-16",
+      "description": "Tree",
+      "file": "symbols/tree-16.svg",
+      "tags": {
+        "natural": "tree"
+      },
+      "layer": "natural",
+      "sha256": "913ed6056d509b456b706617cfde816666a9d5893e2a7fc5790c23a65514514a",
+      "license": "not individually checked"
+    },
+    "cave_entrance": {
+      "symbolId": "osm-carto:nature:cave-14",
+      "description": "Cave entrance",
+      "file": "symbols/cave-14.svg",
+      "tags": {
+        "natural": "cave_entrance"
+      },
+      "layer": "natural",
+      "sha256": "f5a5123ef006300b5ce5ccdfbdc0ddaba0605514635f1a308ce4924ee3d8236f",
+      "license": "not individually checked"
+    },
+    "traffic_signals": {
+      "symbolId": "osm-carto:roadstuff:traffic-light-16",
+      "description": "Traffic lights",
+      "file": "symbols/traffic-light-16.svg",
+      "tags": {
+        "highway": "traffic_signals"
+      },
+      "layer": "traffic",
+      "sha256": "c6bd234d25a2c3ffdd56a29baebac8cfb2f5de39ae5dee7d278576b5f37feac7",
+      "license": "not individually checked"
+    },
+    "mini_roundabout": {
+      "symbolId": "osm-carto:roadstuff:highway-mini-roundabout",
+      "description": "Mini roundabout",
+      "file": "symbols/highway-mini-roundabout.svg",
+      "tags": {
+        "highway": "mini_roundabout"
+      },
+      "layer": "traffic",
+      "sha256": "ef1169ebf73486d6b6a9f449042c5f37204884fd9142d2356f8042ad339bfa99",
+      "license": "not individually checked"
+    },
+    "barrier_gate": {
+      "symbolId": "osm-carto:roadstuff:barrier-gate",
+      "description": "Gate",
+      "file": "symbols/barrier-gate.svg",
+      "tags": {
+        "barrier": "gate"
+      },
+      "layer": "traffic",
+      "sha256": "7061074d32d91ebd970a4718ec4917c1a02aa408f8d315c29fa26ee909a61885",
+      "license": "not individually checked"
+    },
+    "barrier_bollard": {
+      "symbolId": "osm-carto:roadstuff:barrier",
+      "description": "Barriers (bollard / large block / turnstile / log)",
+      "file": "symbols/barrier.svg",
+      "tags": {
+        "barrier": "bollard"
+      },
+      "layer": "traffic",
+      "sha256": "5c69cce4ec7155b2bc565ce20941143f17ae42d311194abd3db258cd5e6320c4",
+      "license": "not individually checked"
+    },
+    "barrier_lift_gate": {
+      "symbolId": "osm-carto:roadstuff:liftgate-7",
+      "description": "Boom barrier",
+      "file": "symbols/liftgate-7.svg",
+      "tags": {
+        "barrier": "lift_gate"
+      },
+      "layer": "traffic",
+      "sha256": "1faffaf6552a8cee390a29e41e32c2e0c2cbca6ebcd4c463cf8ae5542bbe847d",
+      "license": "not individually checked"
+    },
+    "barrier_cycle": {
+      "symbolId": "osm-carto:roadstuff:cycle-barrier-14",
+      "description": "Barriers to bicycle traffic",
+      "file": "symbols/cycle-barrier-14.svg",
+      "tags": {
+        "barrier": "cycle_barrier"
+      },
+      "layer": "traffic",
+      "sha256": "809667e66c0569c355711850b1becf63289daeb669b08af65f333ecd54c74113",
+      "license": "not individually checked"
+    },
+    "barrier_toll": {
+      "symbolId": "osm-carto:roadstuff:toll-booth",
+      "description": "Tollbooth",
+      "file": "symbols/toll-booth.svg",
+      "tags": {
+        "barrier": "toll_booth"
+      },
+      "layer": "traffic",
+      "sha256": "69b80ee60f17287ae19a335bf3b40fde7e765ed1af70c304d224f1f07f21092a",
+      "license": "not individually checked"
+    },
+    "barrier_block": {
+      "symbolId": "osm-carto:roadstuff:barrier",
+      "description": "Barriers (bollard / large block / turnstile / log)",
+      "file": "symbols/barrier.svg",
+      "tags": {
+        "barrier": "block"
+      },
+      "layer": "traffic",
+      "sha256": "5c69cce4ec7155b2bc565ce20941143f17ae42d311194abd3db258cd5e6320c4",
+      "license": "not individually checked"
+    },
+    "barrier_kissing_gate": {
+      "symbolId": "osm-carto:roadstuff:kissing-gate-14",
+      "description": "A gate which allows people to cross, but not livestock.",
+      "file": "symbols/kissing-gate-14.svg",
+      "tags": {
+        "barrier": "kissing_gate"
+      },
+      "layer": "traffic",
+      "sha256": "5ee111ec9482d99c244f1f402895f79c0849f927f8893926d8561d719868db91",
+      "license": "not individually checked"
+    },
+    "barrier_cattle_grid": {
+      "symbolId": "osm-carto:roadstuff:barrier-cattle-grid-14",
+      "description": "Cattle grid",
+      "file": "symbols/barrier-cattle-grid-14.svg",
+      "tags": {
+        "barrier": "cattle_grid"
+      },
+      "layer": "traffic",
+      "sha256": "2efa43f05553e44153b2b0215dc6161be3da48ef1322364e995a7105657138d3",
+      "license": "not individually checked"
+    },
+    "fuel": {
+      "symbolId": "osm-carto:transportation:fuel-16",
+      "description": "Gas station or petrol station or similar",
+      "file": "symbols/fuel-16.svg",
+      "tags": {
+        "amenity": "fuel"
+      },
+      "layer": "traffic",
+      "sha256": "bc6a61e5d850a114a58c7f009105d859e508da4c9f9592a3eb871c9e75fcbce0",
+      "license": "not individually checked"
+    },
+    "parking_site": {
+      "symbolId": "osm-carto:transportation:parking-16",
+      "description": "Car parking",
+      "file": "symbols/parking-16.svg",
+      "tags": {
+        "amenity": "parking",
+        "parking": "site"
+      },
+      "layer": "traffic",
+      "sha256": "256da2314d9e64a1c1f5b9319af2edec0a803dd3135b0109a57af8d4ed412a43",
+      "license": "not individually checked"
+    },
+    "parking_multistorey": {
+      "symbolId": "osm-carto:transportation:parking-16",
+      "description": "Car parking",
+      "file": "symbols/parking-16.svg",
+      "tags": {
+        "amenity": "parking",
+        "parking": "multi-storey"
+      },
+      "layer": "traffic",
+      "sha256": "256da2314d9e64a1c1f5b9319af2edec0a803dd3135b0109a57af8d4ed412a43",
+      "license": "not individually checked"
+    },
+    "parking_underground": {
+      "symbolId": "osm-carto:transportation:parking-16",
+      "description": "Car parking",
+      "file": "symbols/parking-16.svg",
+      "tags": {
+        "amenity": "parking",
+        "parking": "underground"
+      },
+      "layer": "traffic",
+      "sha256": "256da2314d9e64a1c1f5b9319af2edec0a803dd3135b0109a57af8d4ed412a43",
+      "license": "not individually checked"
+    },
+    "parking_bicycle": {
+      "symbolId": "osm-carto:transportation:parking-bicycle-16",
+      "description": "Bicycle parking",
+      "file": "symbols/parking-bicycle-16.svg",
+      "tags": {
+        "amenity": "bicycle_parking"
+      },
+      "layer": "traffic",
+      "sha256": "c5b96af5394f36f7c02dce0a6cdf3232dc1fb2093a21effc67249e75b4492b92",
+      "license": "not individually checked"
+    },
+    "slipway": {
+      "symbolId": "osm-carto:transportation:transport-slipway",
+      "description": "Slipway for boats",
+      "file": "symbols/transport-slipway.svg",
+      "tags": {
+        "leisure": "slipway"
+      },
+      "layer": "traffic",
+      "sha256": "3d4f98d9d4e40eca324591580a9c2814b6150c29db8cde9c3a34cd5564570e6d",
+      "license": "not individually checked"
+    },
+    "dam": {
+      "symbolId": "osm-carto:roadstuff:dam-node",
+      "description": "Dam",
+      "file": "symbols/dam-node.svg",
+      "tags": {
+        "waterway": "dam"
+      },
+      "layer": "traffic",
+      "sha256": "a2a0807a7c5ef524f81c511a460a590b59f836bc3fe9c871f46f3bf4d8614d05",
+      "license": "not individually checked"
+    },
+    "waterfall": {
+      "symbolId": "osm-carto:nature:waterfall-14",
+      "description": "Waterfall",
+      "file": "symbols/waterfall-14.svg",
+      "tags": {
+        "waterway": "waterfall"
+      },
+      "layer": "traffic",
+      "sha256": "d1a21401e0f9ed8f0c5176aafbb1b11bd29f1ce27b19b6e5c014473ce01f9a07",
+      "license": "not individually checked"
+    },
+    "lock_gate": {
+      "symbolId": "osm-carto:roadstuff:lock-gate-node",
+      "description": "Gate of a lock",
+      "file": "symbols/lock-gate-node.svg",
+      "tags": {
+        "waterway": "lock_gate"
+      },
+      "layer": "traffic",
+      "sha256": "3881aeb8417278ac4b05ec7f8c2d8e13b2c1567171a6dad5f3b755fa50122153",
+      "license": "not individually checked"
+    },
+    "weir": {
+      "symbolId": "osm-carto:roadstuff:weir-node",
+      "description": "Weir",
+      "file": "symbols/weir-node.svg",
+      "tags": {
+        "waterway": "weir"
+      },
+      "layer": "traffic",
+      "sha256": "8324dee4ba1682a5153812ec23c44e296873f4b71adccdea697c881a390962d2",
+      "license": "not individually checked"
+    },
+    "railway_station": {
+      "symbolId": "osm-carto:transportation:rendering-railway-tram-stop-mapnik-png",
+      "description": "Railway station / Railway stop point / Tram stop point / Aerialway station",
+      "file": "symbols/rendering-railway-tram-stop-mapnik-png.png",
+      "tags": {
+        "railway": "station"
+      },
+      "layer": "transport",
+      "sha256": "895bf4420ad57ef5d41f9682711773b02818f5f002657bb89c9b8bc7fa8a4bc1",
+      "license": "not individually checked"
+    },
+    "bus_station": {
+      "symbolId": "osm-carto:transportation:amenity-bus-station",
+      "description": "Bus station",
+      "file": "symbols/amenity-bus-station.svg",
+      "tags": {
+        "amenity": "bus_station"
+      },
+      "layer": "transport",
+      "sha256": "5f5dbf3231719689b107aaeadb60c41f4207acab8377acabd982730eee0763b3",
+      "license": "not individually checked"
+    },
+    "taxi_rank": {
+      "symbolId": "osm-carto:transportation:taxi-16",
+      "description": "Taxi rank",
+      "file": "symbols/taxi-16.svg",
+      "tags": {
+        "amenity": "taxi"
+      },
+      "layer": "transport",
+      "sha256": "04e344090fcc212648832b9c9b94ca953516a2bb248d809e387de6cf1df323c3",
+      "license": "not individually checked"
+    },
+    "helipad": {
+      "symbolId": "osm-carto:transportation:helipad-16",
+      "description": "Helipad",
+      "file": "symbols/helipad-16.svg",
+      "tags": {
+        "aeroway": "helipad"
+      },
+      "layer": "transport",
+      "sha256": "1546fbd7e6d7f1ef1ad7e863a8e9a91d6b7f0db01176065c50d8e0045dce8cef",
+      "license": "not individually checked"
+    },
+    "ferry_terminal": {
+      "symbolId": "osm-carto:transportation:ferry-icon",
+      "description": "Ferry terminal",
+      "file": "symbols/ferry-icon.svg",
+      "tags": {
+        "amenity": "ferry_terminal"
+      },
+      "layer": "transport",
+      "sha256": "7736a410dacdb29b5b98bc47dc829a8414d684b5bf24727cab748b7dc7bd8eb1",
+      "license": "not individually checked"
+    },
+    "aerialway_station": {
+      "symbolId": "osm-carto:transportation:rendering-railway-tram-stop-mapnik-png",
+      "description": "Railway station / Railway stop point / Tram stop point / Aerialway station",
+      "file": "symbols/rendering-railway-tram-stop-mapnik-png.png",
+      "tags": {
+        "aerialway": "station"
+      },
+      "layer": "transport",
+      "sha256": "895bf4420ad57ef5d41f9682711773b02818f5f002657bb89c9b8bc7fa8a4bc1",
+      "license": "not individually checked"
+    },
+    "tower": {
+      "symbolId": "osm-carto:power:power-tower",
+      "description": "Big electricity pylon, carrying high voltage electricity cables",
+      "file": "symbols/power-tower.svg",
+      "tags": {
+        "power": "tower"
+      },
+      "layer": "power",
+      "sha256": "a67a33c960fe72d1413a48830de80d3ad5750c2c41f07a5d4d35e73eae955112",
+      "license": "not individually checked"
+    },
+    "pole": {
+      "symbolId": "osm-carto:power:power-pole",
+      "description": "Small electricity pole, carrying low voltage electricity cables",
+      "file": "symbols/power-pole.svg",
+      "tags": {
+        "power": "pole"
+      },
+      "layer": "power",
+      "sha256": "70db8197445789eed0bad7ba9dce201ae5decf3e4f5ea19473d3407777c5fd13",
+      "license": "not individually checked"
+    }
+  },
+  "skipped": {
+    "embassy": "complex source tags",
+    "recycling": "complex source tags",
+    "sports_centre": "not_found",
+    "swimming_pool": "complex source tags",
+    "beverages": "complex source tags",
+    "laundry": "complex source tags",
+    "vending_parking": "not_found",
+    "tourist_map": "complex source tags",
+    "tourist_board": "complex source tags",
+    "tourist_guidepost": "complex source tags",
+    "wayside_cross": "not_found",
+    "emergency_phone": "complex source tags",
+    "tower": "complex source tags",
+    "christian": "needs_review",
+    "muslim_sunni": "complex source tags",
+    "muslim_shia": "complex source tags",
+    "shintoist": "needs_review",
+    "crossing": "complex source tags",
+    "ford": "not_found",
+    "turning_circle": "needs_review",
+    "barrier_stile": "complex source tags",
+    "parking": "complex source tags",
+    "railway_halt": "complex source tags",
+    "tram_stop": "complex source tags",
+    "bus_stop": "complex source tags",
+    "airport": "complex source tags",
+    "station_wind": "complex source tags"
+  }
+}
