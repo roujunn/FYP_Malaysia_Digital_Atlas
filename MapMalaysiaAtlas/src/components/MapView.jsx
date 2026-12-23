@@ -24,6 +24,7 @@ import BasemapGallery from "@arcgis/core/widgets/BasemapGallery";
 import LocalBasemapsSource from "@arcgis/core/widgets/BasemapGallery/support/LocalBasemapsSource";
 import "@arcgis/core/assets/esri/themes/light/main.css";
 import { getFallbackView } from "../data/mapLayerConfig";
+import { fetchAtlasDetails } from "../data/atlasDetailsPopup";
 import osmSymbols from "../data/osmSymbols.json";
 import {
   GAZETTEER_SERVICE_URL,
@@ -380,6 +381,61 @@ function createThematicLayer(entry, onError) {
   });
 }
 
+// A clicked feature on a map layer, shaped like a query result so it opens in
+// the same result card (the map shows one kind of details box only).
+function cardFromLayerFeature(graphic, source) {
+  const attributes = graphic.attributes || {};
+  const layer = source;
+  const template = source?.popupTemplate;
+  const contents = Array.isArray(template?.content) ? template.content : [];
+  const fieldInfos = [...contents.flatMap((content) => (content?.type === "fields" ? content.fieldInfos || [] : [])), ...(template?.fieldInfos || [])];
+  const title = typeof template?.title === "string"
+    ? template.title.replace(/\{(\w+)\}/g, (_, field) => attributes[field] ?? "").trim()
+    : "";
+  // "Place: Banting" -> "Banting"; the layer name is shown as the type.
+  const label = title.replace(/^[^:]{1,30}:\s*/, "").replace(/:\s*$/, "") || attributes.name || attributes.NAME || "Map feature";
+  const fields = fieldInfos
+    .map((info) => [info.label || info.fieldName, attributes[info.fieldName]])
+    .filter(([fieldLabel, value]) => value !== null && value !== undefined && value !== "" && !(fieldLabel === "Name" && label.endsWith(String(value))))
+    .map(([fieldLabel, value]) => [fieldLabel, typeof value === "number" ? value.toLocaleString() : String(value)]);
+  return {
+    label,
+    type: layer?.title || "Map layer",
+    description: "Selected on the map.",
+    fields,
+    osmId: attributes.osm_id,
+    layerFeature: true,
+  };
+}
+
+// Finds the feature under a click on the visible map layers: points first
+// (a place), then lines (a road or river), then areas (a district or state).
+const GEOMETRY_RANK = { point: 0, multipoint: 0, polyline: 1, polygon: 2 };
+async function queryLayerFeature(view, mapPoint) {
+  const tolerance = Math.max(view.resolution * 8, 1);
+  const visibleAtScale = (item) => item.visible !== false && (!item.minScale || view.scale <= item.minScale) && (!item.maxScale || view.scale >= item.maxScale);
+  const sources = [];
+  for (const layer of view.map.layers.toArray().reverse()) {
+    if (!layer.visible || !layer.id?.startsWith("thematic-")) continue;
+    if (layer.sublayers) layer.sublayers.forEach((sublayer) => { if (visibleAtScale(sublayer) && sublayer.popupTemplate) sources.push(sublayer); });
+    else if (layer.popupTemplate && visibleAtScale(layer)) sources.push(layer);
+  }
+  const results = await Promise.all(sources.map(async (source) => {
+    try {
+      const query = source.createQuery();
+      Object.assign(query, { geometry: mapPoint, distance: tolerance, units: "meters", spatialRelationship: "intersects", outFields: ["*"], returnGeometry: false });
+      const { features } = await source.queryFeatures(query);
+      const graphic = features?.[0];
+      if (!graphic) return null;
+      const geometryType = source.geometryType || (source.sourceJSON?.geometryType || "").replace("esriGeometry", "").toLowerCase();
+      return { graphic, source, rank: GEOMETRY_RANK[geometryType] ?? 3 };
+    } catch {
+      return null;
+    }
+  }));
+  return results.filter(Boolean).sort((a, b) => a.rank - b.rank)[0] || null;
+}
+
 // UC-23 alternative flow: many results are grouped into clusters that show
 // how many results they hold. Clicking a cluster zooms into it; individual
 // results stay clickable. Clustering stops once zoomed in past 1:20,000.
@@ -487,7 +543,13 @@ function MapView({
       center: [fallback.center[1], fallback.center[0]],
       zoom: fallback.zoom,
       constraints: { snapToZoom: false, minZoom: 4, rotationEnabled: false },
-      popup: { dockEnabled: false, defaultPopupTemplateEnabled: false },
+      // The details box always opens in the same place (bottom right) instead of
+      // jumping above or below the clicked feature.
+      popup: {
+        dockEnabled: true,
+        dockOptions: { buttonEnabled: false, breakpoint: false, position: "bottom-right" },
+        defaultPopupTemplateEnabled: false,
+      },
       ui: { components: ["zoom", "attribution"] },
     });
 
@@ -525,6 +587,9 @@ function MapView({
       },
     );
 
+    // The map shows one details box only (the result card): stop the
+    // built-in popup from opening; its data is shown in the card instead.
+    const popupBlockHandle = view.on("click", (event) => event.stopPropagation());
     const clickHandle = view.on("immediate-click", async (event) => {
       const response = await view.hitTest(event, { include: [markersLayer, clusterLayer] });
       const cluster = response.results.find((result) => result.graphic?.isAggregate);
@@ -534,8 +599,27 @@ function MapView({
       }
       const hit = response.results.find((result) => result.graphic?.attributes?.markerIndex !== undefined);
       const marker = hit ? markersRef.current[hit.graphic.attributes.markerIndex] : null;
+      if (marker) {
+        callbacksRef.current.onMarkerClick?.(marker);
+        return;
+      }
+      // Not a query result: show the clicked layer feature in the same card.
       // Clicking empty map space clears the selected result (UC-24).
-      callbacksRef.current.onMarkerClick?.(marker || null);
+      let card = null;
+      try {
+        const hitFeature = await queryLayerFeature(view, event.mapPoint);
+        if (hitFeature) {
+          card = cardFromLayerFeature(hitFeature.graphic, hitFeature.source);
+          card.details = await fetchAtlasDetails(card.osmId).catch(() => null);
+          for (const [field, fieldLabel] of [["district", "District"], ["state", "State"]]) {
+            const value = card.details?.[field];
+            if (value && !card.fields.some(([existing]) => existing === fieldLabel)) card.fields.push([fieldLabel, value]);
+          }
+        }
+      } catch {
+        card = null;
+      }
+      callbacksRef.current.onMarkerClick?.(card);
     });
 
     viewRef.current = view;
@@ -553,6 +637,7 @@ function MapView({
       scaleHandle.remove();
       basemapHandle.remove();
       clickHandle.remove();
+      popupBlockHandle.remove();
       thematicLayers.clear();
       view.destroy();
       viewRef.current = null;

@@ -502,11 +502,13 @@ export const Scenarios = {
   },
 };
 
-// Starter questions, one for each kind of user the atlas is designed for.
+// Starter questions, one for each map type, so a new user sees the range of
+// questions the atlas answers. Each was checked to open its map type.
 export const popularQueries = [
-  { user: "Tourist", question: "Which hotels in Kuala Lumpur are near LRT stations?" },
-  { user: "Tourist", question: "How can I travel to Langkawi?" },
-  { user: "Traveller", question: "Compare Grand Hyatt and Mandarin Oriental Kuala Lumpur" },
-  { user: "Planner", question: "Which districts in Selangor have the fewest hospitals?" },
-  { user: "Student", question: "Which districts does Sungai Pahang flow through?" },
+  { map: "Administrative", question: "Tell me about Langkawi" },
+  { map: "Political", question: "Show government buildings in Putrajaya" },
+  { map: "Transportation", question: "How can I travel to Langkawi?" },
+  { map: "Physical", question: "Which districts does Sungai Pahang flow through?" },
+  { map: "Tourism", question: "Which hotels in Kuala Lumpur are near LRT stations?" },
+  { map: "Socio-Economic", question: "Which districts in Selangor have the fewest hospitals?" },
 ];

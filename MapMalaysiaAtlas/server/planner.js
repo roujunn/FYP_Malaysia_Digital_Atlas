@@ -428,6 +428,11 @@ function composeAnswer({ goal, place, hierarchy, sections, accessibilitySummary,
   for (const section of sections) {
     const { kind, items, total, exceeded } = section;
     const count = total ?? items.length;
+    // Perlis: the only district-level area is the state itself, unnamed.
+    if (!items.length && kind.pluralOnly && section.unnamedAreas) {
+      sentences.push(`${where} is not divided into separate ${kind.plural}: the map has one ${kind.singular}-level area there and no separately named ${kind.plural}.`);
+      continue;
+    }
     if (!items.length) {
       sentences.push(`I could not find any mapped ${kind.plural} ${goal.intent === "near_place" ? `within ${formatDistance(section.radius)} of ${where}` : `in ${where}`} in the AFED OpenStreetMap data.`);
       continue;
@@ -451,7 +456,7 @@ function composeAnswer({ goal, place, hierarchy, sections, accessibilitySummary,
       const { passing, checked, radius, mode } = accessibilitySummary;
       const modeText = mode === "rail" ? "a rail/LRT/MRT/monorail station" : "a bus stop or station";
       sentences.push(passing.length
-        ? `${passing.length} of ${checked} ${kind.plural} in ${where} are within ${formatDistance(radius)} (straight-line) of ${modeText}. Best connected: ${passing.slice(0, 4).map((item) => `${item.name} (${formatDistance(item.nearest.distanceM)} to ${item.nearest.name})`).join(", ")}.`
+        ? `${passing.length} of ${checked} ${kind.plural} in ${where} are within ${formatDistance(radius)} (straight-line) of ${modeText}.\nClosest to a station:\n${passing.slice(0, 4).map((item) => `• ${item.name}: ${formatDistance(item.nearest.distanceM)} from ${item.nearest.name}`).join("\n")}`
         : `None of the ${checked} ${kind.plural} found in ${where} are within ${formatDistance(radius)} of ${modeText}.`);
       continue;
     }
@@ -478,7 +483,8 @@ function composeAnswer({ goal, place, hierarchy, sections, accessibilitySummary,
 
   if (place?.approximateBoundary) sentences.push(`Note: the service has no official ${place.name} boundary, so an approximate state envelope was used.`);
   if (adaptations.length) sentences.push(adaptations.join(" "));
-  return sentences.join(" ");
+  // A sentence that ends in a bullet list starts the next one on a new line.
+  return sentences.reduce((text, sentence) => (text ? `${text}${text.includes("\n") ? "\n" : " "}${sentence}` : sentence), "");
 }
 
 // ---------------------------------------------------------------------------
@@ -612,7 +618,11 @@ export async function runAtlasPlanner(message, deps = {}) {
     }
 
     items = sortItems(items, goal, kind, place?.point);
-    sections.push({ kind, items, total: result.total, exceeded: result.exceeded, radius: goal.reference ? result.referenceRadius : radius });
+    // Districts and mukims: the raw count is polygon pieces (one district can be
+    // several parts, plus unnamed slivers), so count the named areas instead.
+    const unnamedAreas = kind.pluralOnly && !items.length ? result.rawCount || 0 : 0;
+    const total = kind.pluralOnly ? items.length || (unnamedAreas ? 1 : 0) : result.total;
+    sections.push({ kind, items, total, unnamedAreas, exceeded: result.exceeded, radius: goal.reference ? result.referenceRadius : radius });
   }
 
   // Step: knowledge graph query (Neo4j or CSV knowledge graph exports)
@@ -1067,14 +1077,22 @@ async function runConnection(message, goal, trace, deps) {
       return { value, detail: `${value.name} → ${value.level}${value.rings ? " with boundary polygon" : ""} (${value.source}).` };
     });
     if (!resolved) return { failed: "place_not_found", goal, workflow: trace.operations };
+    places.push(resolved);
+  }
+  const [a, b] = places;
+
+  // "How do I get from A to B?" without asking for roads or railways is a trip
+  // question: answer with the stations (and airports) at both ends.
+  const trip = isTripQuestion(message) ? await planTrip(trace, a, b) : null;
+  if (trip && trip.distanceM <= TRIP_LOCAL_M) return tripReply(message, goal, trace, deps, a, b, trip);
+
+  for (const resolved of places) {
     if (!resolved.rings) {
       resolved.rings = circleRings(resolved.point, resolved.fallbackRadius || 5000);
       resolved.approximateBoundary = true;
       adaptations.push(`${resolved.name} has no boundary polygon, so a ${formatDistance(resolved.fallbackRadius || 5000)} circle around it was used.`);
     }
-    places.push(resolved);
   }
-  const [a, b] = places;
 
   const border = await trace.run("shared-border", "spatial_query", "Find shared boundary", () => {
     const value = sharedBorderPaths(a.rings, b.rings);
@@ -1191,7 +1209,11 @@ async function runConnection(message, goal, trace, deps) {
   } else {
     summary = `${a.name} and ${b.name} do not share a boundary. ${items.length} named ${plural(items.length)} ${verb(items.length)} both boundaries: ${list(items)}.`;
   }
-  const answer = [summary, `This is based on where the mapped ${kind.plural} cross area boundaries, not a travel route.`, ...adaptations].join(" ");
+  const answer = trip
+    ? [`${a.name} and ${b.name} are about ${formatDistance(trip.distanceM)} apart (straight-line).`, ...trip.lines, `• By road: ${summary}`,
+      "This lists the transport links in the map data; it is not a timetable or a route planner.", ...adaptations].join("\n")
+    : [summary, `This is based on where the mapped ${kind.plural} cross area boundaries, not a travel route.`, ...adaptations].join(" ");
+  if (trip) markers.unshift(...trip.markers.filter((marker) => !markers.some((other) => other.label === marker.label)));
 
   return finishReply({
     message,
@@ -1456,6 +1478,123 @@ async function airportsFor(place, insideItems) {
   return { list, outside: true };
 }
 
+// ---------------------------------------------------------------------------
+// Trip between two places ("How do I get from KL Sentral to Pavilion?").
+// Up to 100 km: nearest rail station at each end (where to board and alight),
+// or walking when the places are close. Further: airports and main stations at
+// each end, then the road analysis. Straight-line distances, not a route planner.
+// ---------------------------------------------------------------------------
+const TRIP_LOCAL_M = 100000;
+const TRIP_WALK_M = 1500;
+const TRIP_WORDS = /\b(travel\w*|get|go|going|reach|route|way|commute|journey)\b/i;
+const NETWORK_WORDS = /\b(roads?|highways?|expressways?|lebuhraya|motorways?|railways?|rail lines?|train lines?|connect\w*|link\w*|join\w*)\b/i;
+const HILL_RAILWAY = /\b(bukit bendera|funicular|upper|middle|lower|viaduct|claremont|tunnel)\b/i;
+export const isTripQuestion = (message) => TRIP_WORDS.test(message) && !NETWORK_WORDS.test(message);
+
+async function tripHubs(place, wantAir) {
+  const K = FEATURE_KIND_INDEX;
+  const isArea = Boolean(place.rings);
+  const rings = isArea ? place.rings : circleRings(place.point, TRIP_WALK_M);
+  const area = { type: "polygon", rings };
+  const [rail, air] = await Promise.all([
+    fetchKindFeatures(K.rail_station, area, { areaRings: rings }).catch(() => ({ items: [] })),
+    wantAir && isArea ? fetchKindFeatures(K.airport, area, { areaRings: rings }).catch(() => ({ items: [] })) : { items: [] },
+  ]);
+  // For an area, skip funicular and hill-railway stops (Penang Hill) and halts;
+  // prefer a Sentral/Central interchange, else the station nearest the area's centre.
+  const mainLine = rail.items.filter((item) => item.fclass !== "railway_halt" && !HILL_RAILWAY.test(item.name));
+  const station = isArea
+    ? [...(mainLine.length ? mainLine : rail.items)]
+      .map((item) => ({ ...item, score: /\b(sentral|central)\b/i.test(item.name) ? 0 : 1, distanceM: haversineMeters(item.point, place.point) }))
+      .sort((x, y) => x.score - y.score || x.distanceM - y.distanceM)[0]
+    : rail.items.map((item) => ({ ...item, distanceM: haversineMeters(item.point, place.point) })).sort((x, y) => x.distanceM - y.distanceM)[0];
+  const airport = wantAir ? (await airportsFor(place, air.items)).list[0] : null;
+  return { station: station || null, airport: airport || null, isArea };
+}
+
+async function planTrip(trace, a, b) {
+  return trace.run("plan-trip", "spatial_query", "Find stations and airports at both ends", async () => {
+    const distanceM = haversineMeters(a.point, b.point);
+    const local = distanceM <= TRIP_LOCAL_M;
+    const [from, to] = await Promise.all([tripHubs(a, !local), tripHubs(b, !local)]);
+    // "KL Sentral" station needs no "90 m from KL Sentral".
+    const sameName = (station, place) => stationBase(station.name).toLowerCase().includes(place.name.toLowerCase()) || place.name.toLowerCase().includes(stationBase(station.name).toLowerCase());
+    const near = (hub, place) => (hub.station ? `${hub.station.name}${hub.isArea || sameName(hub.station, place) ? "" : ` (${formatDistance(hub.station.distanceM)} from ${place.name})`}` : "");
+    const lines = [];
+    if (distanceM <= TRIP_WALK_M) {
+      lines.push(`• On foot: the two places are close enough to walk.`);
+    } else if (local) {
+      if (from.station && to.station && stationBase(from.station.name) !== stationBase(to.station.name)) {
+        lines.push(`• By train: board at ${near(from, a)} and get off at ${near(to, b)}.`);
+      } else if (from.station && to.station) {
+        lines.push(`• By train: ${stationBase(from.station.name)} is the nearest station to both places.`);
+      }
+      if (!from.station) lines.push(`• There is no rail station within ${formatDistance(TRIP_WALK_M)} of ${a.name}.`);
+      if (!to.station) lines.push(`• There is no rail station within ${formatDistance(TRIP_WALK_M)} of ${b.name}.`);
+    } else {
+      if (from.airport && to.airport && from.airport.name !== to.airport.name) lines.push(`• By air: fly from ${from.airport.name} to ${to.airport.name}.`);
+      if (from.station && to.station) lines.push(`• By train: from ${stationBase(from.station.name)} to ${stationBase(to.station.name)}.`);
+    }
+    const markerFor = (item, type, description) => ({
+      label: item.name, type, fclass: item.fclass || undefined, latitude: item.point[1], longitude: item.point[0], hasCoordinates: true, description, source: "AFED OSM",
+    });
+    const placeMarker = (place, role) => ({ label: place.name, type: role, latitude: place.point[1], longitude: place.point[0], hasCoordinates: true, description: `${role === "start" ? "Starting point" : "Destination"}: ${place.name}.`, source: place.source });
+    const markers = [
+      placeMarker(a, "start"),
+      placeMarker(b, "destination"),
+      ...[[from, a], [to, b]].flatMap(([hub, place]) => [
+        hub.station && markerFor(hub.station, "rail station", `Rail station${hub.isArea ? ` in ${place.name}` : ` ${formatDistance(hub.station.distanceM)} from ${place.name}`}.`),
+        hub.airport && markerFor(hub.airport, "airport", `Airport for ${place.name}.`),
+      ]).filter(Boolean),
+    ].filter((marker, index, list) => list.findIndex((other) => other.label === marker.label) === index);
+    const value = { distanceM, from, to, lines, markers };
+    return { value, detail: `${formatDistance(distanceM)} apart; ${a.name}: ${from.station?.name || "no station"}${from.airport ? `, ${from.airport.name}` : ""}; ${b.name}: ${to.station?.name || "no station"}${to.airport ? `, ${to.airport.name}` : ""}.` };
+  });
+}
+
+async function tripReply(message, goal, trace, deps, a, b, trip) {
+  const answer = [
+    `${a.name} and ${b.name} are about ${formatDistance(trip.distanceM)} apart (straight-line).`,
+    ...trip.lines,
+    trip.distanceM <= TRIP_WALK_M ? "" : "The map data has stations but no timetables or line changes, so check the train route in a transit app.",
+  ].filter(Boolean).join("\n");
+  const points = trip.markers.map((marker) => [marker.longitude, marker.latitude]);
+  const mapConfiguration = await trace.run("configure-map", "map_control", "Generate map configuration", () => {
+    const config = {
+      mapType: "transport",
+      thematicLayers: [...FEATURE_KIND_INDEX.rail_station.thematic],
+      highlightLines: [{ name: `${a.name} – ${b.name} (straight line)`, paths: [[a.point, b.point]] }],
+      extent: expandBounds(boundsOf(points), 600),
+      markerCount: trip.markers.length,
+    };
+    return { value: config, detail: `Transport map; ${trip.markers.length} marker(s) and the straight line between the two places.` };
+  });
+  const graph = [[a.name, `DISTANCE ${formatDistance(trip.distanceM)}`, b.name]];
+  for (const [hub, place] of [[trip.from, a], [trip.to, b]]) if (hub.station) graph.push([place.name, "NEAREST_STATION", hub.station.name]);
+  return finishReply({
+    message,
+    goal,
+    trace,
+    answer,
+    focus: `${a.name} – ${b.name}`,
+    title: `Travel from ${a.name} to ${b.name}`,
+    mapType: "transport",
+    markers: trip.markers,
+    related: trip.markers.map((marker) => ({ name: marker.label, type: marker.type, note: marker.description })),
+    graph,
+    mapConfiguration,
+    spatialAnalysis: {
+      queryType: "Trip between two places (nearest stations)",
+      center: `${a.name} – ${b.name}`,
+      rule: `Nearest rail station within ${formatDistance(TRIP_WALK_M)} of each place; straight-line distance`,
+      resultCount: trip.markers.length,
+      explanation: "Both places were resolved on the AFED OSM and Gazetteer services; the nearest rail station to each was found on the AFED OSM rail layer and distances were measured in a straight line.",
+      results: trip.markers.map((marker) => ({ name: marker.label, type: marker.type, note: marker.description, source: "AFED OSM" })),
+    },
+    dataSources: ["AFED OSM MapServer"],
+  });
+}
+
 async function runTravelGuide(message, goal, trace, deps) {
   const K = FEATURE_KIND_INDEX;
   const mode = travelModeOf(message);
@@ -1566,9 +1705,13 @@ async function runTravelGuide(message, goal, trace, deps) {
     ? `Tip: ${terminals[0].nearest.name} station is ${formatDistance(terminals[0].nearest.distanceM)} from ${terminals[0].name}, so you can arrive by train and continue by ferry.`
     : "";
   // A state or city is too big to give one route: ask where the trip starts and where it ends.
-  const askOrigin = !around && !isPoint && ["state", "district", "local_area"].includes(dest.level)
-    ? `To give a more specific answer, tell me where you are starting from and where in ${dest.name} you want to go, for example: "How do I get from Penang to ${dest.name}?" or "How do I get to KLCC?".`
-    : "";
+  const askOrigin = around
+    ? ""
+    : isPoint
+      ? `Tell me where you are starting from for directions by train, for example: "How do I get from KL Sentral to ${dest.name}?".`
+      : ["state", "district", "local_area"].includes(dest.level)
+        ? `To give a more specific answer, tell me where you are starting from and where in ${dest.name} you want to go, for example: "How do I get from Penang to ${dest.name}?" or "How do I get to KLCC?".`
+        : "";
   const answer = [
     `${around ? `Getting around ${dest.name}` : isPoint ? `Ways to get to ${dest.name}` : `Ways to get to ${dest.name}`}, based on the mapped transport facilities${isPoint ? " within 1.5 km" : ""}:`,
     missingMode,

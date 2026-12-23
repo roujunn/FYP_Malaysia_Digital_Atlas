@@ -683,6 +683,16 @@ function MapWorkspace({
               {shownMarker.distance && (
                 <small>{shownMarker.distance}</small>
               )}
+              {shownMarker.fields?.length > 0 && (
+                <dl className="marker-details">
+                  {shownMarker.fields.map(([fieldLabel, value]) => (
+                    <Fragment key={fieldLabel}>
+                      <dt>{fieldLabel}</dt>
+                      <dd>{value}</dd>
+                    </Fragment>
+                  ))}
+                </dl>
+              )}
               <MarkerDetails details={shownMarker.details} />
             </div>
           )}

@@ -109,3 +109,10 @@ export const createAtlasDetailsContent = () =>
     outFields: ["osm_id"],
     creator: createDetails,
   });
+
+// The same knowledge-graph record, for the map's result card.
+export async function fetchAtlasDetails(osmId) {
+  if (!osmId) return null;
+  const result = await lookup(osmId);
+  return result.found ? { type: result.type, district: result.district, state: result.state, ...result.details } : null;
+}

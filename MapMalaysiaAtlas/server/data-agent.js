@@ -96,7 +96,8 @@ Rules:
 - If the question needs a place the user did not give (for example "near me"), ask which place they mean.
 - Distances are straight-line, not travel routes; say so when you give one. Counts cover mapped OpenStreetMap features only.
 - Write data field names as plain words ("per 100,000 people", not "per_100000_people").
-- Reply in English, 2 to 5 short sentences of plain text, no markdown. Start with the direct answer, then the main supporting figures and where they came from (map data, knowledge graph or DOSM).
+- Write for an ordinary user: do not mention internal sources or record types ("knowledge graph", "Sub-project 1", "DOSM profile entry", "CityTown") and do not say which record lacked a field; just give the answer.
+- Reply in English, 2 to 5 short sentences of plain text, no markdown. Start with the direct answer, then the main supporting figures. The app lists the data sources separately, so do not name them in the answer.
 
 Feature categories: ${FEATURE_KINDS.map((kind) => `${kind.key} (${kind.plural})`).join(", ")}.`;
 

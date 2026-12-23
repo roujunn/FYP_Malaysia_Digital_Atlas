@@ -8,6 +8,7 @@ import { createKnowledgeGraphLookup } from "./knowledge-graph.js";
 import Anthropic from "@anthropic-ai/sdk";
 import { createLlmInterpreter } from "./llm-interpreter.js";
 import { createDataAgent } from "./data-agent.js";
+import { createAnswerWriter } from "./answer-writer.js";
 import cors from "cors";
 import dotenv from "dotenv";
 import OpenAI from "openai";
@@ -1270,7 +1271,7 @@ function buildRelationshipReply(message) {
     const selectedMarkers = [exactAtlasEntity, ...graphTargets].filter(
       isMalaysiaCoordinate,
     );
-    const answer = `${requestedName} is recorded in relationships.csv as passing through ${districtNames.join(", ")}.`;
+    const answer = `${requestedName} passes through ${districtNames.join(", ")}.`;
     const relatedPlaces = graphTargets.map((entity) => ({
       name: entity.name,
       type: entity.entity_type,
@@ -3523,6 +3524,8 @@ function buildFollowUps(reply) {
     if (first) add(`Show rail stations near ${first}`);
   } else if (intent === "travel_to") {
     const ferry = markers.find((marker) => marker.type === "ferry terminal")?.label;
+    // A landmark destination: offer directions from a common starting point.
+    if (focus && reply.mapConfiguration?.highlightArea?.approximate) add(`How do I get from KL Sentral to ${focus}?`);
     if (focus) add(`Show hotels in ${focus}`);
     if (focus) add(`Show tourist attractions in ${focus}`);
     if (ferry) add(`Show restaurants near ${ferry}`);
@@ -3668,6 +3671,36 @@ const dataAgent = llmInterpreter && llmProvider === "anthropic" && process.env.U
       profileFor,
     })
   : null;
+// After the workflow has the facts, the LLM shortens the template answer and
+// suggests follow-ups that fit the question (answer-writer.js). The template
+// answer stays as the detailed answer and as the fallback.
+const answerWriter = llmInterpreter && llmProvider === "anthropic" && process.env.USE_ANSWER_WRITER !== "false"
+  ? createAnswerWriter({ client: interpreterClient, model: interpreterModel, timeoutMs: Number(process.env.ANSWER_WRITER_TIMEOUT_MS) || 6000 })
+  : null;
+
+async function polishReply(reply, message) {
+  const intent = reply.interpretation?.intent || reply.workflow?.intent || "";
+  if (!answerWriter) return;
+  // Data-agent answers are already short and written by the LLM: keep them and
+  // take only the follow-up questions.
+  const followUpsOnly = intent === "open_question";
+  const answer = reply.userFriendlyAnswer;
+  const trace = reply.mcpReadyToolTrace || (reply.mcpReadyToolTrace = []);
+  try {
+    const places = [...new Set((reply.mapMarkers || []).map((marker) => marker.label).filter((label) => label && !/^unnamed/i.test(label)))];
+    const written = await answerWriter({ question: message, answer, places, followUps: followUpsOnly ? [] : reply.followUps || [] });
+    if (!followUpsOnly) {
+      reply.detailedAnswer = answer;
+      reply.userFriendlyAnswer = written.answer;
+      reply.answer = written.answer;
+    }
+    if (written.followUps.length) reply.followUps = written.followUps;
+    trace.push({ tool: "answer_writer", status: followUpsOnly ? "follow-ups only" : "rewritten" });
+  } catch (error) {
+    trace.push({ tool: "answer_writer", status: "kept template", detail: error.message });
+  }
+}
+
 async function runDataAgent(message, toolTrace) {
   if (!dataAgent || !afedEnabled) return null;
   try {
@@ -3704,7 +3737,7 @@ async function interpretQuestion(message, extraKeywords, toolTrace) {
       return { goal: rules, source: "Rule-based interpreter" };
     }
     toolTrace.push({ tool: "query_interpreter", status: "matched" });
-    return { goal: result, source: `LLM interpreter (${interpreterModel})` };
+    return { goal: result, rules, source: `LLM interpreter (${interpreterModel})` };
   } catch (error) {
     console.warn(`LLM interpreter unavailable, using rules: ${error.message}`);
     toolTrace.push({ tool: "query_interpreter", status: "failed", detail: error.message });
@@ -4120,7 +4153,14 @@ async function runMcpReadyAtlasWorkflow(message) {
   const runPlanner = async (allowLocate) => {
     if (!afedEnabled) return null;
     try {
-      const result = await callTool("afed_dynamic_workflow_tool", { message, allowLocate, goal });
+      let result = await callTool("afed_dynamic_workflow_tool", { message, allowLocate, goal });
+      // The LLM may rewrite a place name the map does not use ("klcc" ->
+      // "Kuala Lumpur City Centre"): retry with the name as the user wrote it.
+      const fallbackPlace = interpreted.rules?.placeText;
+      if (result?.failed === "place_not_found" && fallbackPlace && fallbackPlace.toLowerCase() !== String(goal.placeText || "").toLowerCase()) {
+        Object.assign(goal, { placeText: fallbackPlace, ...(interpreted.rules.places?.length ? { places: interpreted.rules.places } : {}) });
+        result = await callTool("afed_dynamic_workflow_tool", { message, allowLocate, goal });
+      }
       if (result?.reply) {
         dataSource = "AFED ArcGIS services";
         return result.reply;
@@ -4408,6 +4448,7 @@ app.post("/api/chat", async (req, res) => {
     atlasReply.appliedCorrections = [...(correction.applied || []), ...learnedApplied];
     atlasReply.summary = `${atlasReply.summary} Source: ${dataSource}.`;
     atlasReply.followUps = buildFollowUps(atlasReply);
+    await polishReply(atlasReply, message);
     if (process.env.USE_OPENAI_CHAT !== "true") {
       const saved = appendSessionMessage(sessionId, { role: "ai", text: atlasReply.userFriendlyAnswer, result: atlasReply });
       return res.json({ reply: atlasReply, messageId: saved?.id });

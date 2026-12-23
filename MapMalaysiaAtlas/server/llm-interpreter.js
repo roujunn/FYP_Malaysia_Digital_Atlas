@@ -61,7 +61,7 @@ Intents:
 
 Rules:
 - targets and reference must come only from the category list. Use [] / null when none applies.
-- places: copy place names as written in the question, expanding common abbreviations (KL = Kuala Lumpur, JB = Johor Bahru, PJ = Petaling Jaya). Do not invent places. Proper names that start with a feature word (Sungai Pahang, Gunung Tahan, Masjid Negara) are places, not categories.
+- places: copy place names as written in the question, expanding common abbreviations (KL = Kuala Lumpur, JB = Johor Bahru, PJ = Petaling Jaya). Fix obvious misspellings, and when the user names a well-known landmark by a short form or by its area, give its full name as it appears on maps ("pavillion bukit bintang" = Pavilion Kuala Lumpur, "mid valley" = Mid Valley Megamall, "sunway pyramid" = Sunway Pyramid). Keep names that maps already use in short form (KLCC, KL Sentral, KLIA, TRX) and keep the user's wording when unsure. Do not invent places. Proper names that start with a feature word (Sungai Pahang, Gunung Tahan, Masjid Negara) are places, not categories.
 - radius_m: only when the question states a distance ("500 m" = 500, "3 km" = 3000, "walking distance" = 500).
 - clarification: only for intent unclear, otherwise null.
 

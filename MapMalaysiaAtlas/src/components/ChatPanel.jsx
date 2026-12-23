@@ -107,6 +107,12 @@ function ChatPanel({
             </div>
 
             <div className="message-bubble">{message.text}
+              {message.role === "ai" && message.result?.detailedAnswer && message.result.detailedAnswer !== message.text && (
+                <details className="answer-details">
+                  <summary>Show full details</summary>
+                  {message.result.detailedAnswer}
+                </details>
+              )}
               {message.role === "ai" && typeof message.id === "string" && <AnswerFeedback key={`${sessionId}-${message.id}`} sessionId={sessionId} messageId={message.id} />}
               {!!message.result?.appliedCorrections?.length && <small className="correction-note">Approved correction applied: {message.result.appliedCorrections.map(item => item.type === "category" ? `"${item.keyword}" = ${item.kindKey.replace(/_/g, " ")}` : `${item.alias} = ${item.canonicalName}`).join(", ")}</small>}
             </div>
@@ -126,7 +132,7 @@ function ChatPanel({
       </div>
 
       {showPromptChips && (
-        <div className="prompt-chips">
+        <div className={`prompt-chips${followUps.length ? "" : " starter-chips"}`}>
           <span className="prompt-chips-label">{followUps.length ? "Follow-up questions" : "Suggested questions"}</span>
           {followUps.length
             ? followUps.map((item) => (
@@ -134,9 +140,10 @@ function ChatPanel({
                 {item}
               </button>
             ))
-            : popularQueries.map(({ user, question }) => (
-              <button key={question} type="button" disabled={busy} onClick={() => onSearch(question)}>
-                <small className="prompt-chip-user">{user}</small> {question}
+            : popularQueries.map(({ map, question }) => (
+              <button key={question} type="button" disabled={busy} data-map={map} onClick={() => onSearch(question)}>
+                <small className="prompt-chip-user">{map}</small>
+                <span>{question}</span>
               </button>
             ))}
         </div>
@@ -150,7 +157,7 @@ function ChatPanel({
           value={query}
           onChange={(event) => setQuery(event.target.value)}
           onKeyDown={(event) => event.key === "Enter" && submit(event)}
-          placeholder="Ask about places, transport, tourism..."
+          placeholder="Try: hotels near KLCC, or how can I travel to Langkawi?"
         />
         <button type="button" disabled={busy || !query.trim()} aria-label="Send question" onClick={submit}>
           <Send size={17} />
