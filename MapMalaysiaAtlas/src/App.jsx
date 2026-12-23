@@ -30,8 +30,20 @@ function App() {
 
   // The review page is only reachable at /admin (and still needs the admin
   // token), so normal users never see the "Review feedback" button.
-  const isAdminPage = /^\/admin\/?$/.test(window.location.pathname);
-  const [showAdmin, setShowAdmin] = useState(isAdminPage);
+  const onAdminPath = () => /^\/admin\/?$/.test(window.location.pathname);
+  const [showAdmin, setShowAdmin] = useState(onAdminPath);
+  // Leaving the review page also leaves /admin, so the main atlas never shows
+  // the review button. Browser back/forward keeps the page in step with the URL.
+  const closeAdmin = () => {
+    if (onAdminPath()) window.history.pushState(null, "", "/");
+    setActiveGuideStep(-1);
+    setShowAdmin(false);
+  };
+  useEffect(() => {
+    const syncWithUrl = () => setShowAdmin(onAdminPath());
+    window.addEventListener("popstate", syncWithUrl);
+    return () => window.removeEventListener("popstate", syncWithUrl);
+  }, []);
   const [sessionId, setSessionId] = useState("");
   const [sessions, setSessions] = useState([]);
   const [busy, setBusy] = useState(true);
@@ -284,7 +296,7 @@ function App() {
           </div>
         </div>
         <div className="top-actions">
-          {isAdminPage && <button type="button" className="top-theme-button" onClick={() => { setActiveGuideStep(-1); setShowAdmin(value => !value); }}>{showAdmin ? "Back to atlas" : "Review feedback"}</button>}
+          {showAdmin && <button type="button" className="top-theme-button" onClick={closeAdmin}>Back to atlas</button>}
           <button
             aria-label="Show notifications"
             aria-expanded={showNotificationPanel}
@@ -308,7 +320,7 @@ function App() {
           </button>
         </div>
       </header>
-      {showAdmin && <CorrectionAdmin onClose={() => setShowAdmin(false)} />}
+      {showAdmin && <CorrectionAdmin onClose={closeAdmin} />}
       <main className="atlas-layout" style={showAdmin ? { display: "none" } : undefined}>
         <ChatPanel
           messages={messages}

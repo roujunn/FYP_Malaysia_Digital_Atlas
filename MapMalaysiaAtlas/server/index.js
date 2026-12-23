@@ -7,6 +7,7 @@ import { createPlannerCinematic, interpretGoal, isAfedError, runAtlasPlanner } f
 import { createKnowledgeGraphLookup } from "./knowledge-graph.js";
 import Anthropic from "@anthropic-ai/sdk";
 import { createLlmInterpreter } from "./llm-interpreter.js";
+import { createDataAgent } from "./data-agent.js";
 import cors from "cors";
 import dotenv from "dotenv";
 import OpenAI from "openai";
@@ -3656,6 +3657,30 @@ const llmInterpreter = process.env.USE_LLM_INTERPRETER === "false"
   : createLlmInterpreter({ client: interpreterClient, provider: llmProvider, model: interpreterModel, timeoutMs: Number(process.env.LLM_INTERPRETER_TIMEOUT_MS) || 8000 });
 console.log(llmInterpreter ? `Query interpreter: ${llmProvider} ${interpreterModel}, rules as fallback` : "Query interpreter: rules only (no LLM key)");
 
+// Open questions that no template workflow covers: the LLM picks data tools
+// and answers from their results only (data-agent.js). Anthropic provider only.
+const dataAgent = llmInterpreter && llmProvider === "anthropic" && process.env.USE_DATA_AGENT !== "false"
+  ? createDataAgent({
+      client: interpreterClient,
+      model: interpreterModel,
+      runPlanner: (message, goal) => atlasToolRegistry.find((tool) => tool.name === "afed_dynamic_workflow_tool").execute({ message, goal, goalSource: "LLM data agent" }),
+      findEntity: (name) => knowledgeGraphLookup.findEntity(name),
+      profileFor,
+    })
+  : null;
+async function runDataAgent(message, toolTrace) {
+  if (!dataAgent || !afedEnabled) return null;
+  try {
+    const reply = await dataAgent(message);
+    toolTrace.push({ tool: "data_agent", status: reply ? "matched" : "skipped" });
+    return reply;
+  } catch (error) {
+    console.warn(`Data agent failed: ${error.message}`);
+    toolTrace.push({ tool: "data_agent", status: "failed", detail: error.message });
+    return null;
+  }
+}
+
 const NOT_GEOGRAPHIC_REPLY = "I can only answer questions about Malaysian geography. Try asking about places and features, for example: hospitals in Kuantan, hotels near KLCC, or rivers in Pahang.";
 
 // FR5-04 / FR7-01: LLM semantic parsing first, rule-based interpreter as fallback.
@@ -3813,6 +3838,10 @@ async function callAtlasTool(name, input) {
 
 // Mukims (sub-districts). The national export has few Mukim rows, so the
 // scraped Johor and Selangor administrative division lists are merged in.
+// "Which districts does Sungai Pahang flow through?", "Which state is Ipoh in?".
+const RELATIONSHIP_QUESTION = /\b(flows?|flowing|pass(?:es)? through|runs? through|belongs?|tributar\w*|borders?|which (?:state|district|mukim)|what (?:state|district)|located in|part of)\b/i;
+// "Tell me about Penang", "population of Kedah": answered by the profile tool.
+const PROFILE_QUESTION = /\b(tell me about|about|profile|overview|describe|population|people live|how big|area of|size of)\b/i;
 const MUKIM_QUESTION = /\b(mukims?|sub-?districts?|daerah kecil)\b/i;
 function mukimRecords() {
   return atlasData.entities.filter((entity) => entity.entity_type === "Mukim" && entity.district);
@@ -4039,9 +4068,30 @@ async function runMcpReadyAtlasWorkflow(message) {
     // district/state profile still answers it.
     const profile = interpreted.notGeographic ? null : await callTool("profile_lookup_tool", { message }).catch(() => null);
     if (profile) return { atlasReply: profile, dataSource: "Malaysia Digital Atlas exports", toolTrace };
+    // No template fits: let the data agent try before asking the user to rephrase.
+    const agentReply = interpreted.notGeographic ? null : await runDataAgent(message, toolTrace);
+    if (agentReply) return { atlasReply: agentReply, dataSource: "AFED ArcGIS services (LLM data agent)", toolTrace };
     return { clarification: interpreted.clarification, toolTrace };
   }
   const goal = interpreted.goal;
+  if (goal.intent === "open_question") {
+    // Template answers first: DOSM indicators, mukims, river/district
+    // relationships and place profiles keep their tested workflows. Only a
+    // question none of them answers goes to the data agent.
+    const specialised =
+      (AREA_INDICATORS.some((item) => item.pattern.test(message)) && await callTool("area_indicator_tool", { message })) ||
+      (MUKIM_QUESTION.test(message) && await callTool("mukim_lookup_tool", { message })) ||
+      (RELATIONSHIP_QUESTION.test(message) && await callTool("relationship_lookup_tool", { message })) ||
+      (PROFILE_QUESTION.test(message) && await callTool("profile_lookup_tool", { message }));
+    if (specialised) return { atlasReply: specialised, dataSource: "Malaysia Digital Atlas exports", toolTrace };
+    const agentReply = await runDataAgent(message, toolTrace);
+    if (agentReply) return { atlasReply: agentReply, dataSource: "AFED ArcGIS services (LLM data agent)", toolTrace };
+    // The agent could not answer: continue with the rule-based reading.
+    Object.assign(goal, interpretGoal(message, { extraKeywords: corrections.learnedKeywords() }));
+    if (!goal.targets.length && !goal.placeText && !goal.places?.length) {
+      return { clarification: "I could not answer that from the atlas data. Try asking about places and features, for example: hotels near KLCC, or which districts in Selangor have the fewest hospitals.", toolTrace };
+    }
+  }
   // "hotels in Singapore": say it is outside the atlas rather than silently
   // searching the whole of Malaysia instead.
   const foreignPlace = [goal.placeText, ...(goal.places || [])].find(isNonMalaysianPlaceName);
@@ -4397,6 +4447,18 @@ Return JSON only:
     res.status(500).json({ error: "The query could not be completed. Please try again." });
   }
 });
+
+// Production: serve the built frontend (npm run build -> ../dist) from the same
+// server, so one address hosts both the atlas and /api. Any other page path
+// (for example /admin) gets index.html and is handled by the React app.
+const distDir = path.resolve(__dirname, "..", "dist");
+if (fs.existsSync(path.join(distDir, "index.html"))) {
+  app.use(express.static(distDir));
+  app.use((req, res, next) => {
+    if (req.method !== "GET" || req.path.startsWith("/api")) return next();
+    res.sendFile(path.join(distDir, "index.html"));
+  });
+}
 
 // Last-resort error handler: malformed JSON bodies and unexpected errors get a
 // short JSON message instead of Express's HTML page with a stack trace.

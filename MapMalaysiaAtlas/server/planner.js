@@ -76,7 +76,8 @@ function findKindMatches(text, extraKeywords = []) {
 }
 
 const PLACE_PREPOSITIONS =
-  /\b(in|inside|within|at|near|nearby|around|close to|next to|of|from|to|across|throughout|for|di|dekat|berhampiran|sekitar)\s+(.+?)(?=$|[?!.,;:]|\s+(?:that|which|with|within|and|near|for|by|using|via|having|have|has|where|in|along|on)\b)/gi;
+  /\b(in|inside|within|at|near|nearby|around|close to|next to|of|from|to|across|throughout|for|di|dekat|berhampiran|sekitar)\s+(.+?)(?=$|[?!.,;:]|\s+(?:that|which|with|within|and|near|for|by|using|via|having|have|has|where|in|along|on|is|are|was|were)\b)/gi;
+const PRICE_WORDS = /\b(cheap\w*|affordable|budget|inexpensive|expensive|pric\w*|cost\w*|per night)\b/i;
 const NON_PLACE = /^(?:me|here|my area|my location|walking distance|the map|malaysian)$/i;
 
 function extractPlacePhrase(text, kindMatches) {
@@ -294,7 +295,7 @@ export function interpretGoal(message, options = {}) {
 // ---------------------------------------------------------------------------
 // Workflow trace helpers
 // ---------------------------------------------------------------------------
-function createTrace() {
+export function createTrace() {
   const operations = [];
   return {
     operations,
@@ -491,6 +492,9 @@ export async function runAtlasPlanner(message, deps = {}) {
 
   const trace = createTrace();
   const adaptations = [];
+  if (PRICE_WORDS.test(message) && goal.targets.some((kind) => kind.mapType === "tourism")) {
+    adaptations.push("The map data has no prices, so I cannot rank by cost; review ratings and star class are shown instead where available.");
+  }
 
   await trace.run("interpret-goal", "nlp", "Interpret user goal", () => ({
     detail: `${deps.goalSource ? `${deps.goalSource}: ` : ""}intent ${goal.intent}; ${goal.targets.length ? `target ${goal.targets.map((kind) => kind.plural).join(" + ")}` : "no feature target"}${goal.reference ? `; reference ${goal.reference.plural}` : ""}${goal.places?.length ? `; places "${goal.places.join('" and "')}"` : goal.placeText ? `; place "${goal.placeText}"` : ""}${goal.compareLevel ? `; compare ${goal.compareLevel}s (${goal.order === "asc" ? "fewest first" : "most first"})` : ""}${goal.radius ? `; radius ${formatDistance(goal.radius)}` : ""}${goal.superlative ? `; rank by "${goal.superlative}"` : ""}${goal.countOnly ? "; count" : ""}.`,
@@ -796,7 +800,7 @@ export async function runAtlasPlanner(message, deps = {}) {
 // ---------------------------------------------------------------------------
 // Shared reply builder for the compare / connect workflows
 // ---------------------------------------------------------------------------
-function finishReply({ message, goal, trace, answer, focus, title, mapType, markers, related, graph, mapConfiguration, spatialAnalysis, dataSources }) {
+export function finishReply({ message, goal, trace, answer, focus, title, mapType, markers, related, graph, mapConfiguration, spatialAnalysis, dataSources }) {
   const reply = {
     answer,
     userFriendlyAnswer: answer,
@@ -845,6 +849,20 @@ async function lookupGraph(trace, deps, place, items) {
 }
 
 const areaLabel = (level, count) => (level === "state" ? (count === 1 ? "state" : "states") : count === 1 ? "district" : "districts");
+
+// The per-population order can differ from the plain count ("most hospitals":
+// Putrajaya per person, Selangor by number). State the count leader too.
+function rawCountSentence(areas, ranked, ascending, kind) {
+  const byCount = [...areas].sort((a, b) => (ascending ? a.count - b.count : b.count - a.count));
+  const lead = byCount[0];
+  if (!lead || lead === ranked[0]) return "";
+  if (ascending) {
+    const none = byCount.filter((area) => area.count === 0);
+    if (none.length > 1) return `By number alone, ${none.length} have none: ${none.slice(0, 5).map((area) => area.name).join(", ")}${none.length > 5 ? " and others" : ""}.`;
+    return `By number alone, ${lead.name} has the fewest (${lead.count}).`;
+  }
+  return `By number alone, ${lead.name} has the most (${lead.count} ${lead.count === 1 ? kind.singular : kind.plural}).`;
+}
 
 // ---------------------------------------------------------------------------
 // Access comparison across districts / states
@@ -965,7 +983,10 @@ async function runCompareAreas(message, goal, trace, deps) {
   const answer = [
     ascending
       ? `Based on the mapped data, the ${areaLabel(level, 2)} ${where} with the poorest ${kind.singular} access are: ${list}.`
-      : `The ${areaLabel(level, 2)} ${where} with the most ${kind.plural} are: ${list}.`,
+      : byPopulation
+        ? `Adjusted for population, the ${areaLabel(level, 2)} ${where} with the most ${kind.plural} per 100,000 people are: ${list}.`
+        : `The ${areaLabel(level, 2)} ${where} with the most ${kind.plural} are: ${list}.`,
+    byPopulation ? rawCountSentence(areas, ranked, ascending, kind) : "",
     zero && ascending ? `${zero} of ${areas.length} ${areaLabel(level, areas.length)} have no mapped ${kind.singular} at all.` : "",
     byPopulation
       ? `Access is ranked by mapped ${kind.plural} per 100,000 people (population from DOSM), with density and the straight-line distance to the nearest one as supporting measures. Unmapped facilities in OpenStreetMap are not counted.`
@@ -992,6 +1013,13 @@ async function runCompareAreas(message, goal, trace, deps) {
       resultCount: areas.length,
       explanation: `Facilities from the AFED OSM service were assigned to ${areaLabel(level, 2)} by point-in-polygon containment. Ties are broken by density and nearest-facility distance.`,
       results: related.map((item, index) => ({ ...item, distance: ranked[index] ? `${ranked[index].count} ${kind.plural}` : undefined, source: "AFED OSM" })),
+      // Every area's raw numbers, for callers that rank differently (data agent).
+      areaFigures: areas.map((area) => ({
+        name: area.name,
+        count: area.count,
+        population: area.population,
+        perCapita: area.perCapita === null ? null : Number(area.perCapita.toFixed(1)),
+      })),
     },
     dataSources: ["AFED OSM MapServer", ...(graphResult.matched ? [graphResult.source] : [])],
   });

@@ -6,7 +6,7 @@
   "scripts": {
     "start": "node index.js",
     "dev": "node --watch index.js",
-    "test": "node --test features.test.js corrections.test.js planner.test.js loop.test.js"
+    "test": "node --test features.test.js corrections.test.js planner.test.js loop.test.js data-agent.test.js"
   },
   "keywords": [],
   "author": "",

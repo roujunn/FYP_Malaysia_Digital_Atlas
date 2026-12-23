@@ -13,7 +13,7 @@
 // stay deterministic, which avoids hallucinated places or counts.
 import { FEATURE_KINDS, FEATURE_KIND_INDEX } from "./afed.js";
 
-const INTENTS = ["within", "near_place", "near_entity", "accessibility", "compare_areas", "connect", "compare_places", "travel_to", "locate", "unclear", "not_geographic"];
+const INTENTS = ["within", "near_place", "near_entity", "accessibility", "compare_areas", "connect", "compare_places", "travel_to", "locate", "open_question", "unclear", "not_geographic"];
 const KIND_KEYS = FEATURE_KINDS.map((kind) => kind.key);
 
 // Nullable fields use anyOf so the schema is accepted by both providers'
@@ -55,6 +55,7 @@ Intents:
 - compare_places: compare two named places such as hotels, attractions, towns, districts or states ("compare Grand Hyatt and Hotel Maya", "which is better, Mandarin Oriental or Hotel Maya?", "Selangor vs Johor"). Put both names in "places". Use compare_areas instead when ranking many districts or states by a facility.
 - travel_to: how to get to, or get around, one destination when no starting point is given ("how can I travel to Penang", "how to get to Langkawi by ferry", "getting around Penang"). Put the destination in "places". When a starting point is given, use connect.
 - locate: where a single named place is ("where is Taman Negara").
+- open_question: a question about Malaysian places or features that the atlas data could answer, but that none of the intents above expresses. Examples: comparing how many of a feature two named areas have ("does Petaling or Klang have more hotels?"), the distance between two named places ("how far is KLCC from KL Sentral?"), a fact about one named place ("how many rooms does Hotel Maya have?", "what district is Batu Caves in and what is nearby?"), or combining features with population or income ("which district in Penang has the most schools per person?"). Prefer the specific intents above whenever one fits. Put any named places in "places".
 - unclear: a geographical request that is too ambiguous to run. Write a short clarification question.
 - not_geographic: greetings or questions unrelated to Malaysian geography.
 
@@ -137,6 +138,8 @@ export function toGoal(parsed) {
       return places.length ? { ...base, targets: [], reference: null, places: places.slice(0, 1) } : null;
     case "locate":
       return places.length ? { ...base, targets: [] } : null;
+    case "open_question":
+      return { ...base, places };
     default:
       return null;
   }

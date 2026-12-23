@@ -27,8 +27,11 @@ function ChatPanel({
   const [title, setTitle] = useState("");
   const [deleteId, setDeleteId] = useState(null);
   const [showPromptChips, setShowPromptChips] = useState(true);
-  // After an answer, suggest follow-up questions built from that answer.
-  const followUps = result?.followUps || [];
+  // A new chat shows the starter questions; after an answer in this chat,
+  // follow-up questions built from that answer replace them.
+  const hasAsked = messages.some((message) => message.role === "user");
+  const followUps = hasAsked ? result?.followUps || [] : [];
+  const chipsName = followUps.length ? "follow-up questions" : "suggested questions";
 
   useEffect(() => {
     const box = messagesContainerRef.current;
@@ -118,13 +121,13 @@ function ChatPanel({
           className="mini-toggle"
           onClick={() => setShowPromptChips(!showPromptChips)}
         >
-          {showPromptChips ? "Hide follow-up questions" : "Show follow-up questions"}
+          {showPromptChips ? `Hide ${chipsName}` : `Show ${chipsName}`}
         </button>
       </div>
 
       {showPromptChips && (
         <div className="prompt-chips">
-          <span className="prompt-chips-label">{followUps.length ? "Follow-up questions" : "Try asking"}</span>
+          <span className="prompt-chips-label">{followUps.length ? "Follow-up questions" : "Suggested questions"}</span>
           {followUps.length
             ? followUps.map((item) => (
               <button key={item} type="button" disabled={busy} onClick={() => onSearch(item)}>
