@@ -2709,15 +2709,15 @@ button:disabled { opacity: .5; cursor: not-allowed; }
 /* FR9-04: enrichment details on the marker card */
 .marker-details {
   display: grid;
-  grid-template-columns: auto 1fr;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
   gap: 4px 10px;
   margin: 10px 0 6px;
   font-size: 12px;
   max-height: 180px;
   overflow-y: auto;
 }
-.marker-details dt { color: var(--muted); }
-.marker-details dd { margin: 0; overflow-wrap: anywhere; }
+.marker-details dt { color: var(--muted); overflow-wrap: break-word; }
+.marker-details dd { margin: 0; overflow-wrap: break-word; }
 .marker-details a { color: var(--primary-dark); }
 .marker-detail-card small.marker-details-source { display: block; margin-top: 4px; font-size: 10.5px; color: var(--muted); }
 

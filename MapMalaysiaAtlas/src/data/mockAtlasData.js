@@ -505,10 +505,10 @@ export const Scenarios = {
 // Starter questions, one for each map type, so a new user sees the range of
 // questions the atlas answers. Each was checked to open its map type.
 export const popularQueries = [
-  { map: "Administrative", question: "Tell me about Langkawi" },
+  { map: "Administrative", question: "How many districts are in Pahang?" },
   { map: "Political", question: "Show government buildings in Putrajaya" },
   { map: "Transportation", question: "How can I travel to Langkawi?" },
   { map: "Physical", question: "Which districts does Sungai Pahang flow through?" },
-  { map: "Tourism", question: "Which hotels in Kuala Lumpur are near LRT stations?" },
+  { map: "Tourism", question: "Which hotels in Kuala Lumpur are near train stations?" },
   { map: "Socio-Economic", question: "Which districts in Selangor have the fewest hospitals?" },
 ];

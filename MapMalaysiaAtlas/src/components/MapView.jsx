@@ -13,6 +13,7 @@ import OpenStreetMapLayer from "@arcgis/core/layers/OpenStreetMapLayer";
 import Basemap from "@arcgis/core/Basemap";
 import Graphic from "@arcgis/core/Graphic";
 import Multipoint from "@arcgis/core/geometry/Multipoint";
+import Point from "@arcgis/core/geometry/Point";
 import Extent from "@arcgis/core/geometry/Extent";
 import Circle from "@arcgis/core/geometry/Circle";
 import * as reactiveUtils from "@arcgis/core/core/reactiveUtils";
@@ -383,6 +384,19 @@ function createThematicLayer(entry, onError) {
 
 // A clicked feature on a map layer, shaped like a query result so it opens in
 // the same result card (the map shows one kind of details box only).
+// Numbers follow the layer's own field format; years and IDs get no
+// thousands separator ("2026", not "2,026").
+function formatFieldValue(value, fieldLabel, info) {
+  if (typeof value !== "number") return String(value);
+  const name = `${fieldLabel} ${info?.fieldName || ""}`;
+  if (/year|\bid\b|_id|code/i.test(name)) return String(value);
+  const places = info?.format?.places;
+  return value.toLocaleString(undefined, {
+    useGrouping: info?.format?.digitSeparator !== false,
+    maximumFractionDigits: Number.isInteger(places) ? places : 2,
+  });
+}
+
 function cardFromLayerFeature(graphic, source) {
   const attributes = graphic.attributes || {};
   const layer = source;
@@ -395,9 +409,9 @@ function cardFromLayerFeature(graphic, source) {
   // "Place: Banting" -> "Banting"; the layer name is shown as the type.
   const label = title.replace(/^[^:]{1,30}:\s*/, "").replace(/:\s*$/, "") || attributes.name || attributes.NAME || "Map feature";
   const fields = fieldInfos
-    .map((info) => [info.label || info.fieldName, attributes[info.fieldName]])
+    .map((info) => [info.label || info.fieldName, attributes[info.fieldName], info])
     .filter(([fieldLabel, value]) => value !== null && value !== undefined && value !== "" && !(fieldLabel === "Name" && label.endsWith(String(value))))
-    .map(([fieldLabel, value]) => [fieldLabel, typeof value === "number" ? value.toLocaleString() : String(value)]);
+    .map(([fieldLabel, value, info]) => [fieldLabel, formatFieldValue(value, fieldLabel, info)]);
   return {
     label,
     type: layer?.title || "Map layer",
@@ -440,6 +454,9 @@ async function queryLayerFeature(view, mapPoint) {
 // how many results they hold. Clicking a cluster zooms into it; individual
 // results stay clickable. Clustering stops once zoomed in past 1:20,000.
 const CLUSTER_THRESHOLD = 10;
+const CLUSTER_MAX_SCALE = 20000;
+const MARKER_PICK_PX = 12;
+const CLUSTER_PICK_PX = 35;
 function createClusterLayer() {
   return new FeatureLayer({
     id: "query-results-clustered",
@@ -454,6 +471,9 @@ function createClusterLayer() {
       { name: "symbolUrl", type: "string" },
     ],
     objectIdField: "ObjectID",
+    // Without this, a click on a result only returns ObjectID and the
+    // result card cannot tell which result was clicked.
+    outFields: ["*"],
     geometryType: "point",
     spatialReference: { wkid: 4326 },
     popupEnabled: false,
@@ -472,7 +492,7 @@ function createClusterLayer() {
       clusterRadius: "70px",
       clusterMinSize: "26px",
       clusterMaxSize: "52px",
-      maxScale: 20000,
+      maxScale: CLUSTER_MAX_SCALE,
       symbol: { type: "simple-marker", style: "circle", color: [37, 99, 235, 0.85], outline: { color: [255, 255, 255, 0.95], width: 2.5 } },
       labelingInfo: [{
         deconflictionStrategy: "none",
@@ -591,14 +611,31 @@ function MapView({
     // built-in popup from opening; its data is shown in the card instead.
     const popupBlockHandle = view.on("click", (event) => event.stopPropagation());
     const clickHandle = view.on("immediate-click", async (event) => {
-      const response = await view.hitTest(event, { include: [markersLayer, clusterLayer] });
-      const cluster = response.results.find((result) => result.graphic?.isAggregate);
-      if (cluster) {
-        view.goTo({ target: cluster.graphic.geometry, zoom: Math.min(view.zoom + 2, 18) }, { duration: 600 }).catch(() => {});
-        return;
+      // The plain results layer answers hitTest; the clustered layer is
+      // looked up by screen distance instead, because hitTest on a
+      // clustered FeatureLayer can stay pending and the click then does nothing.
+      let marker = null;
+      const response = await view.hitTest(event, { include: [markersLayer] }).catch(() => ({ results: [] }));
+      const hit = response.results.find((result) => Number.isInteger(result.graphic?.attributes?.markerIndex));
+      if (hit) marker = markersRef.current[hit.graphic.attributes.markerIndex];
+      if (!marker && clusterLayer.visible) {
+        const nearby = markersRef.current
+          .map((item) => {
+            const lonLat = markerLonLat(item);
+            const screen = lonLat && view.toScreen(new Point({ longitude: lonLat[0], latitude: lonLat[1] }));
+            return screen ? { item, distance: Math.hypot(screen.x - event.x, screen.y - event.y) } : null;
+          })
+          .filter((entry) => entry && entry.distance <= CLUSTER_PICK_PX)
+          .sort((a, b) => a.distance - b.distance);
+        // Zoomed out, results this close are always drawn as one cluster.
+        const clustered = view.scale > CLUSTER_MAX_SCALE && nearby.length > 1;
+        if (clustered) {
+          // A numbered cluster: zoom in so its results separate.
+          view.goTo({ target: event.mapPoint, zoom: Math.min(view.zoom + 2, 18) }, { duration: 600 }).catch(() => {});
+          return;
+        }
+        if (nearby[0] && nearby[0].distance <= (nearby.length > 1 ? MARKER_PICK_PX : CLUSTER_PICK_PX)) marker = nearby[0].item;
       }
-      const hit = response.results.find((result) => result.graphic?.attributes?.markerIndex !== undefined);
-      const marker = hit ? markersRef.current[hit.graphic.attributes.markerIndex] : null;
       if (marker) {
         callbacksRef.current.onMarkerClick?.(marker);
         return;

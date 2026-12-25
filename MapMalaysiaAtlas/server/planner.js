@@ -323,7 +323,7 @@ export function createTrace() {
 // ---------------------------------------------------------------------------
 function measureText(item) {
   if (item.lengthM) return `${formatLength(item.lengthM)} mapped length`;
-  if (item.areaM2) return `${formatArea(item.areaM2)}`;
+  if (item.areaM2) return `land area ${formatArea(item.areaM2)}`;
   if (item.population) return `population ${item.population.toLocaleString()}`;
   return "";
 }

@@ -145,5 +145,6 @@ export function formatLength(meters) {
 
 export function formatArea(squareMeters) {
   if (squareMeters >= 1e6) return `${(squareMeters / 1e6).toFixed(squareMeters < 1e7 ? 1 : 0)} km²`;
+  if (squareMeters < 1e4) return `${Math.round(squareMeters).toLocaleString()} m²`;
   return `${(squareMeters / 1e4).toFixed(1)} ha`;
 }

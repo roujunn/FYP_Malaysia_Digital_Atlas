@@ -208,7 +208,8 @@ export function createKnowledgeGraphLookup({ entities, relationships, entitiesBy
       if (!entity) continue;
       matched.push(entity);
       const details = detailsById.get(entity.entity_id) || null;
-      const notes = [`graph entity: ${entity.entity_type || "entity"}`];
+      // The entity type is internal; users see ratings, stars and elevation only.
+      const notes = [];
       if (entity.rating) {
         notes.push(`rating ${entity.rating}${entity.user_ratings_total ? ` (${Number(entity.user_ratings_total).toLocaleString()} reviews` : ""}${entity.rating_source ? `, ${entity.rating_source})` : entity.user_ratings_total ? ")" : ""}`);
       }
